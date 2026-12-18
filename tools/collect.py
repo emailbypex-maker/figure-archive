@@ -1,0 +1,203 @@
+"""굿스마일컴퍼니 공식 사이트에서 상품의 '사실 정보'만 모아 data/collected.json 에 쌓는다.
+
+지키는 원칙 (굿스마일 이용약관 제13조: 서버 부정 접근 금지, 서비스 운영 방해 금지)
+- robots.txt 를 매번 읽고, 허용되지 않은 주소는 가져오지 않는다.
+- 상품 주소는 사이트가 공개한 sitemap 에서만 얻는다. 번호를 하나씩 대입해 보는 방식은 쓰지 않는다.
+- 요청 사이에 DELAY 초를 쉬고, 한 번 실행에 MAX_PAGES 개까지만 가져온다.
+- 이미지 파일은 내려받지 않는다. 공식 이미지 주소만 기록한다.
+- 가져오는 값은 상품명, 시리즈, 제조사, 가격, 발매월, 사양 같은 사실 정보뿐이다. 설명 문구는 저장하지 않는다.
+- 성인 대상 표시가 있는 상품은 건너뛴다.
+- 범위: 스케일 피규어, 넨도로이드, figma (A안)
+"""
+import json, os, re, sys, time, html, gzip
+import urllib.request, urllib.robotparser, urllib.error
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'data', 'collected.json')
+PROBE = os.path.join(ROOT, 'data', '_probe')
+SITE = 'https://www.goodsmile.com'
+UA = 'FigureArchiveBot/0.1 (+https://emailbypex-maker.github.io/figure-archive/)'
+DELAY = float(os.environ.get('DELAY', '4'))
+MAX_PAGES = int(os.environ.get('MAX_PAGES', '120'))
+PRODUCT_RE = re.compile(r'^https://www\.goodsmile\.com/en/product/(\d+)')
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'en'})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = r.read()
+        if url.endswith('.gz') or r.headers.get('Content-Encoding') == 'gzip':
+            data = gzip.decompress(data)
+        return data.decode('utf-8', 'replace')
+
+
+def load_state():
+    if os.path.exists(OUT):
+        return json.load(open(OUT))
+    return {'items': {}, 'runs': []}
+
+
+def robots():
+    rp = urllib.robotparser.RobotFileParser()
+    rp.set_url(SITE + '/robots.txt')
+    try:
+        txt = get(SITE + '/robots.txt')
+        rp.parse(txt.splitlines())
+        maps = re.findall(r'(?im)^\s*sitemap:\s*(\S+)', txt)
+    except urllib.error.HTTPError as e:
+        log('robots.txt HTTP', e.code)
+        if e.code in (401, 403) or e.code >= 500:
+            return None, []          # 접근 거부 또는 서버 오류: 아무것도 가져오지 않는다
+        rp.parse([])                 # 그 밖의 4xx: robots.txt 없음으로 보고 허용
+        maps = []
+    except Exception as e:
+        log('robots.txt 읽기 실패:', e)
+        return None, []
+    return rp, maps or [SITE + '/sitemap.xml']
+
+
+def sitemap_products(rp, maps, limit_maps=40):
+    seen, out, queue = set(), [], list(maps)
+    while queue and len(seen) < limit_maps:
+        sm = queue.pop(0)
+        if sm in seen or not rp.can_fetch(UA, sm):
+            continue
+        seen.add(sm)
+        try:
+            xml = get(sm)
+        except Exception as e:
+            log('sitemap 실패', sm, e)
+            continue
+        time.sleep(DELAY)
+        locs = re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', xml)
+        if '<sitemapindex' in xml:
+            queue += [l for l in locs if 'product' in l or 'en' in l] or locs
+        else:
+            out += [l for l in locs if PRODUCT_RE.match(l)]
+    return list(dict.fromkeys(out))
+
+
+def text_of(h):
+    h = re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', h)
+    h = re.sub(r'(?s)<br\s*/?>|</(p|div|li|dt|dd|h\d|tr)>', '\n', h)
+    t = html.unescape(re.sub(r'(?s)<[^>]+>', ' ', h))
+    return re.sub(r'[ \t\r\f\v]+', ' ', t)
+
+
+def meta(h, prop):
+    m = re.search(r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]+content=["\']([^"\']+)' % re.escape(prop), h, re.I) \
+        or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']%s["\']' % re.escape(prop), h, re.I)
+    return html.unescape(m.group(1)).strip() if m else ''
+
+
+def field(t, label):
+    m = re.search(r'\n\s*%s\s*\n\s*-?\s*([^\n]{1,200})' % label, t)
+    return m.group(1).strip(' -') if m else ''
+
+
+def releases(t):
+    out = []
+    for m in re.finditer(r'(?:(\(Rerelease\))[^\n]*?)?Release Date:\s*(\d{2})/(\d{4})', t):
+        out.append([f'{m.group(3)}-{m.group(2)}', '재판' if m.group(1) else '최초'])
+    if not out:
+        m = re.search(r'Release Date\s*\n?\s*(\d{4})/(\d{2})', t)
+        if m:
+            out.append([f'{m.group(1)}-{m.group(2)}', '최초'])
+    out = sorted({tuple(r) for r in out})
+    # 재판 표기가 없는 이른 날짜를 최초로, 나머지는 재판으로 정리
+    res = []
+    for i, (d, k) in enumerate(out):
+        res.append([d, '최초' if i == 0 else ('재판' if k == '재판' else '일반 예약분')])
+    return res
+
+
+def classify(name, spec):
+    n = name.lower()
+    if 'nendoroid' in n and 'doll' not in n and 'more' not in n and 'surprise' not in n:
+        num = re.search(r'\n\s*(\d{3,4})\s*\n', spec)
+        return 'nendo', 'Nendoroid' + (f' #{num.group(1)}' if num else '')
+    if n.startswith('figma'):
+        return 'figma', 'figma'
+    m = re.search(r'1/(\d+)\s*scale', spec, re.I)
+    if m:
+        return 'scale', f'1/{m.group(1)} scale'
+    return None, ''
+
+
+def parse(pid, url, h):
+    t = text_of(h)
+    name = meta(h, 'og:title').replace(' | GOODSMILE COMPANY', '').replace(' | Good Smile Company', '').strip()
+    if not name:
+        m = re.search(r'(?is)<h1[^>]*>(.*?)</h1>', h)
+        name = text_of(m.group(1)).strip() if m else ''
+    if re.search(r'\b(18\+|R-?18|adults only|Adult Product)\b', t, re.I):
+        return {'ok': False, 'why': 'adult'}
+    spec = field(t, 'Specifications')
+    typ, line = classify(name, t)
+    if not typ:
+        return {'ok': False, 'why': 'out-of-scope', 'name': name}
+    pm = re.search(r'¥\s?([\d,]{3,})', t)
+    price = int(pm.group(1).replace(',', '')) if pm else 0
+    hm = re.search(r'(?:Approximately|Approx\.)\s*(\d{2,4})\s*mm', spec or t)
+    it = {
+        'ok': bool(name), 'url': url, 'name': name, 'type': typ, 'line': line,
+        'series': field(t, 'Series'), 'maker': field(t, 'Manufacturer'),
+        'sculptor': field(t, 'Sculptor'), 'paint': field(t, 'Paintwork'),
+        'price': price, 'tax': '세금 포함' if re.search(r'tax incl', t, re.I) else '',
+        'height': f'약 {hm.group(1)}mm' if hm else '', 'releases': releases(t),
+        'image': meta(h, 'og:image'),
+    }
+    return it
+
+
+def main():
+    st = load_state()
+    rp, maps = robots()
+    if rp is None:
+        log('robots.txt 를 확인할 수 없어 이번 실행은 아무것도 가져오지 않습니다.')
+        st['runs'].append({'at': datetime.now(timezone.utc).isoformat(), 'fetched': 0, 'note': 'robots unavailable'})
+        json.dump(st, open(OUT, 'w'), ensure_ascii=False, indent=1)
+        return
+    urls = sitemap_products(rp, maps)
+    log('sitemap 상품 주소', len(urls))
+    todo = [u for u in urls if PRODUCT_RE.match(u).group(1) not in st['items']]
+    todo.sort(key=lambda u: -int(PRODUCT_RE.match(u).group(1)))   # 최신 번호부터
+    # 이미 모은 상품 중 발매 예정인 것은 조금씩 다시 확인 (발매월·가격 변경 반영)
+    now = datetime.now().strftime('%Y-%m')
+    recheck = [v['url'] for v in st['items'].values() if v.get('ok') and v.get('releases') and v['releases'][-1][0] >= now]
+    recheck.sort(key=lambda u: st['items'][PRODUCT_RE.match(u).group(1)].get('fetched', ''))
+    plan = todo[:MAX_PAGES] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
+    os.makedirs(PROBE, exist_ok=True)
+    n = 0
+    for u in plan:
+        if not rp.can_fetch(UA, u):
+            continue
+        pid = PRODUCT_RE.match(u).group(1)
+        try:
+            h = get(u)
+        except Exception as e:
+            log('실패', u, e)
+            time.sleep(DELAY)
+            continue
+        if len(os.listdir(PROBE)) < 2:
+            open(os.path.join(PROBE, f'{pid}.html'), 'w').write(h)   # 파서 점검용 샘플 2개만 보관
+        it = parse(pid, u, h)
+        it['fetched'] = datetime.now(timezone.utc).isoformat()
+        st['items'][pid] = it
+        n += 1
+        log(pid, 'ok' if it.get('ok') else it.get('why'), it.get('name', '')[:60])
+        time.sleep(DELAY)
+    st['runs'].append({'at': datetime.now(timezone.utc).isoformat(), 'sitemap': len(urls), 'fetched': n,
+                       'ok': sum(1 for v in st['items'].values() if v.get('ok'))})
+    st['runs'] = st['runs'][-30:]
+    json.dump(st, open(OUT, 'w'), ensure_ascii=False, indent=1)
+    log('완료', st['runs'][-1])
+
+
+if __name__ == '__main__':
+    main()
