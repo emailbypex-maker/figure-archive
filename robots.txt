@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emailbypex-maker.github.io/figure-archive/sitemap.xml
