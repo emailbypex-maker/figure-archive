@@ -132,30 +132,70 @@ def classify(name, spec):
     return None, ''
 
 
+SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 'good smile arts')
+CATS = {'scale figure': 'scale', 'nendoroid': 'nendo', 'figma': 'figma'}
+
+
+def jsonld(h):
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
+    if not m:
+        return {}
+    try:
+        return json.loads(m.group(1))
+    except Exception:
+        return {}
+
+
 def parse(pid, url, h):
     t = text_of(h)
-    name = meta(h, 'og:title').replace(' | GOODSMILE COMPANY', '').replace(' | Good Smile Company', '').strip()
-    if not name:
-        m = re.search(r'(?is)<h1[^>]*>(.*?)</h1>', h)
-        name = text_of(m.group(1)).strip() if m else ''
-    if re.search(r'\b(18\+|R-?18|adults only|Adult Product)\b', t, re.I):
-        return {'ok': False, 'why': 'adult'}
-    spec = field(t, 'Specifications')
-    typ, line = classify(name, t)
+    ld = jsonld(h)
+    name = html.unescape(ld.get('name') or meta(h, 'og:title')).split('｜')[0].split(' | ')[0].strip()
+    brand = html.unescape(ld.get('brand') or '')
+    if isinstance(ld.get('brand'), dict):
+        brand = ld['brand'].get('name', '')
+    if re.search(r'\b(18\+|R-?18|adults only|Adult Product|age verification)\b', t, re.I):
+        return {'ok': False, 'why': 'adult', 'name': name}
+    if brand.lower() not in SAFE_MAKERS:
+        return {'ok': False, 'why': 'maker-out-of-scope', 'name': name, 'maker': brand}
+    cat = (ld.get('category') or '').lower()
+    dl = re.search(r'"item_category2":"([^"]+)"', h)
+    cat2 = (dl.group(1).lower() if dl else '')
+    typ = CATS.get(cat) or CATS.get(cat2)
+    n = name.lower()
     if not typ:
-        return {'ok': False, 'why': 'out-of-scope', 'name': name}
-    pm = re.search(r'¥\s?([\d,]{3,})', t)
-    price = int(pm.group(1).replace(',', '')) if pm else 0
-    hm = re.search(r'(?:Approximately|Approx\.)\s*(\d{2,4})\s*mm', spec or t)
-    it = {
-        'ok': bool(name), 'url': url, 'name': name, 'type': typ, 'line': line,
-        'series': field(t, 'Series'), 'maker': field(t, 'Manufacturer'),
-        'sculptor': field(t, 'Sculptor'), 'paint': field(t, 'Paintwork'),
-        'price': price, 'tax': '세금 포함' if re.search(r'tax incl', t, re.I) else '',
-        'height': f'약 {hm.group(1)}mm' if hm else '', 'releases': releases(t),
-        'image': meta(h, 'og:image'),
+        if n.startswith('nendoroid'):
+            typ = 'nendo'
+        elif n.startswith('figma'):
+            typ = 'figma'
+    if typ == 'nendo' and re.search(r'doll|more|surprise|face plate|parts|swacchao', n):
+        typ = None
+    spec = field(t, 'Specifications')
+    if typ == 'scale' and not re.search(r'painted', spec, re.I):
+        typ = None   # 무도색 조립 키트 제외
+    if not typ:
+        return {'ok': False, 'why': 'out-of-scope', 'name': name, 'cat': cat or cat2}
+    line = {'figma': 'figma', 'nendo': 'Nendoroid'}.get(typ, '')
+    if typ == 'scale':
+        m = re.search(r'1/(\d+)\s*scale', spec, re.I)
+        line = f'1/{m.group(1)} scale' if m else 'Scale figure'
+    num = re.search(r'"item_name":"[^"]*","item_brand"', h)
+    price = 0
+    pm = re.search(r'"price"\s*:\s*"?(\d{3,7})', h)
+    if pm:
+        price = int(pm.group(1))
+    hm = re.search(r'(?:Approximately|Approx\.)\s*(\d{2,4})\s*mm', spec)
+    img = ld.get('image') or meta(h, 'og:image')
+    if isinstance(img, list):
+        img = img[0] if img else ''
+    if img.startswith('/'):
+        img = SITE + img
+    dd = re.search(r'"reservation_deadline":"(\d{4}-\d{2}-\d{2})', h)
+    return {
+        'ok': bool(name), 'url': url.split('?')[0], 'name': name, 'type': typ, 'line': line,
+        'series': field(t, 'Series'), 'maker': brand, 'sculptor': field(t, 'Sculptor'), 'paint': field(t, 'Paintwork'),
+        'price': price, 'height': f'약 {hm.group(1)}mm' if hm else '', 'releases': releases(t),
+        'deadline': dd.group(1) if dd else '', 'image': img,
     }
-    return it
 
 
 def main():
@@ -207,7 +247,7 @@ def main():
             log('실패', u, e)
             time.sleep(DELAY)
             continue
-        if len(os.listdir(PROBE)) < 2:
+        if len([f for f in os.listdir(PROBE) if not f.startswith('seed')]) < 2:
             open(os.path.join(PROBE, f'{pid}.html'), 'w').write(h)   # 파서 점검용 샘플 2개만 보관
         found = set(LINK_RE.findall(h)) - {pid}
         frontier |= found

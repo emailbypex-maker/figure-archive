@@ -22,6 +22,7 @@ for pid,it in sorted(COL['items'].items()):
     for a,b in (('img','image'),('h','height'),('sc','sculptor'),('pt','paint')):
         if it.get(b): x[a]=it[b]
     if it.get('tax'): x['tx']=it['tax']
+    if it.get('deadline'): x['dl']=it['deadline']
     D.append(x)
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
@@ -41,7 +42,7 @@ for x in D:
     feat=''.join(f"<li>{e(s)}</li>" for s in x.get('f',[]))
     shop=''.join(f'<a href="{e(u)}" rel="noopener">{e(n)}</a>' for n,u,c,_ in shops if c!='경품 중심')
     desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"예상가 {won(x['y'])}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
-    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]
+    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('예약 마감',x['dl'])] if x.get('dl') else [])
     img=f'<img class="bk" src="{e(x["img"])}" alt="" aria-hidden="true" referrerpolicy="no-referrer"><img class="ph" src="{e(x["img"])}" alt="{e(x["n"])}" referrerpolicy="no-referrer">' if x.get('img') else ''
     note='<p class="f">이 상품은 제조사 페이지에서 자동으로 가져온 원문 정보이며 아직 한국어로 검수되지 않았습니다.</p>' if x.get('raw') else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
