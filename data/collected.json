@@ -71,7 +71,10 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148099/94d6a73088baccfcf632f5eb01740511.jpg",
-   "fetched": "2026-12-18T14:52:09.221955+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148099/94d6a73088baccfcf632f5eb01740511.jpg"
+   ],
+   "fetched": "2026-12-18T15:17:59.909616+00:00"
   },
   "1148097": {
    "ok": false,
@@ -123,7 +126,11 @@
    "releases": [],
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
-   "fetched": "2026-12-18T14:52:48.138463+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/HXCVRTQidpeb3f6zqtmKnLasY0kN4gEj.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:06.092592+00:00"
   },
   "1148076": {
    "ok": true,
@@ -140,7 +147,10 @@
    "releases": [],
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148076/hLvHPur9R5ZdeaF8YBiXT2gz3Q7Jwjmf.jpg",
-   "fetched": "2026-12-18T14:52:54.383785+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148076/hLvHPur9R5ZdeaF8YBiXT2gz3Q7Jwjmf.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:12.146390+00:00"
   },
   "1148072": {
    "ok": true,
@@ -157,7 +167,10 @@
    "releases": [],
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148072/rg495GwVp3dbmFa7ZSnuWYUsKhv0LAxe.jpg",
-   "fetched": "2026-12-18T14:53:00.767231+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148072/rg495GwVp3dbmFa7ZSnuWYUsKhv0LAxe.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:18.272860+00:00"
   },
   "1148029": {
    "ok": false,
@@ -188,7 +201,18 @@
    "releases": [],
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/WvDi70L1qSNRXcVHwrjtYBefUKgFAMxu.jpg",
-   "fetched": "2026-12-18T14:53:19.345776+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/WvDi70L1qSNRXcVHwrjtYBefUKgFAMxu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/49bc167d415fa64351c3c746084d2a34.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/f3XLJVQWuMPZeKyUR526s4hNvt9HnDzg.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/b927a2653902d062e0c8e9167c18978e.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/eirNnmXDjczfKdTvEGh9Z86JxYC142HA.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/qaGJhdb5QnzCwXmtVWHkSDY1rRA2Tu6P.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/uG1rJx7TcyiYwQFvXjPHDRN85dK6Wbpa.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/ESLauYUTjM476pqb50iXDmdrAH2egWkf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/9RbHwqpkaEv1LeyC0zFgYdjU6Pf5MZch.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:24.584621+00:00"
   },
   "1147913": {
    "ok": false,
@@ -233,21 +257,11 @@
    "fetched": "2026-12-18T14:53:57.285939+00:00"
   },
   "1147683": {
-   "ok": true,
-   "url": "https://www.goodsmile.com/en/product/1147683",
+   "ok": false,
+   "why": "out-of-scope",
    "name": "figmaPLUS Base Parts Set",
-   "type": "figma",
-   "line": "figma",
-   "series": "figma",
-   "maker": "Max Factory",
-   "sculptor": "",
-   "paint": "",
-   "price": 990,
-   "height": "",
-   "releases": [],
-   "deadline": "2027-01-13",
-   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147683/cKgSGnjw412J3qTkVdpbDahCZm97YBvQ.jpg",
-   "fetched": "2026-12-18T14:54:03.215936+00:00"
+   "cat": "max factory",
+   "fetched": "2026-12-18T15:18:30.933407+00:00"
   },
   "1147682": {
    "ok": true,
@@ -264,7 +278,18 @@
    "releases": [],
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/r8Y0XH7PMZvW9ebd4iq1U6nGafTmEFzV.jpg",
-   "fetched": "2026-12-18T14:54:09.755408+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/r8Y0XH7PMZvW9ebd4iq1U6nGafTmEFzV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/vqhUZbWJ5RrteCB7TgNLAwHVuYpsdcXj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/j5bkn3dMt4Sq18seiywzmVBUPcgW97RX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/WegwXE4B7KVc3HDMmiGJz2kYaqZuhFbx.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/D2601xmcd8hXWqCfKEvizY9a4kebgBR5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/nFLMq3jHUheWtcCX405ai6f71pY2dbyx.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/SHZzfnWchxPdCKFBQi0eEgqGXvsDyr17.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/vAtwp4d2yeMFEcuaPx9RhKi37f1Yz5jq.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/tPN4UDBkuY3bj8e2EG6fvRsXWa1ZVpzm.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:37.086665+00:00"
   },
   "1147663": {
    "ok": false,
@@ -393,7 +418,21 @@
    "releases": [],
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/533eb80acdf2ec497bd0c65923a73106.jpg",
-   "fetched": "2026-12-18T14:55:58.597530+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/533eb80acdf2ec497bd0c65923a73106.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/b70fdd5baa73106390382e230d5b84fd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/4b963c42298668e8d63dc20364443d2c.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/962e9b83afaebed40e9f9dd63c5dd0e2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/15387cfbb64ed767f31750a66a6d0860.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/1651645d229eb0b5132ea6c3ab0c177a.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/77c2d339f84ecf760302f0df64cab861.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/70ea88949c9f871dd1b92e2f4c5efe11.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/985b66ecf4e52e217df94535386ac9e5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/e3759518d7d791b9c17aa48a32f374fb.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/8ebd01382fb3fcf180e7b4b5c1678836.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/19056d5e570f94ca0c17967db1b6aa6e.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:43.423566+00:00"
   },
   "1147028": {
    "ok": false,
@@ -417,7 +456,21 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/QydeE4ixg3DbcXWFULztnZPk1ufwpNrV.jpg",
-   "fetched": "2026-12-18T14:56:10.639702+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/QydeE4ixg3DbcXWFULztnZPk1ufwpNrV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/hCXyvuFkmBb4aSwKQx8p5crGNU1RJjZT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/WBuwD10qNF4Uc6SzJmQvXYdRp8iG3LyP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/gYNBprwDTQUjuzvHVkxyZhJA90LW6sE1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/iVgqcKfPna0GRA1Bzp73LJ9QjtS5YmeD.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/rG74qfMKBvkA5emUzdysJ6bNawXcQYFL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/yiKFaQuLJUqtZb52ePWHv0YwdjG8EMRf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/n0eYsKSMtQyq1V3Nx5EH6ih8kgapmcXP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/KF73PYdqf80WmcJ5hnMgBtjVQpxysuGT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/FTzy4u7xdnqY1t6hXErHBLsjCZgvWeJN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/hcNW3ZwLfedsngpDPG4iHFVCk1UK7tB0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/fRuBVt653KxwkprMcAZ2WzYjgSGbmnEP.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:49.412574+00:00"
   },
   "1146921": {
    "ok": true,
@@ -434,7 +487,17 @@
    "releases": [],
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/TkmfhKL8SBAZgyN3bs0QvFMcq1JC2Wjn.jpg",
-   "fetched": "2026-12-18T14:56:16.850841+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/TkmfhKL8SBAZgyN3bs0QvFMcq1JC2Wjn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/PEyVzRJmgnxvTQHdLC2SWN0BUrqkMFjZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/kPdhEQcjytsFLWwiC65p1aMDKgSxA20n.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/xyPT5jpDFteAHa4RvNhgnMCY9u8qiskW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/XWhftL2QD0eR8EJzG3HUyPxFgZiV7C9c.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/f9wyqNbh2YpUHEjvt5VzkCxT7c6gZiWK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/37hvAg2JsXRVrt5jKmwkLPDSa9GdyQCW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/mnZdVyz3DMuPbSvKQUtF1re5AcWhk672.jpg"
+   ],
+   "fetched": "2026-12-18T15:18:55.971908+00:00"
   },
   "1146696": {
    "ok": false,
@@ -486,7 +549,21 @@
    "releases": [],
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4NSrJBAyxqtY9wasQPh0LCjcmznUdHD1.jpg",
-   "fetched": "2026-12-18T14:56:54.236405+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4NSrJBAyxqtY9wasQPh0LCjcmznUdHD1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/qmVJ04kxUFbQNefY17pZy3AjTguLMWiB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/ENX2rmavyWBgPYtJdCnQ78zA3fTbMsuU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/y56kdvuPTEa7mxKBhZMfNR8Jwgjrz9H0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/79VCAafy3SPiEdNB5v4QLzg0YsnFXp8M.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/NEBW0DJ6Gc1TjYxwk24dgfKv7ehuQzFs.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/tZW5jS8RByfC4VwvMTHgeLasAhpxK2qP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/euqWdK47UPNTMYZXJfkj5v3hx9iCmsBQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/9yuBELXqkedTAnwhWcG0vp57RMUrDxzK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/hHeLTpPAFnuEC6ZzmfyicJx34YrGj928.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4up1y6kavei7BJQztsNUgjW2Z5TxqwdE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/ugX3iCAc8WNqYr5jxFntMDJyvbLpRmsP.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:02.307258+00:00"
   },
   "1146531": {
    "ok": true,
@@ -503,7 +580,21 @@
    "releases": [],
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/grQRAyBHCFjiP0U1Y64cJhdsE83KVfvu.jpg",
-   "fetched": "2026-12-18T14:57:00.411771+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/grQRAyBHCFjiP0U1Y64cJhdsE83KVfvu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/rn6RfymzseAuTWQMwSYtCB4qjNhkF9VE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/GfKP2vgWnizBNMY9FAhDx0pHekr3tTE7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/6cNmA3fbtkQ8gS4WTDiXKdZ9MG5pUPqj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/sS5fL06Thz8YpMBwxaEbUNdRryJV4Kj9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/Hd67abYEu3fqFt0XTkxPjJyMnW9Lc8Nh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/gNiyUD7xzh8EHvcj4KQp06A3wCrJbs1T.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/QFv2fhNeu9b5j6EWxakqsc4dzyXT1rKU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/CN6JuBWM0fPpSTw1iRmZ925xUz7dYqyj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/ednS5H6fUTDjtsvMm2CyLFQ0r3puNa4K.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/TrK5yqfvnYJ9s4uwX6kdECZ2DhgHiA0x.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/CAP6DYkjaKV4XJybdZQzBWnE3Ths9wFv.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:08.685550+00:00"
   },
   "1146208": {
    "ok": true,
@@ -520,7 +611,14 @@
    "releases": [],
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/6putR97CTgacGmKfk24ivLBQ8w1rJUZA.jpg",
-   "fetched": "2026-12-18T14:57:06.884794+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/6putR97CTgacGmKfk24ivLBQ8w1rJUZA.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/7SWhbTRrYLQz8wF4a90KpxkjGCVyHBMN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/TRbmBQVhUsA80Si2CY5eqxLWMF6jtzrc.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/mcpMb9Fi2LzED0JNRA8agne1CPBjQ5Yq.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/aNFdJmjYKpg12vzyBL7rhTeDuMWw0ZcG.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:14.898711+00:00"
   },
   "1146033": {
    "ok": false,
@@ -572,7 +670,20 @@
    "releases": [],
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/KPgmER7sBfiYSWHcLwhnkQ1tZd6M80eC.jpg",
-   "fetched": "2026-12-18T14:57:44.231806+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/KPgmER7sBfiYSWHcLwhnkQ1tZd6M80eC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/xsJVHY2rL90cKBXtTfCENA1gMSZyD4Gn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/3GgEmkWZv0Hc24x8sVhYiPBbRJS9qCfD.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/8RJBkhLVgmGrPQUKNHWE9z21duCqA4et.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/EUadmkSHsixu4Xtjr5g76RLTpGK8CNvQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/tLvfigSCQzHEDU5q4KhWaAwX8xJYTBVc.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/feAv3M6BJdLFysTCwitEGbWVkKPQSUq2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/uisBH4YhU60AQPTJ1XVja7LFqxZtEkm3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/pYsGZvPrVR41Hj39neuFqgxaJbtcAUB6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/eH2wqWJTP8FhYfrKNS0kGiuRLAbn4dDm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/2MizgmT30wUAHq17jc4f8FhkNn9LPZxr.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:21.142046+00:00"
   },
   "1145514": {
    "ok": true,
@@ -589,7 +700,14 @@
    "releases": [],
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/cb5qdmheD6tU9LA70T1nrzF4wp3H2fuM.jpg",
-   "fetched": "2026-12-18T14:57:50.413250+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/cb5qdmheD6tU9LA70T1nrzF4wp3H2fuM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/a46dWpvGDhEBPmz9FjHR2Cu5isXbyk3r.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/H4w5Mv0naG7NDzqYBgUWx3fPZE8bpX2J.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/tDN6s4cHPXTUZzQ19WRh2vnqYKMy3bmw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/G5sBjrpRMkuc7aDmNgx2EW9fiZwHCve4.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:27.374294+00:00"
   },
   "1145394": {
    "ok": true,
@@ -606,7 +724,14 @@
    "releases": [],
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/symDAuS6cqh0k5aJT3UWHRKe7PEz9wNB.jpg",
-   "fetched": "2026-12-18T14:57:56.841174+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/symDAuS6cqh0k5aJT3UWHRKe7PEz9wNB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/axNk2wvGpWCTXBFfQKHRJrtuE1jygmeP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/vr5UjVe94t1WsxquYfCwS326dHBRJ7yT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/ejmCq7TrSXbc8w2svnzQ3VBJKhRGM604.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/CFahXSPEep2R9YTksGUvgzmAnijr1LMV.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:33.352262+00:00"
   },
   "1145390": {
    "ok": false,
@@ -637,7 +762,11 @@
    "releases": [],
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/6ee7c44ae9e0f5973da8d5f4faa72a18.jpg",
-   "fetched": "2026-12-18T14:58:15.541787+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/6ee7c44ae9e0f5973da8d5f4faa72a18.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/c3df94e381d3f5eeb91a4b1ea5724e95.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:39.466335+00:00"
   },
   "1145341": {
    "ok": true,
@@ -654,7 +783,12 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/wEiARrWVUNpnvuDMtz2Ha0dZk67KLs4X.jpg",
-   "fetched": "2026-12-18T14:58:21.850048+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/wEiARrWVUNpnvuDMtz2Ha0dZk67KLs4X.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/CTmL84AjBhVtqgDdJ6cK2PeupGFnXQUa.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/WvSqFs5pjg8Zb4J0zhideaTE9V3UxB2y.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:45.678225+00:00"
   },
   "1145337": {
    "ok": true,
@@ -671,7 +805,15 @@
    "releases": [],
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/0Tqc9Beb3SYJaufhXzVpwjitFWRKEQNA.jpg",
-   "fetched": "2026-12-18T14:58:28.061722+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/0Tqc9Beb3SYJaufhXzVpwjitFWRKEQNA.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/7KHn850BfXPSpZvCta4NQDiFxR19dhbA.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/0ML76jwNxzFe1Kar9R8W5EgCcTnmPAXV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/2S658d7iUM4ZtkEGQWnhcqBLusXvR0fj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/GHznJSi3cqDEU0mYb2g6VfstupevK75W.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/QAGFvghN38SaM2buVPqxU7ydEswiBcL6.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:52.083164+00:00"
   },
   "1145328": {
    "ok": true,
@@ -688,7 +830,14 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/YDcnrRKZWFGt0ds8TeX1QaNwE2HpMfky.jpg",
-   "fetched": "2026-12-18T14:58:34.079304+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/YDcnrRKZWFGt0ds8TeX1QaNwE2HpMfky.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/yBH4AEkcZnKU8qg7Mh3sLzpmxavYS0Gu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/qC65jQianU2XmcJuwG93DNbxBW1FzfLh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/XECxf5J4BszdTRawk1VSjpyNgHc3Dbnv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/VB8ZAHiQgL5D6R9EPecrKSFkzU4X0GmT.jpg"
+   ],
+   "fetched": "2026-12-18T15:19:58.069553+00:00"
   },
   "1145304": {
    "ok": false,
@@ -845,7 +994,17 @@
    "releases": [],
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/AcLPX370aKM28wBUTSZtr69kYVqWRyEs.jpg",
-   "fetched": "2026-12-18T15:00:50.126684+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/AcLPX370aKM28wBUTSZtr69kYVqWRyEs.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/upSybBZ720UQsTKJjwzL4hDrWfmMF1nX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/Yuz3AfjwTn9Lm2ad4SbheigRNE8GsHvr.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/Ne19a3cqA0nhrzdE4QmpiYZjRB57P62k.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/uVGBJP58HQ1Ni3Eb7XptqSDCxKkcMenz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/w1H7mKafDJhs3zNrAV0tL6Tx4jEFy9uc.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/bQG2LW41FnX9eDBUH0M6KEJmSszfTpiV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/xm7kDCypSrAEejXULuKbvqQFsMftV84h.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:04.172956+00:00"
   },
   "1144443": {
    "ok": true,
@@ -862,7 +1021,15 @@
    "releases": [],
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/vHbwSd7KJ1Q3N8Et5FBmUayxc4Ti6Gfg.jpg",
-   "fetched": "2026-12-18T15:00:56.254531+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/vHbwSd7KJ1Q3N8Et5FBmUayxc4Ti6Gfg.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/w1GQpD6Zkv3Ca29RzrFUSAMi0yXgKBcL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/qmGZcdpHN7QPwxejFys9hU2VT3u0aCXE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/CB5i198YpAqMJxen2WrfZVK6mzjTcSFv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/XtPNZSF4u9WfVYjRUx2k1qsA8HgQTiMd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/QvpsLXmYq9uZfzTidyb3JENPFBR7CkgG.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:10.314134+00:00"
   },
   "1144441": {
    "ok": true,
@@ -879,7 +1046,14 @@
    "releases": [],
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/3EcdmFMh4r8RgY5QKDT1u0pCwzHxNBkP.jpg",
-   "fetched": "2026-12-18T15:01:02.598881+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/3EcdmFMh4r8RgY5QKDT1u0pCwzHxNBkP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/zPZqNYS5UgfwH4KQebvEV9r7xiDyaB8J.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/BgGJsQ0R8amhfET2ukPzCi6r9Xe3K5ZS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/1ThkzFawLV4bMtqr6ugcAWeis0DJBY9E.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/tLcShMi510vjCyqP8QBTYWm369472zXw.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:16.116400+00:00"
   },
   "1144438": {
    "ok": true,
@@ -896,7 +1070,14 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/VeCgP5LKfXzQmUWTMYD9Eau0iZxvHBpn.jpg",
-   "fetched": "2026-12-18T15:01:09.092320+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/VeCgP5LKfXzQmUWTMYD9Eau0iZxvHBpn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/bFPZfAVC4dxBYH6zUSXrcE5a79WTJNkp.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/X97wKGFWzvs2Mg8QkRqnTEUmVJePi5p4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/wZTUgAxGHRXaJQ5FWqj4hKVvLm1yztCd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/t6LHMvKmekr9iETSfRJXxwzNZ7nG2PDB.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:22.402268+00:00"
   },
   "1144349": {
    "ok": false,
@@ -920,7 +1101,18 @@
    "releases": [],
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/vtx2WZTz4UnmkSuEHiA1CcaKXYyM8Ps6.jpg",
-   "fetched": "2026-12-18T15:01:21.080826+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/vtx2WZTz4UnmkSuEHiA1CcaKXYyM8Ps6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/nLNt2uASrgcZ0fTB3JX1P57CxUys896Q.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/5wVi4vd0rczFHKNBTbgGtDXk76EZC1qY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/7mLfgRdxtEu1D46YvNapArqXV3ePFBKy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/4fJVCicvrHnUde7X5za9Nqx8mALEkyF0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/BJZv6ELj5TkDPAyrxnqzdabMp0c4V19e.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/GAZNfzC3yRstg2XnqUmvEaYW68bDQupL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/82gR3a1fjMYJQeut4rhESFd90Hv67wLy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/iMVtT3Beu89Grpq6JjxvwKnNskyC1PLb.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:28.497080+00:00"
   },
   "1144170": {
    "ok": true,
@@ -937,7 +1129,17 @@
    "releases": [],
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/Vc4ZEnP5KjYSuy78BdMikFe1wXNa6CmQ.jpg",
-   "fetched": "2026-12-18T15:01:27.702318+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/Vc4ZEnP5KjYSuy78BdMikFe1wXNa6CmQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/mrbYcPGgtkjX74SDvUFEVqAaxy0WBp5Q.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/tm93dSArYyNBZCw6D2fpsxX1vP7LRqhU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/z6V5nAWiLSCHxXYatgGQN3vJBbKmTRMD.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/uPF2Z3G9iKXqJ4tR5UefCQDrkwVhjdcT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/bgwayePQZz4E5cBV2dUq83rxWMmjnvAX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/tJXy9vsSNa4WcmY3RxrMQFqHBP6pZ21k.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/SWCtvgyi2npwqsL1KGRmT8x6BeNHz5ha.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:34.941861+00:00"
   },
   "1144122": {
    "ok": true,
@@ -954,7 +1156,20 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/SFb3XBzVmEjWw7sRD2ynNKUetu6MfigP.jpg",
-   "fetched": "2026-12-18T15:01:34.010670+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/SFb3XBzVmEjWw7sRD2ynNKUetu6MfigP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/ZavpbP3Sd6G5Ys9XenM0hEjm8xuV2zty.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/1Zr7Usbw9jDC63KHvRT2nkQXqMfNimEu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/JDNFH0cQ2UKe3zVwT47LvkaSGdX8i59Y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/E9w8Xc6F3qeyv7TbxPHDSgRjsCKmM0u4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/7Ez6mphyeNCq2JjV9Ab4kYLZDxKPXd5H.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/g23JtZ6Nh4vTcCfQSYuG795RyE0VdXWM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/3LfuZ6W5rzBTDFMawdSQqH9cJnRmVxt1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/bgijsNyAS5t9M1qku3WLm2wfznDaCB0R.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/m1SX27kPANWUij3nZ9MawERGzYcVpDJ4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/PLwARpVrtbMNgkJ6izcGxDf7hTvC8XUH.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:41.259207+00:00"
   },
   "1143942": {
    "ok": true,
@@ -971,7 +1186,15 @@
    "releases": [],
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/fs0WYqDFH9dTNpamMU18vkXnrPZjiS5V.jpg",
-   "fetched": "2026-12-18T15:01:40.130807+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/fs0WYqDFH9dTNpamMU18vkXnrPZjiS5V.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/HBPEdqQMeAiytjSwngpbxUZ6h9NWzrCm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/ciWRauPvJdrNmBFzb4ewSk237UYsXEQ1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/wZA01xB9gpcV3XSUr5hWjy6sGFvi7nqC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/BQEnhCzuf5gpVZiKJTRAs8qyNrWUxPYt.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/xBsPnCSX1h7HrN6dW2Y3VtbM8eJLamk4.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:47.845153+00:00"
   },
   "1143936": {
    "ok": true,
@@ -988,7 +1211,15 @@
    "releases": [],
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/U68jM5d4Wctab2izLnQJBwmkPDA9xEpT.jpg",
-   "fetched": "2026-12-18T15:01:46.395342+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/U68jM5d4Wctab2izLnQJBwmkPDA9xEpT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/KxR7F1YL9HuiES5c6pen8BAGab30Jv4w.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/VFKYCxZ1gk7bQf6JqnBNdpv8X5yzMaHw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/tbWp3VxrJBeas68wGfZSFMicyDQ7NTu1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/4JvBh6TtmyLK8F0DPZqAW2jepNuC3bxQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/HeqxRT98UmwrESd04vACZY5ujVGQanNM.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:54.074661+00:00"
   },
   "1143934": {
    "ok": true,
@@ -1005,7 +1236,14 @@
    "releases": [],
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/m6iHDPhFnEaB140xQVYyvNJ58eSCpKbf.jpg",
-   "fetched": "2026-12-18T15:01:52.483624+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/m6iHDPhFnEaB140xQVYyvNJ58eSCpKbf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/bRN1MDuYTsHAJGLUkjtvSgZ07FzcxhrX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/RXDYcmEuSjAJ06F1dKvkpb7erTC5Qy2f.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/tZvafBrK0FHSxUWbLkNpc9PhgX6zuAiV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/q6DJzn4ha8t053pYHQjk2KUNECf7AVrG.jpg"
+   ],
+   "fetched": "2026-12-18T15:20:59.897662+00:00"
   },
   "1143907": {
    "ok": true,
@@ -1022,7 +1260,14 @@
    "releases": [],
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/WK1ZFTpGwRq6QDUfjvBL4hs0Nk5PXcAY.jpg",
-   "fetched": "2026-12-18T15:01:58.696185+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/WK1ZFTpGwRq6QDUfjvBL4hs0Nk5PXcAY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/aktmDHXBwVs0AxYQnE4ZGqzU1LJ9TM7d.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/KujxfJ6VPdF1GncesXDUCYSZyqbB78pW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/Xs5GYn6f1DjtJiKNMAu79aEVHp3TwWm0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/Avas6z7FNGXpfBRxySKLY2ZJkQVWCH9m.jpg"
+   ],
+   "fetched": "2026-12-18T15:21:06.086440+00:00"
   },
   "1143892": {
    "ok": false,
@@ -1053,7 +1298,14 @@
    "releases": [],
    "deadline": "2026-06-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/AGaMQ6gq7pf0C2zsBJw8XSY5Kjy3ReWN.jpg",
-   "fetched": "2026-12-18T15:02:17.297422+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/AGaMQ6gq7pf0C2zsBJw8XSY5Kjy3ReWN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/f7X4h95R1HNq0UWPGyJ3SdatLQeFDiMC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/7fmz2yiK6eFbBkT0GX9AvpRVCaHNS48Z.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/A7KfbxVRzThL3c0DSeCuk5BjsqUtr2Wm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/CKETyXdzHYafU54G0hmPcQ78eBvpx2rS.jpg"
+   ],
+   "fetched": "2026-12-18T15:21:12.287361+00:00"
   },
   "1143765": {
    "ok": false,
@@ -1112,7 +1364,19 @@
    "releases": [],
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/QMdLP1Kbc2S3jCpE9Bz6kHGqnwmyNDWF.jpg",
-   "fetched": "2026-12-18T15:03:01.984962+00:00"
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/QMdLP1Kbc2S3jCpE9Bz6kHGqnwmyNDWF.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/damMkNScV9EAruKGtXCDHFnywB508se1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/D4mXByU6bCzdSRsf5vQEMxKHreYaLhjT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/jA8qUyW4tmwNdc9sVMJgLQh7ruFxz31K.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/zZtfj60PAgqKLhNkDy5rmwWpnFaSbYeM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/F2aTzn6KAJbd7GsHZtv0pfwih41k5C8N.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/xzsAySaPmurW06D9bwRMkZHhXptqf8jU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/EXz4ufG5wD31qZYJMhy6HtVWicpSK78a.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/X5PmbTVpewjJWAn3gt8D2BHqfZFd9M4y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/MjAHkeZ82C6fmLTKQdb471gYRpSiEVFJ.jpg"
+   ],
+   "fetched": "2026-12-18T15:21:18.516967+00:00"
   },
   "1142840": {
    "ok": false,
@@ -1169,6 +1433,907 @@
    "name": "(Box/Rerelease) Nendoroid Surprise Jujutsu Kaisen (8 Pieces)",
    "cat": "nendoroid surprise",
    "fetched": "2026-12-18T15:03:52.208740+00:00"
+  },
+  "60606": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Standard Preorder [Nendoroid Hatsune Miku: Magical Mirai 2024 Ver.]",
+   "cat": "nendoroid series",
+   "fetched": "2026-12-18T15:21:25.514363+00:00"
+  },
+  "60342": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Rerelease [figma Yuuka Hayase]",
+   "cat": "max factory",
+   "fetched": "2026-12-18T15:21:31.960273+00:00"
+  },
+  "60897": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Rerelease [Frieren 1/7 Scale Figure]",
+   "maker": "Claynel",
+   "fetched": "2026-12-18T15:21:38.387801+00:00"
+  },
+  "45694": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/45694",
+   "name": "Hatsune Miku: Beauty Looking Back Miku Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Character Vocal Series 01: Hatsune Miku",
+   "maker": "Good Smile Company",
+   "sculptor": "Cub",
+   "paint": "Ekoshi",
+   "price": 27500,
+   "height": "약 280mm",
+   "releases": [],
+   "deadline": "2024-08-07",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/XRtQws34CiUYpufnArWk2qaPV1mgFxLB.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/XRtQws34CiUYpufnArWk2qaPV1mgFxLB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/w5gkzuAW0QnUTNRjDXBx9hY1scPLGEbC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/C5HtrZY2g8sbfUnSGXN4zceBEu7vTdKR.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/GhqDgsNx21WcU4ZVHwbikPTRFuXL5J9y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/Z6WkgJhxnt794Hp1YBMQUubGFLsaViwm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/4xurDdRT2YA7syHbN1pieMJCvqc0j8kK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/hLQGKScTqENvHakd9m67FrBZeMUzYXDJ.jpg"
+   ],
+   "fetched": "2026-12-18T15:21:45.124131+00:00"
+  },
+  "56111": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/56111",
+   "name": "Rerelease [Nendoroid Frieren]",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Frieren: Beyond Journey's End",
+   "maker": "Good Smile Company",
+   "sculptor": "Pumpkin",
+   "paint": "",
+   "price": 6500,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2024-02-14",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/ZFz5s8Ki2emG3DTykJWLYBq4gtSdj9Cr.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/ZFz5s8Ki2emG3DTykJWLYBq4gtSdj9Cr.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/VfU4c5GAbKJZv1gsDByku9CNz60HP3wx.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/HxwzfnaiFBLZJeK5bvWUrYAgVqNh1GTc.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/aj02FQCYfn5WiTPkq41SHVdgvDX8JEmG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/Xye9KmDv1HdPqVasBwLrfCk5NA36WTMF.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/eEs5xqpmSiwznBFdXrG4ML3vbukQyN2A.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/dvYbpg3csiEnCyHe98GBFrVUD56aTKqS.jpg"
+   ],
+   "fetched": "2026-12-18T15:21:51.765599+00:00"
+  },
+  "1138766": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1138766",
+   "name": "Hatsune Miku: Smile x Future Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Character Vocal Series 01: Hatsune Miku",
+   "maker": "Good Smile Company",
+   "sculptor": "jarel",
+   "paint": "Graham Kamen",
+   "price": 32800,
+   "height": "약 265mm",
+   "releases": [],
+   "deadline": "2026-07-29",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/yfKHbhcLs29aD1GdiQ7NCYMrPnt8muvZ.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/yfKHbhcLs29aD1GdiQ7NCYMrPnt8muvZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/ReP2tvWw376XkKLGsVQ5gnjTrJM4auHx.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/9ihujPyTF8UQGmENeq0Av7XVnwCSaxR5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/kRrVumyZxJ0sCDdw8SE41GPFiXH9A6Qf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/e6e5e8349a9ac186075d5b6a4ebccdb4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/jtWDhy76kqJRHL53exn9NdgwBXmEZP8C.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/agwPE3YA5T7m8ZRFJ0pr6Ls9vBHQfu2U.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/81JwVK5ExjTD3fysWLMSmeNkFapAuP4X.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/tjXnEVd7F801BxpSavCZNL2M3zDiRcfA.jpg"
+   ],
+   "fetched": "2026-12-18T15:21:57.986371+00:00"
+  },
+  "1139828": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1139828",
+   "name": "Nendoroid Seia Yurizono",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Blue Archive",
+   "maker": "Good Smile Company",
+   "sculptor": "",
+   "paint": "",
+   "price": 7600,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-03-25",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/ApMtfDXbexkrL9ZgjvQEKB4mJdC7hSVy.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/ApMtfDXbexkrL9ZgjvQEKB4mJdC7hSVy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/SwqMhDeRaHU9tNJrdCVfjQ2nsu1Yg8EB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/bKiE3fxm4QuHqLXjvZsgGSRYNr0y87p9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/5cf06H1FNBVTbSExsdqtX9vJjePLMiwZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/LweMvQnbgD6W5zFqkJTpU97fAZsaBiS2.jpg"
+   ],
+   "fetched": "2026-12-18T15:22:04.198190+00:00"
+  },
+  "1139183": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1139183",
+   "name": "Nendoroid Miyabi Hoshimi",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Zenless Zone Zero",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "LU",
+   "paint": "",
+   "price": 7700,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2025-12-17",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/596d2681bfe0010b2712e5d5806db348.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/596d2681bfe0010b2712e5d5806db348.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/vTXNycRiGzDeBKqaPYW3M2AsLbCF7gfn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/DjUutx4YXhScNVgm3LpEWBF5Rr8ZazAC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/bF163ciZSkXGxBzy2sgDpHtahJA7vWd4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/zF86k7hgTJmHv12yuXGPeCwZaNKr4tY5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/eGPfmWvC9VUFu2iw1Yd3Ens6Bpk4SJc0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/m3ic6f9vRb14tLUrhxXWHzKDwuJkgC2j.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/Naen42FzdQKZwXDSPm6kEvbW9iHsgpTJ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/V6qp3CHxzgksMdiA4Z2byN8L5crYBfGe.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/jH2NTtUGV1J7LanuXB4M9fchAmkgFSyq.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/GUJHQCyaucK2qPwdvkbxFWi6gDL3BXt9.jpg"
+   ],
+   "fetched": "2026-12-18T15:22:10.739040+00:00"
+  },
+  "1148289": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Kommy",
+   "cat": "other figures",
+   "fetched": "2026-12-18T15:22:16.725636+00:00"
+  },
+  "1148288": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Butter",
+   "cat": "other figures",
+   "fetched": "2026-12-18T15:22:22.529955+00:00"
+  },
+  "1148080": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "[Box] Nendoroid Surprise Piapro Characters: Snow Miku Color (6 Pieces)",
+   "cat": "nendoroid surprise",
+   "fetched": "2026-12-18T15:22:28.810406+00:00"
+  },
+  "1147910": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "[Box/Rerelease] Nendoroid Surprise Haikyu!! Nationals Arc (8 Pieces)",
+   "maker": "ORANGE ROUGE",
+   "fetched": "2026-12-18T15:22:35.181354+00:00"
+  },
+  "1147541": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "(Box) Nendoroid Surprise Danganronpa 1.2 Reload (6 Pieces)",
+   "cat": "nendoroid surprise",
+   "fetched": "2026-12-18T15:22:41.335475+00:00"
+  },
+  "1147382": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "PLAMAX REINDEER-F",
+   "cat": "plamax",
+   "fetched": "2026-12-18T15:22:47.519982+00:00"
+  },
+  "1147375": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hane Ame Fox Pet Girlfriend Plushie",
+   "maker": "Hane Ame",
+   "fetched": "2026-12-18T15:22:53.734615+00:00"
+  },
+  "1147351": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "(Box) Nendoroid Surprise Kasane Teto Collection (6 Pieces)",
+   "cat": "nendoroid surprise",
+   "fetched": "2026-12-18T15:23:00.216805+00:00"
+  },
+  "1147048": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Makina",
+   "maker": "Phat! Company",
+   "fetched": "2026-12-18T15:23:06.447712+00:00"
+  },
+  "1147047": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Chiharu",
+   "maker": "Phat! Company",
+   "fetched": "2026-12-18T15:23:12.805817+00:00"
+  },
+  "1146882": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Mammon",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:18.751807+00:00"
+  },
+  "1146881": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Lucifer",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:24.681457+00:00"
+  },
+  "1146630": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Chocopuni Big 40cm Plushie Kasane Teto: VOICEPEAK Ver.",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:30.895762+00:00"
+  },
+  "1146322": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Shiina Kuze/Towa Yorumi/Nanoha Takamachi/Fate Testarossa Harlaown:Plushie Shiina Kuze",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:38.205210+00:00"
+  },
+  "1145770": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Femme Soule",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:44.511478+00:00"
+  },
+  "1145509": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Chocopuni Plushie Kasane Teto: Synthesizer V AI Ver.",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:50.896494+00:00"
+  },
+  "1145508": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Chocopuni Plushie Kasane Teto",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:23:57.046090+00:00"
+  },
+  "1145506": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Beryl/Mei Lin/Rei:Plushie Beryl",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:24:03.085510+00:00"
+  },
+  "1145340": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145340",
+   "name": "Nendoroid Maomao: Banquet of the Western Capital Ver. [Basic]",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "The Apothecary Diaries",
+   "maker": "Good Smile Company",
+   "sculptor": "Hayato Kojima",
+   "paint": "",
+   "price": 3900,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2027-01-27",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/pLdRE4KcDJMSsUAixPjCye8NqB2v3zTn.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/pLdRE4KcDJMSsUAixPjCye8NqB2v3zTn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/hn2JVS1A9BYKMgTiXtFRH5dv8P643yqW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/caVtJr91GsgEwFixpdvh3meXq8ZfjbDu.jpg"
+   ],
+   "fetched": "2026-12-18T15:24:09.201116+00:00"
+  },
+  "1145327": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145327",
+   "name": "Nendoroid Tomoyo Sakagami",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "CLANNAD",
+   "maker": "Good Smile Company",
+   "sculptor": "Nendoron",
+   "paint": "",
+   "price": 6800,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/etzc8w6niHFBkS5f0Wu4xDQjhq3XG9Md.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/etzc8w6niHFBkS5f0Wu4xDQjhq3XG9Md.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/y8ACbEMagS1qJFVxjGw2YTU3uDBzdfNX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/gbaz7SKfmrHMChtJDdy0RViQx2WuvGkN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/5zJtWS76HLP1NwAfr2Ym8VyQ9beXRh0C.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/Z3bg8LzpGkUyXHVjitfFxREhNYdwCJvm.jpg"
+   ],
+   "fetched": "2026-12-18T15:24:15.304210+00:00"
+  },
+  "1145021": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Cardcaptor Sakura: Clear Card Acrylic Keychain with Mirror A/B/C/D/E/F:Cardcaptor Sakura: Clear Card Acrylic Keychain with Mirror A",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:24:21.871380+00:00"
+  },
+  "1145020": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Sitting Plushie Suze/Retro:Sitting Plushie Suze",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:24:27.970826+00:00"
+  },
+  "1144722": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Matsurika no Kei Collectible Ribbon Acrylic Keychain",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:24:33.926674+00:00"
+  },
+  "1144721": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Matsurika no Kei Collectible Glitter Acrylic Block",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:24:40.242220+00:00"
+  },
+  "1144717": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Olympia Soirée Collectible Ribbon Acrylic Keychain",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:24:46.638211+00:00"
+  },
+  "1144716": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Olympia Soirée Collectible Glitter Acrylic Block",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:24:52.798305+00:00"
+  },
+  "1144712": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Collar x Malice Collectible Ribbon Acrylic Keychain",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:24:58.872640+00:00"
+  },
+  "1144711": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Collar x Malice Collectible Glitter Acrylic Block",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:25:05.123356+00:00"
+  },
+  "1144707": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Piofiore: Fated Memories Collectible Ribbon Acrylic Keychain",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:25:11.275744+00:00"
+  },
+  "1144705": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Piofiore: Fated Memories Collectible Glitter Acrylic Block",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:25:17.734106+00:00"
+  },
+  "1144582": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "(Box) Nendoroid Surprise Astro 1.0 (6 Pieces)",
+   "cat": "nendoroid surprise",
+   "fetched": "2026-12-18T15:25:23.905607+00:00"
+  },
+  "1144486": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Chocopuni Plushie Jinshi",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:25:30.026514+00:00"
+  },
+  "1144348": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Kigurumi Mascot Maomao/Jinshi:Kigurumi Mascot Maomao",
+   "cat": "other",
+   "fetched": "2026-12-18T15:25:36.199845+00:00"
+  },
+  "1144277": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Jia Xichun",
+   "cat": "plushie",
+   "fetched": "2026-12-18T15:25:42.027339+00:00"
+  },
+  "1144198": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Puella Magi Madoka Magica the Movie -Rebellion- Collectible Finger Puppet (5 Pieces)",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:25:47.984486+00:00"
+  },
+  "1144197": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Puella Magi Madoka Magica The Movie -Rebellion- Smartphone Strap (5 Pieces)",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:25:53.932252+00:00"
+  },
+  "1144166": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Hyper Body Cinderella (Full Contact Ver.)",
+   "cat": "action figure",
+   "fetched": "2026-12-18T15:26:00.258039+00:00"
+  },
+  "1144162": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Anchorage: A Drink with a Ship",
+   "maker": "Luminous Box",
+   "fetched": "2026-12-18T15:26:06.487793+00:00"
+  },
+  "1144161": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Unzen: A Drink with a Ship",
+   "maker": "Luminous Box",
+   "fetched": "2026-12-18T15:26:12.638819+00:00"
+  },
+  "1144134": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144134",
+   "name": "Nendoroid Rupa",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "GIRLS BAND CRY",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "Karaage",
+   "paint": "",
+   "price": 7500,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/C1KdxErS6kgjesM7Bcu8XnWa20DANqY9.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/C1KdxErS6kgjesM7Bcu8XnWa20DANqY9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/CKGVY0X7U2x46apm83ecjQTHsNrJw5DP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/NefAJVk75vgHbDrn4WGcCKZmRiS3x2dU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/zNZicxUjeKmB9AkThCX8Gvq53HD246fL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/LuTNbxgpefyRi6CXdESQAM4KaHh71F9D.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/vtTjwB6pRDVKQamfh13PUHLbcu0qrxzd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/X5R6rHg39PafASB1hE7GxdKFscpv0WUC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/M1x8kLXj6fnRuQPz74cHJYN93ysdCbiG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/nS9gZLjRFDM8eftPmYsh32WdNzCk7b6U.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:18.738824+00:00"
+  },
+  "1144132": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144132",
+   "name": "Nendoroid Tomo Ebizuka",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "GIRLS BAND CRY",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "TOKO",
+   "paint": "",
+   "price": 7500,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/iwuBnWN5d8T0sqLceKh1zC93gM6GQakX.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/iwuBnWN5d8T0sqLceKh1zC93gM6GQakX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/yqtWFmzpf3RSYXAEu7w9sDd5xrgPChNV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/dNSFDZvjJ92eEk7gctfLXG0KTm6CaP8r.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/UJXf13DazAH6WThYCngtr2LB59qcsduR.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/AKa2gn3Qu5fLWUyzDkdq0TE6SBC4js9Y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/2pBuFtRfSaQjEWsbq9VgHTDcdi3v57J0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/scWXqfeC6AmGjzUnJT4RYxiFZV0QLH7b.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/5CkLUbYZ1KjP8Frvdfg9cqVuEtAsp2QM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/Pd2aFYCMLehyDuKUpqw7BtnG546cZrvi.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:24.946184+00:00"
+  },
+  "1144130": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144130",
+   "name": "Nendoroid Subaru Awa",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "GIRLS BAND CRY",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "Jia",
+   "paint": "",
+   "price": 9800,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/W947ERJUkibNcrCsGZYvmnXgafH2VD05.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/W947ERJUkibNcrCsGZYvmnXgafH2VD05.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/cemSMt3bzKqNRPug75sykiQrWBLaVCEY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/1zjrbqBgnfCywiXJxLSF9806HhcEuGAM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/8F349m7NUKfsi1y0LJR6pHSZgnW2rXqw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/VJThbSYx1P3gyFukiNHAwBptqCfUevdL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/4eupJ7z5DZUtdH8bLkq0aYrSEGT2R9QC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/SEbghyCDwk745FH8XjveapRWnLrc6JK9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/fqtkdcVUJ2GXB1g0eTmF6i3D4ZuMYaEH.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/hszLAgRF4283k5Uwpqn7fZBjuKHSNCP0.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:31.063305+00:00"
+  },
+  "1144129": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144129",
+   "name": "Nendoroid Momoka Kawaragi",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "GIRLS BAND CRY",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "Ryu",
+   "paint": "",
+   "price": 7200,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/902f726a23a270dffb36d9efb939672e.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/902f726a23a270dffb36d9efb939672e.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/cc52d2b6dbc8205f8197b920e6d9b2b6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/5357545457912b6f3aab2474b3033818.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/17fed557ad20874138593f51218e19a4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/55dc58594f59b2e471e0f9dc014f78d4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/36babc668dee08d9de70f43284bf6090.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/a40efcfe27faeac291a6970a8b9ea9a9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/02b34ddcf7bdf1f5f3ce20895bd75fbb.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/38348f65a310540a0e3dc432a4287ea1.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:37.034888+00:00"
+  },
+  "1144121": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144121",
+   "name": "Gouden Leeuw",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Azur Lane",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "Miku39",
+   "paint": "TORAMI",
+   "price": 32000,
+   "height": "약 340mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/pPnvCfGeWXugJ7aENT8HMYZQ3kwRS1rK.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/pPnvCfGeWXugJ7aENT8HMYZQ3kwRS1rK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/EJKCAuZxYbpwfM01GD2SzkdtUjvLTgcs.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/dR1WjY98C062QUg4kbvxJHesXprwF7zm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/6XMyQZK1LFkvdDjbG43EgYhcqJPe2nWp.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/6PtENRjhBf4b2y1xqDYu8WA0e9vapCgd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/Mw43Jn9VXptefKSPmjGWvbCgHq67xcuh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/KyDTt02GPSeA74CVdnimkLWRBrQFHp6f.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/YnLAs9tUJ7irTckwd4ZRFpW1qEPKVem3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/6W3qEsV8jd4BNCJeYRbTyu9D5Hg10AXn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/hmrBLFZKkizdaMQ1RAns9bu24XwG6TcW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/bU40ByAZrYxX3zcsLv6Dq2aEfHKP9T8p.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/68FMgnNv2sJt40wyQ3XpZGPV7AqKcujk.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:43.315407+00:00"
+  },
+  "1144118": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144118",
+   "name": "LessMore Taihou: Private Quarters Ver.",
+   "type": "scale",
+   "line": "1/8 scale",
+   "series": "Azur Lane",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "GSAS Production Department",
+   "paint": "roller",
+   "price": 8500,
+   "height": "약 229mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/LcQN7id2V984Hzpx6ewDFgr5f1CjPGyU.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/LcQN7id2V984Hzpx6ewDFgr5f1CjPGyU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/sFVfxYT3bqeNEPiyhGutM8cjwk0QW4n6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/1JwF6v4ASNhYqt0kb3zVQXcLZGDmja5R.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/t6xUwAuSMHK7Ppqzh1T2WLDZndkQsE5N.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/LB8Kb1GHETCzwgVPqNk3rn5Rcu4vaxUQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/6mtR835hdMXk1YyTKLGSDjrfUnAQFE7e.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/NKeai5b8VdWSfPB3FLG1CZvU0D67jTkx.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:48.992595+00:00"
+  },
+  "1144096": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144096",
+   "name": "Nendoroid Helm",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "GODDESS OF VICTORY: NIKKE",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "MiliJun",
+   "paint": "",
+   "price": 8690,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2027-01-13",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/X6vVFQE8iPqeBaWkc0GfwDA4KJY2ugjU.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/X6vVFQE8iPqeBaWkc0GfwDA4KJY2ugjU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/SX5UE7fy0wueYLmDd34ajzNPntWvbxrV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/KBFws7A3pxvX8ntMi9QrYNTqDUeCgh5J.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/UBAyp0KuChiV49dGF3eTqQSNZfsP2Xcz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/0iTz1nqM2wHaYDSm9d4UpJ3KVuRgX7hF.jpg"
+   ],
+   "fetched": "2026-12-18T15:26:54.917313+00:00"
+  },
+  "1143941": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1143941",
+   "name": "Nendoroid Kei Tendou",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Blue Archive",
+   "maker": "Good Smile Company",
+   "sculptor": "Shichibee (Matsuda Model)",
+   "paint": "",
+   "price": 7800,
+   "height": "약 100mm",
+   "releases": [],
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/MpwEH8VsRbtcTe2hkXmKfGd970qiPuaA.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/MpwEH8VsRbtcTe2hkXmKfGd970qiPuaA.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/9X3CuxV7E1DG8p5ULevaygt6mnAf2MKZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/mvET24e8FS9jUVxCznrP6A3sdatfqZpM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/4WamkPVxGwj7d9SeuFHDAi2cn608ys3J.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/B0wkTCfUZpHgYaXzdbq3DAxLWcQR9rJ8.jpg"
+   ],
+   "fetched": "2026-12-18T15:27:01.014215+00:00"
+  },
+  "1143900": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Natsu (Band) Shirt",
+   "cat": "goods",
+   "fetched": "2026-12-18T15:27:06.800938+00:00"
+  },
+  "1143787": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Puella Magi Madoka Magica The Movie -Rebellion- Hoodie Ultimate Madoka/Homura Akemi:Puella Magi Madoka Magica The Movie -Rebellion- Hoodie Ultimate Madoka",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-18T15:27:13.433701+00:00"
+  },
+  "1143752": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "(Box) Hatsune Miku x Katsushika Hokusai iXima Instant Photo Card (8 Pieces)",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:19.576719+00:00"
+  },
+  "1143751": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Instant Photo Card",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:25.423262+00:00"
+  },
+  "1143672": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Hand Towel The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Hand Towel The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:31.521416+00:00"
+  },
+  "1143671": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Postcard A/B/C/D/E/F/G/H:Hatsune Miku x Katsushika Hokusai iXima Postcard The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:39.003898+00:00"
+  },
+  "1143670": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Die-Cut Acrylic Stand A/B/C/D/E/F/G/H:Hatsune Miku x Katsushika Hokusai iXima Die-Cut Acrylic Stand The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:46.176604+00:00"
+  },
+  "1143669": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Hand Fan The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Hand Fan The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:52.265161+00:00"
+  },
+  "1143667": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Tote Bag The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Tote Bag The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:27:58.913463+00:00"
+  },
+  "1143666": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Pouch The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Pouch The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:28:05.389901+00:00"
+  },
+  "1143665": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Bath Towel The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Bath Towel The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:28:11.929179+00:00"
+  },
+  "1143664": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Canvas Art The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Canvas Art The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:28:18.218991+00:00"
+  },
+  "1143663": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Hatsune Miku x Katsushika Hokusai iXima Mousepad The Great Wave off Kanagawa/Fine Wind, Clear Morning:Hatsune Miku x Katsushika Hokusai iXima Mousepad The Great Wave off Kanagawa",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:28:24.499711+00:00"
+  },
+  "1143662": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "(Box) Hatsune Miku x Katsushika Hokusai iXima Shikishi (8 Pieces)",
+   "maker": "Presence CO., LTD.",
+   "fetched": "2026-12-18T15:28:30.682847+00:00"
+  },
+  "1143579": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "BanG Dream! Mugendai Mewtype Souvenir Jacket (M/L/XL/XXL):BanG Dream! Mugendai Mewtype Souvenir Jacket (M)",
+   "cat": "apparel (excluding t-shirts)",
+   "fetched": "2026-12-18T15:28:37.336526+00:00"
+  },
+  "1143578": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "BanG Dream! Ave Mujica Souvenir Jacket (M/L/XL/XXL):BanG Dream! Ave Mujica Souvenir Jacket (M)",
+   "cat": "apparel (excluding t-shirts)",
+   "fetched": "2026-12-18T15:28:44.073212+00:00"
+  },
+  "1143577": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "BanG Dream! It's MyGO!!!!! Souvenir Jacket (M/L/XL/XXL):BanG Dream! It's MyGO!!!!! Souvenir Jacket (M)",
+   "cat": "apparel (excluding t-shirts)",
+   "fetched": "2026-12-18T15:28:50.065388+00:00"
+  },
+  "1143575": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "BanG Dream! Morfonica Souvenir Jacket (M/L/XL/XXL):BanG Dream! Morfonica Souvenir Jacket (M)",
+   "cat": "apparel (excluding t-shirts)",
+   "fetched": "2026-12-18T15:28:57.046845+00:00"
+  },
+  "1143574": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "BanG Dream! Roselia Souvenir Jacket (M/L/XL/XXL):BanG Dream! Roselia Souvenir Jacket (M)",
+   "cat": "apparel (excluding t-shirts)",
+   "fetched": "2026-12-18T15:29:03.886047+00:00"
+  },
+  "1143573": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "BanG Dream! Poppin’Party Souvenir Jacket (M/L/XL/XXL):BanG Dream! Poppin’Party Souvenir Jacket (M)",
+   "cat": "apparel (excluding t-shirts)",
+   "fetched": "2026-12-18T15:29:10.339025+00:00"
+  },
+  "1143266": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Nendoroid Surprise Danganronpa 1.2 Reload",
+   "cat": "nendoroid surprise",
+   "fetched": "2026-12-18T15:29:16.460865+00:00"
+  },
+  "1142866": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "St. Louis: Bunny Ver.",
+   "maker": "FREEing",
+   "fetched": "2026-12-18T15:29:22.490361+00:00"
+  },
+  "1142746": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "(Box) Nendoroid Surprise Sakura Kinomoto Collection (6 Pieces)",
+   "cat": "nendoroid surprise",
+   "fetched": "2026-12-18T15:29:29.147841+00:00"
+  },
+  "1142719": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Cheshire & Formidable & Sirius Punipuni Plushie Set",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-18T15:29:35.442575+00:00"
+  },
+  "1142718": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Sirius Punipuni Plushie",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-18T15:29:41.469755+00:00"
+  },
+  "1142717": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Formidable Punipuni Plushie",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-18T15:29:47.698766+00:00"
+  },
+  "1142716": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Cheshire Punipuni Plushie",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-18T15:29:53.713047+00:00"
+  },
+  "1142498": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "POP UP PARADE SP Big Daddy and Little Sister",
+   "cat": "pop up parade sp",
+   "fetched": "2026-12-18T15:30:00.205734+00:00"
+  },
+  "1142470": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "POP UP PARADE Nagisa Furukawa L Size",
+   "cat": "pop up parade",
+   "fetched": "2026-12-18T15:30:07.034877+00:00"
+  },
+  "1142469": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "MODEROID Gatcha Spartan Unite Color Ver.",
+   "cat": "moderoid",
+   "fetched": "2026-12-18T15:30:13.240165+00:00"
+  },
+  "1142464": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Mini Memory Fern & Stark",
+   "cat": "other figures",
+   "fetched": "2026-12-18T15:30:19.448650+00:00"
+  },
+  "1142457": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "POP UP PARADE SP Caitlyn",
+   "cat": "pop up parade",
+   "fetched": "2026-12-18T15:30:25.508342+00:00"
   }
  },
  "runs": [
@@ -1191,88 +2356,48 @@
    "fetched": 120,
    "frontier": 421,
    "ok": 33
+  },
+  {
+   "at": "2026-12-18T15:30:29.508689+00:00",
+   "known": 451,
+   "fetched": 120,
+   "frontier": 455,
+   "ok": 47
   }
  ],
  "frontier": [
-  "1148289",
-  "1148288",
-  "1148080",
-  "1147910",
-  "1147541",
-  "1147382",
-  "1147375",
-  "1147351",
-  "1147048",
-  "1147047",
-  "1146882",
-  "1146881",
-  "1146630",
-  "1146322",
-  "1145770",
-  "1145509",
-  "1145508",
-  "1145506",
-  "1145340",
-  "1145327",
-  "1145021",
-  "1145020",
-  "1144722",
-  "1144721",
-  "1144717",
-  "1144716",
-  "1144712",
-  "1144711",
-  "1144707",
-  "1144705",
-  "1144582",
-  "1144486",
-  "1144348",
-  "1144277",
-  "1144198",
-  "1144197",
-  "1144166",
-  "1144162",
-  "1144161",
-  "1144134",
-  "1144132",
-  "1144130",
-  "1144129",
-  "1144121",
-  "1144118",
-  "1144096",
-  "1143941",
-  "1143900",
-  "1143787",
-  "1143752",
-  "1143751",
-  "1143672",
-  "1143671",
-  "1143670",
-  "1143669",
-  "1143667",
-  "1143666",
-  "1143665",
-  "1143664",
-  "1143663",
-  "1143662",
-  "1143579",
-  "1143578",
-  "1143577",
-  "1143575",
-  "1143574",
-  "1143573",
-  "1143266",
-  "1142866",
-  "1142746",
-  "1142719",
-  "1142718",
-  "1142717",
-  "1142716",
-  "1142498",
-  "1142470",
-  "1142469",
-  "1142464",
-  "1142457",
+  "1148027",
+  "1148026",
+  "1147969",
+  "1147696",
+  "1147659",
+  "1147415",
+  "1147385",
+  "1147384",
+  "1147381",
+  "1147372",
+  "1147371",
+  "1147334",
+  "1147333",
+  "1147332",
+  "1146890",
+  "1146889",
+  "1146449",
+  "1145830",
+  "1145829",
+  "1145338",
+  "1143794",
+  "1143792",
+  "1143791",
+  "1143790",
+  "1143789",
+  "1143668",
+  "1143572",
+  "1143268",
+  "1143267",
+  "1143259",
+  "1143258",
+  "1142652",
   "1142454",
   "1142377",
   "1142364",
@@ -1291,27 +2416,35 @@
   "1142183",
   "1142180",
   "1142178",
+  "1142130",
   "1142123",
+  "1142097",
   "1142073",
   "1142037",
+  "1142035",
   "1141837",
   "1141834",
   "1141791",
+  "1141781",
   "1141780",
   "1141752",
+  "1141749",
   "1141711",
   "1141709",
   "1141708",
   "1141688",
+  "1141675",
   "1141670",
   "1141651",
   "1141627",
   "1141582",
   "1141569",
   "1141541",
+  "1141501",
   "1141481",
   "1141474",
   "1141473",
+  "1141459",
   "1141437",
   "1141434",
   "1141419",
@@ -1326,8 +2459,11 @@
   "1141244",
   "1141237",
   "1141063",
+  "1141062",
   "1141056",
   "1141055",
+  "1141010",
+  "1141009",
   "1140979",
   "1140976",
   "1140973",
@@ -1336,11 +2472,15 @@
   "1140798",
   "1140748",
   "1140740",
+  "1140737",
   "1140709",
+  "1140699",
   "1140662",
   "1140661",
   "1140634",
   "1140623",
+  "1140556",
+  "1140554",
   "1140491",
   "1140464",
   "1140343",
@@ -1348,13 +2488,19 @@
   "1140305",
   "1140304",
   "1140284",
+  "1140283",
+  "1140217",
   "1140162",
   "1140102",
+  "1140080",
+  "1139934",
   "1139898",
   "1139831",
   "1139829",
-  "1139828",
+  "1139819",
   "1139639",
+  "1139628",
+  "1139623",
   "1139582",
   "1139581",
   "1139573",
@@ -1365,20 +2511,27 @@
   "1139341",
   "1139339",
   "1139253",
-  "1139183",
+  "1139182",
+  "1139159",
+  "1139158",
   "1139129",
   "1139128",
   "1139084",
+  "1139075",
+  "1139074",
+  "1139073",
   "1139066",
+  "1139043",
   "1139029",
   "1139014",
   "1139013",
   "1139009",
   "1139008",
   "1138993",
+  "1138878",
   "1138865",
+  "1138835",
   "1138793",
-  "1138766",
   "1138763",
   "1138637",
   "1138628",
@@ -1386,18 +2539,28 @@
   "1138626",
   "1138625",
   "1138612",
+  "1138609",
   "1138588",
   "1138587",
   "1138583",
   "1138582",
+  "1138516",
   "1138405",
   "1138396",
   "1138395",
+  "1138375",
   "1138258",
+  "1138228",
   "1138211",
   "1138207",
   "1138144",
   "1138124",
+  "1138045",
+  "1138037",
+  "1138011",
+  "1138010",
+  "1138009",
+  "1137984",
   "1137955",
   "1137910",
   "1137880",
@@ -1411,18 +2574,25 @@
   "1137526",
   "1137495",
   "1137372",
+  "1137322",
   "1137314",
+  "1137295",
   "1137233",
   "1137150",
   "1137074",
   "1137032",
+  "1136987",
   "1136969",
   "1136930",
   "1136876",
   "1136868",
+  "1136853",
   "1136797",
   "1136796",
+  "1136767",
   "1136758",
+  "1136756",
+  "1136700",
   "1136675",
   "1136496",
   "1136430",
@@ -1432,6 +2602,7 @@
   "1136204",
   "1136203",
   "1136091",
+  "1136084",
   "62205",
   "62183",
   "62131",
@@ -1439,33 +2610,41 @@
   "62079",
   "62067",
   "62048",
+  "61962",
   "61806",
   "61805",
   "61747",
   "61712",
   "61693",
+  "61630",
   "61554",
+  "61550",
+  "61434",
+  "61433",
   "61340",
   "61333",
+  "61323",
+  "61296",
   "61236",
   "61235",
   "61234",
   "61233",
   "61199",
+  "61099",
   "61059",
   "61056",
   "61054",
-  "60897",
   "60870",
   "60825",
   "60823",
   "60789",
   "60714",
+  "60625",
+  "60611",
   "60607",
-  "60606",
   "60399",
+  "60368",
   "60354",
-  "60342",
   "60266",
   "60187",
   "60128",
@@ -1477,6 +2656,7 @@
   "59292",
   "59101",
   "57702",
+  "57599",
   "57522",
   "57521",
   "57519",
@@ -1491,10 +2671,10 @@
   "56347",
   "56329",
   "56112",
-  "56111",
   "56036",
   "56028",
   "56026",
+  "56002",
   "55964",
   "55962",
   "55961",
@@ -1507,27 +2687,36 @@
   "54787",
   "54786",
   "54528",
-  "45694",
   "44797",
   "36449",
+  "36342",
   "36338",
   "36321",
   "36282",
   "36204",
+  "35826",
   "35685",
   "35648",
   "35620",
+  "35143",
   "34663",
   "34654",
   "15398",
   "14463",
   "12996",
   "12988",
+  "12940",
   "12915",
+  "12914",
+  "12909",
   "12900",
   "12841",
+  "12840",
   "12832",
+  "12821",
   "12815",
+  "12813",
+  "12760",
   "12729",
   "12722",
   "12721",
@@ -1542,6 +2731,7 @@
   "12509",
   "12496",
   "12490",
+  "12468",
   "12428",
   "12348",
   "12290",
@@ -1560,6 +2750,8 @@
   "11697",
   "11590",
   "11566",
+  "11554",
+  "11437",
   "11430",
   "11404",
   "11212",
@@ -1571,18 +2763,24 @@
   "10898",
   "10873",
   "10763",
+  "10757",
+  "10745",
   "10540",
   "10434",
   "10307",
+  "10250",
   "10214",
   "10213",
   "10163",
   "10133",
   "9995",
+  "9934",
   "9817",
   "9805",
   "9696",
   "9667",
+  "9522",
+  "9401",
   "9200",
   "9140",
   "8506",
@@ -1603,9 +2801,17 @@
   "6295",
   "6072",
   "5625",
+  "5554",
   "5200",
+  "5028",
+  "5026",
+  "4910",
   "4755",
+  "4338",
+  "4337",
   "4242",
+  "4180",
+  "4134",
   "3787",
   "3700",
   "3668",
