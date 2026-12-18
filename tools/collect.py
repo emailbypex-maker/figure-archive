@@ -2,7 +2,8 @@
 
 지키는 원칙 (굿스마일 이용약관 제13조: 서버 부정 접근 금지, 서비스 운영 방해 금지)
 - robots.txt 를 매번 읽고, 허용되지 않은 주소는 가져오지 않는다.
-- 상품 주소는 사이트가 공개한 sitemap 에서만 얻는다. 번호를 하나씩 대입해 보는 방식은 쓰지 않는다.
+- 상품 주소는 sitemap(있을 때)과, 이미 방문한 공식 페이지에 걸린 상품 링크에서만 얻는다.
+  번호를 하나씩 대입해 보는 방식은 쓰지 않는다.
 - 요청 사이에 DELAY 초를 쉬고, 한 번 실행에 MAX_PAGES 개까지만 가져온다.
 - 이미지 파일은 내려받지 않는다. 공식 이미지 주소만 기록한다.
 - 가져오는 값은 상품명, 시리즈, 제조사, 가격, 발매월, 사양 같은 사실 정보뿐이다. 설명 문구는 저장하지 않는다.
@@ -21,6 +22,8 @@ UA = 'FigureArchiveBot/0.1 (+https://emailbypex-maker.github.io/figure-archive/)
 DELAY = float(os.environ.get('DELAY', '4'))
 MAX_PAGES = int(os.environ.get('MAX_PAGES', '120'))
 PRODUCT_RE = re.compile(r'^https://www\.goodsmile\.com/en/product/(\d+)')
+LINK_RE = re.compile(r'(?:https://www\.goodsmile\.com)?/en/product/(\d+)')
+SEEDS = [SITE + '/en', SITE + '/en/products']
 
 
 def log(*a):
@@ -165,6 +168,26 @@ def main():
         return
     urls = sitemap_products(rp, maps)
     log('sitemap 상품 주소', len(urls))
+    # 링크 따라가기: 공식 첫 화면·목록 페이지와 이미 아는 상품 페이지에 걸린 상품 링크를 모은다
+    frontier = set(st.get('frontier', []))
+    try:
+        cur = json.load(open(os.path.join(ROOT, 'data', 'products.json')))
+        frontier |= {m.group(1) for x in cur for m in [LINK_RE.search(x.get('u', ''))] if m}
+    except Exception:
+        pass
+    for sd in SEEDS:
+        if not rp.can_fetch(UA, sd):
+            continue
+        try:
+            h = get(sd)
+            frontier |= set(LINK_RE.findall(h))
+            os.makedirs(PROBE, exist_ok=True)
+            open(os.path.join(PROBE, 'seed_' + sd.rsplit('/', 1)[-1] + '.html'), 'w').write(h)
+            log('seed', sd, '상품 링크', len(set(LINK_RE.findall(h))))
+        except Exception as e:
+            log('seed 실패', sd, e)
+        time.sleep(DELAY)
+    urls = list(dict.fromkeys(urls + [f'{SITE}/en/product/{p}' for p in frontier]))
     todo = [u for u in urls if PRODUCT_RE.match(u).group(1) not in st['items']]
     todo.sort(key=lambda u: -int(PRODUCT_RE.match(u).group(1)))   # 최신 번호부터
     # 이미 모은 상품 중 발매 예정인 것은 조금씩 다시 확인 (발매월·가격 변경 반영)
@@ -186,13 +209,16 @@ def main():
             continue
         if len(os.listdir(PROBE)) < 2:
             open(os.path.join(PROBE, f'{pid}.html'), 'w').write(h)   # 파서 점검용 샘플 2개만 보관
+        found = set(LINK_RE.findall(h)) - {pid}
+        frontier |= found
         it = parse(pid, u, h)
         it['fetched'] = datetime.now(timezone.utc).isoformat()
         st['items'][pid] = it
         n += 1
         log(pid, 'ok' if it.get('ok') else it.get('why'), it.get('name', '')[:60])
         time.sleep(DELAY)
-    st['runs'].append({'at': datetime.now(timezone.utc).isoformat(), 'sitemap': len(urls), 'fetched': n,
+    st['frontier'] = sorted(frontier - set(st['items']), key=int, reverse=True)[:5000]
+    st['runs'].append({'at': datetime.now(timezone.utc).isoformat(), 'known': len(urls), 'fetched': n, 'frontier': len(st['frontier']),
                        'ok': sum(1 for v in st['items'].values() if v.get('ok'))})
     st['runs'] = st['runs'][-30:]
     json.dump(st, open(OUT, 'w'), ensure_ascii=False, indent=1)
