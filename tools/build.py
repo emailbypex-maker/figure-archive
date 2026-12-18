@@ -17,6 +17,9 @@ byurl={it.get('url','').rstrip('/'):it for it in COL['items'].values() if it.get
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
     if it and it.get('images'): x['g']=it['images']
+    if it:
+        for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline')):
+            if not x.get(f) and it.get(g): x[f]=it[g]
 def slug(t): return 's-'+hashlib.md5(t.encode()).hexdigest()[:8]
 def color(t): h=int(hashlib.md5(t.encode()).hexdigest()[:6],16); return '#%02x%02x%02x'%(60+h%120,60+(h>>8)%120,60+(h>>16)%120)
 for pid,it in sorted(COL['items'].items()):
