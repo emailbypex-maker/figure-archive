@@ -14,6 +14,7 @@ def slug(t): return 's-'+hashlib.md5(t.encode()).hexdigest()[:8]
 def color(t): h=int(hashlib.md5(t.encode()).hexdigest()[:6],16); return '#%02x%02x%02x'%(60+h%120,60+(h>>8)%120,60+(h>>16)%120)
 for pid,it in sorted(COL['items'].items()):
     if not it.get('ok') or it.get('url','').rstrip('/') in known: continue
+    if re.search(r'figmaplus|parts set|base parts|option parts|face plate',it['name'],re.I): continue
     ser=it.get('series') or '기타'
     k=slug(ser)
     W.setdefault(k,{'n':ser,'s':'원작','c':color(ser),'k':''})
