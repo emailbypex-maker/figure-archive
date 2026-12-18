@@ -52,7 +52,9 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .adb.top{margin-top:10px;min-height:64px}
 .hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:10px}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
-.car{position:relative;border-radius:16px;overflow:hidden}
+.car{position:relative;border-radius:16px;overflow:hidden;display:grid;min-height:320px}
+.car .slides{height:100%}
+.car .ban{height:100%}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
 .ban{flex:0 0 100%;scroll-snap-align:start;position:relative;color:#fff;display:flex;align-items:flex-end;min-height:320px;padding:22px 22px 46px;cursor:pointer;border:0;text-align:left}
