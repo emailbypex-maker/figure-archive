@@ -12,6 +12,7 @@ e=html.escape
 known={x.get('u','').rstrip('/') for x in D}
 KO=json.load(open(P('data','ko.json'))) if os.path.exists(P('data','ko.json')) else {}
 SK=json.load(open(P('data','series_ko.json'))) if os.path.exists(P('data','series_ko.json')) else {}
+RL=json.load(open(P('data','releases.json'))) if os.path.exists(P('data','releases.json')) else {}
 byurl={it.get('url','').rstrip('/'):it for it in COL['items'].values() if it.get('url')}
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
@@ -28,7 +29,7 @@ for pid,it in sorted(COL['items'].items()):
     k=sk.get('key') or slug(ser)
     W.setdefault(k,{'n':sk.get('n',ser),'s':'원작','c':color(ser),'k':ser})
     x={'id':'g'+pid,'w':k,'n':ko.get('n',it['name']),'o':it['name'],'c':ko.get('c',it.get('character','')),'mk':it.get('maker') or 'Good Smile Company',
-       't':it['type'],'ln':it.get('line',''),'y':it.get('price') or 0,'r':it.get('releases',[]),'u':it['url'],'k':'','raw':True}
+       't':it['type'],'ln':it.get('line',''),'y':it.get('price') or 0,'r':RL.get(pid) or it.get('releases',[]),'u':it['url'],'k':'','raw':True}
     for a,b in (('img','image'),('h','height'),('sc','sculptor'),('pt','paint')):
         if it.get(b): x[a]=it[b]
     if it.get('tax'): x['tx']=it['tax']
