@@ -190,11 +190,22 @@ def parse(pid, url, h):
     if img.startswith('/'):
         img = SITE + img
     dd = re.search(r'"reservation_deadline":"(\d{4}-\d{2}-\d{2})', h)
+    imgs = []
+    cands = re.findall(r'allMediaItems\s*=\s*(\[.*?\]);', h, re.S)
+    if cands:
+        try:
+            for m in json.loads(max(cands, key=len)):
+                if m.get('type') == 'image' and m.get('url'):
+                    u2 = m['url'].replace('\\/', '/')
+                    imgs.append(SITE + u2 if u2.startswith('/') else u2)
+        except Exception:
+            pass
+    imgs = list(dict.fromkeys(imgs))[:12]
     return {
         'ok': bool(name), 'url': url.split('?')[0], 'name': name, 'type': typ, 'line': line,
         'series': field(t, 'Series'), 'maker': brand, 'sculptor': field(t, 'Sculptor'), 'paint': field(t, 'Paintwork'),
         'price': price, 'height': f'약 {hm.group(1)}mm' if hm else '', 'releases': releases(t),
-        'deadline': dd.group(1) if dd else '', 'image': img,
+        'deadline': dd.group(1) if dd else '', 'image': img, 'images': imgs,
     }
 
 
@@ -234,7 +245,17 @@ def main():
     now = datetime.now().strftime('%Y-%m')
     recheck = [v['url'] for v in st['items'].values() if v.get('ok') and v.get('releases') and v['releases'][-1][0] >= now]
     recheck.sort(key=lambda u: st['items'][PRODUCT_RE.match(u).group(1)].get('fetched', ''))
-    plan = todo[:MAX_PAGES] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
+    # 갤러리용 사진 목록이 없는 기존 상품을 먼저 다시 가져온다 (검수 상품 포함)
+    cur_ids = set()
+    try:
+        cur_ids = {m.group(1) for x in json.load(open(os.path.join(ROOT, 'data', 'products.json'))) for m in [PRODUCT_RE.match(x.get('u', ''))] if m}
+    except Exception:
+        pass
+    need = [f'{SITE}/en/product/{k}' for k, v in st['items'].items() if (v.get('ok') or k in cur_ids) and 'images' not in v]
+    need += [f'{SITE}/en/product/{k}' for k in cur_ids if k not in st['items']]
+    need = list(dict.fromkeys(need))
+    todo = [u for u in todo if u not in need]
+    plan = need[:MAX_PAGES] + todo[:max(0, MAX_PAGES - len(need))] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
     os.makedirs(PROBE, exist_ok=True)
     n = 0
     for u in plan:
