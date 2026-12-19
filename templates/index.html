@@ -417,7 +417,7 @@ const bgc=c=>`background:radial-gradient(120% 90% at 50% 100%,${c}55,${c}18 60%,
 const art=x=>SV[x.t](W[x.w].c);
 const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
-const pc=x=>{const[c,l]=st(x);return `<button class="pc" data-id="${x.id}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div><span class="ln">${TN[x.t]}</span></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span></button>`};
+const pc=x=>{const[c,l]=st(x);return `<a class="pc" href="p/${x.id}.html" data-id="${x.id}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div><span class="ln">${TN[x.t]}</span></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span></a>`};
 const MAIN=x=>x.t==='nendo'||x.t==='scale';
 const B=D.filter(MAIN);
 const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0]));
@@ -529,7 +529,7 @@ document.body.addEventListener('click',e=>{
  const tb=e.target.closest('[data-tab]');if(tb){tab=tb.dataset.tab;grid();return}
  const r=e.target.closest('[data-rm]');if(r){SEL[r.dataset.rm].delete(r.dataset.v);all();return}
  const c=e.target.closest('a[data-cat]');if(c){FS.forEach(f=>SEL[f[0]].clear());SEL.st.add(c.dataset.cat);all();return}
- const p=e.target.closest('[data-id]');if(p&&!p.closest('#box'))openD(p.dataset.id);
+ const p=e.target.closest('[data-id]');if(p&&!p.closest('#box')&&p.tagName!=='A'){e.preventDefault();location.href='p/'+p.dataset.id+'.html'}
 });
 $('q').addEventListener('input',all);
 {const u=/*MAIL_U*/'',h=/*MAIL_H*/'';if(u)$('ct').innerHTML=`<a href="mailto:${u}@${h}">${u}@${h}</a>`}
