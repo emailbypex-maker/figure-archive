@@ -24,7 +24,7 @@ SHOPS = {
     '호비랜드푸치': 'https://www.hobbylandpuch.com',
     '오라오라피규어': 'https://oraora.kr',
 }
-SKIP_WORDS = ('중고', '랜덤', '러버', '마스코트', '아크릴', '키링', '쿠션', '플러스', '파츠', '교환', '특전만', '단품 특전')
+SKIP_WORDS = ('넨도로이드돌', '넨도로이드 돌', '인형', '굿즈', '봉제', '중고', '랜덤', '러버', '마스코트', '아크릴', '키링', '쿠션', '플러스', '파츠', '교환', '특전만', '단품 특전')
 
 
 def log(*a):
@@ -52,6 +52,18 @@ def products():
     s = open(P('index.html'), encoding='utf-8').read()
     i = s.index('const D=')
     return json.loads(s[i + 8:s.index(';\n', i)])
+
+
+def works():
+    s = open(P('index.html'), encoding='utf-8').read()
+    i = s.index('const W=')
+    return json.loads(s[i + 8:s.index(';', s.index('}};', i)) if '}};' in s[i:i+200000] else s.index(';\n', i)])
+
+
+try:
+    W = works()
+except Exception:
+    W = {}
 
 
 def clean(t):
@@ -87,7 +99,9 @@ def match(x, cands):
     ok = []
     for no, name in cands:
         n = norm(name)
-        if key not in n or any(w in name for w in SKIP_WORDS):
+        wn = norm(W.get(x['w'], {}).get('n', ''))
+        n_wo = n.replace(wn, ' ') if wn and wn not in key else n
+        if key not in n_wo or any(w in name for w in SKIP_WORDS):
             continue
         if x['t'] == 'nendo':
             if '넨도로이드' not in name and 'nendoroid' not in n:
@@ -169,6 +183,17 @@ def main():
                 ent.setdefault('_tried', {})[shop] = today.isoformat()
                 log(f'  보류 {x["id"]} "{q}" 후보 {len(cands)}개')
             time.sleep(DELAY)
+    # 판매처끼리 넨도로이드·figma 번호가 엇갈리면 그 상품은 전부 연결하지 않는다
+    for pid, ent in L.items():
+        got = {k: v for k, v in ent.items() if not k.startswith('_')}
+        ns = set()
+        for v in got.values():
+            ns |= nums(v['n'])
+        if len(ns) > 1:
+            log(f'  번호 엇갈림 {pid} {sorted(ns)} → 연결 해제')
+            for k in got:
+                ent.pop(k)
+            ent['_conflict'] = sorted(ns)
     json.dump(L, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     linked = sum(1 for v in L.values() for k in v if not k.startswith('_'))
     log('저장: 연결', linked, '건')
