@@ -138,10 +138,12 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .yrs{display:flex;gap:4px;flex-wrap:wrap}
 .yrs a{font-size:13px;font-weight:700;padding:5px 10px;border-radius:99px;background:var(--bg)}
 .cy{margin:18px 0 6px;font-size:24px}
-.cm{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.cmg{display:flex;flex-wrap:wrap;gap:12px}
+.cm{display:grid;grid-template-rows:auto 1fr;gap:8px;padding:12px;background:var(--sf);border:1px solid var(--line);border-radius:12px}
+.cm>div:first-child{display:flex;gap:8px;align-items:baseline}
 .cm>div:first-child b{font-size:18px;display:block}.cm>div:first-child small{color:var(--mut);font-size:12px}
 .cm .grid{display:flex;flex-wrap:wrap;gap:10px 8px}.cm .pc{width:112px}
-@media(max-width:600px){.cm{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cm .pc{width:calc((100vw - 76px)/3)}}
 .rowx>*,.rowx>.pc{flex:0 0 clamp(118px,30vw,150px);scroll-snap-align:start}
 .pc{all:unset;cursor:pointer;display:grid;grid-template-rows:auto 1.25em 2.6em 1.35em 1.3em;align-content:start;gap:3px;min-width:0}
 .pc:focus-visible{outline:3px solid var(--acc);border-radius:12px}
@@ -453,9 +455,9 @@ function calOpen(){
  const g={};B.concat(D.filter(x=>!MAIN(x))).forEach(x=>x.r.forEach(r=>{(g[r[0]]=g[r[0]]||[]).push([x,r[1]])}));
  const ks=Object.keys(g).sort((a,b)=>ym(b)-ym(a)),ys=[...new Set(ks.map(k=>k.slice(0,4)))];
  $('yrs').innerHTML=ys.map(y=>`<a href="#cy-${y}">${y}</a>`).join('');
- let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=`<h3 class="cy" id="cy-${y}">${y}년</h3>`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x])=>pc(x)).join('')}</div></div>`});
+ let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=(py?'</div>':'')+`<h3 class="cy" id="cy-${y}">${y}년</h3><div class="cmg">`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x])=>pc(x)).join('')}</div></div>`});
  const un=D.filter(x=>!x.r.length).length;
- $('calb').innerHTML=h+`<p class="smp" style="margin-top:18px">발매월이 확인되지 않은 ${un}점은 전체 피규어의 "일정 미정" 칸에 있습니다.</p>`;
+ $('calb').innerHTML=h+(py?'</div>':'')+`<p class="smp" style="margin-top:18px">발매월이 확인되지 않은 ${un}점은 전체 피규어의 "일정 미정" 칸에 있습니다.</p>`;
  $('calv').classList.add('on');document.body.style.overflow='hidden';
 }
 function calClose(){$('calv').classList.remove('on');document.body.style.overflow='';if(location.hash==='#cal')history.replaceState(null,'',location.pathname+location.search)}
