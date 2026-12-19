@@ -455,7 +455,7 @@ function calOpen(){
  const g={};B.concat(D.filter(x=>!MAIN(x))).forEach(x=>x.r.forEach(r=>{(g[r[0]]=g[r[0]]||[]).push([x,r[1]])}));
  const ks=Object.keys(g).sort((a,b)=>ym(b)-ym(a)),ys=[...new Set(ks.map(k=>k.slice(0,4)))];
  $('yrs').innerHTML=ys.map(y=>`<a href="#cy-${y}">${y}</a>`).join('');
- let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=(py?'</div>':'')+`<h3 class="cy" id="cy-${y}">${y}년</h3><div class="cmg">`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x])=>pc(x)).join('')}</div></div>`});
+ let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=(py?'</div>':'')+`<h3 class="cy" id="cy-${y}">${y}년</h3><div class="cmg">`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x,kd])=>pc(x).replace(/<span class="sub">[\s\S]*?<\/span>/,`<span class="sub">${esc(kd)} · ${fm(k)}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span>`)).join('')}</div></div>`});
  const un=D.filter(x=>!x.r.length).length;
  $('calb').innerHTML=h+(py?'</div>':'')+`<p class="smp" style="margin-top:18px">발매월이 확인되지 않은 ${un}점은 전체 피규어의 "일정 미정" 칸에 있습니다.</p>`;
  $('calv').classList.add('on');document.body.style.overflow='hidden';
