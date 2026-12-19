@@ -144,12 +144,12 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 </section>
 <style>
 .shb{display:flex;align-items:center;gap:8px;margin-top:16px;padding:10px 12px;background:var(--sf);border:1px solid var(--line);border-radius:12px}
-.shb b{font-size:14px;white-space:nowrap}
-.shs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:2px 0}
+.shb b{font-size:14px;white-space:nowrap;flex:0 0 auto}
+.shs{flex:1 1 auto;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:2px 0}
 .shs a{flex:0 0 auto;font-size:13px;font-weight:700;padding:6px 11px;border-radius:99px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
 .shs a:hover{border-color:var(--red);color:var(--red)}
 .shs a i{font-style:normal;font-size:11px;color:var(--mut);margin-left:4px;font-weight:600}
-.shb small{color:var(--mut);font-size:12px;white-space:nowrap}
+.shb small{color:var(--mut);font-size:12px;white-space:nowrap;flex:0 0 auto}
 @media(max-width:700px){.shb small{display:none}}
 </style>
 <section class="wrap" id="s-shop" aria-label="국내 판매처"><div class="shb"><b>국내 판매처</b><div class="shs" id="shop"></div><small id="shc"></small></div></section>
@@ -410,7 +410,7 @@ rank(B.filter(x=>isUp(x)&&x.y).sort((a,b)=>a.y-b.y).slice(0,5),'m-pop');
 
 /* 곧 발매, 진열장, 입고 예정, 소식 */
 {const u=ups(),seen=new Set(u.map(x=>x.id)),fresh=B.filter(x=>!seen.has(x.id)&&x.raw).sort((a,b)=>b.id.localeCompare(a.id,undefined,{numeric:true})).slice(0,Math.max(0,14-u.length));$('soon').innerHTML=u.map(pc).join('')+(fresh.length?'<div class="sep"><b>새로 등록</b><small>발매월 확인 중</small></div>'+fresh.map(pc).join(''):'')}
-$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><b>${esc(x.n)}</b><span>${esc(x.h||'크기 미확인')} · 원형 ${esc(x.sc||'미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
+$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.h||'크기 미확인')} · 원형 ${esc(x.sc||'미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
 $('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{const m=mleft(k);return `<div class="tm"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i style="background:${W[x.w].c}"></i>${esc(x.n)}</button></li>`).join('')}</ul></div>`}).join('');
 $('shop').innerHTML=SHOPS.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener" title="${esc(x[3]||'')}">${esc(x[0])}<i>${esc(x[2])}</i></a>`).join('');$('shc').textContent=SHOPS.length+'곳 · 대가 없는 일반 링크';
