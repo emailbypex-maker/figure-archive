@@ -1,0 +1,37 @@
+name: 판매처 상품 짝짓기
+on:
+  schedule:
+    - cron: '43 5 * * 4'   # 매주 목요일 14:43 (한국 시간), 주간 수집 뒤
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/shops.py', 'tools/kq.py', 'data/search_ko.json', '.github/workflows/shops.yml']
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 판매처 검색 결과 읽기 (robots.txt 준수, 요청 간 10초)
+        run: python tools/shops.py
+        env:
+          SHOP_MAX_Q: '25'
+          SHOP_DELAY: '10'
+      - name: 사이트 다시 만들기
+        run: python tools/build.py
+      - name: 바뀐 내용 저장
+        run: |
+          git config user.name "figure-archive-bot"
+          git config user.email "figure-archive-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "판매처 상품 연결 갱신 $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
