@@ -116,6 +116,8 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .bh h2{font-size:22px}
 .bh small{color:var(--mut);font-size:14px}
 .rowx{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.rowx>.sep{flex:0 0 auto;display:grid;align-content:center;gap:2px;padding:0 8px;border-left:2px dashed var(--line);color:var(--mut);font-size:12px}
+.rowx>.sep b{color:var(--ink);font-size:13px;writing-mode:horizontal-tb}
 .rowx>*,.rowx>.pc{flex:0 0 clamp(118px,30vw,150px);scroll-snap-align:start}
 .pc{all:unset;cursor:pointer;display:grid;grid-template-rows:auto 1.25em 2.6em 1.35em 1.3em;align-content:start;gap:3px;min-width:0}
 .pc:focus-visible{outline:3px solid var(--acc);border-radius:12px}
@@ -137,7 +139,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .sub{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <section class="wrap blk" id="s-soon" aria-labelledby="h-soon">
- <div class="bh"><h2 id="h-soon">곧 발매</h2><small>발매월이 가까운 순</small></div>
+ <div class="bh"><h2 id="h-soon">곧 발매</h2><small>발매월이 가까운 순 · 이어서 새로 등록된 상품</small></div>
  <div class="rowx" id="soon"></div>
 </section>
 <style>
@@ -239,12 +241,14 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .col h3{font-size:16px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline}
 .col h3 small{font-size:13px;color:var(--mut);font-weight:600}
 .col .empty{padding:14px;font-size:13px}
-.sr{margin:0 0 14px}
+.gw{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-start}
+.sr{min-width:0;max-width:100%}
+.sr .grid{display:flex;flex-wrap:wrap;gap:10px 8px}
+.sr .pc{width:var(--cw,112px)}
+.c-nd{--cw:100px}.c-ex{--cw:96px}
+@media(max-width:480px){.c-sc,.c-nd,.c-ex{--cw:calc((100vw - 72px)/3)}}
 .sr h4{font-size:13px;margin:0 0 6px;padding:4px 0 4px 8px;border-left:3px solid var(--sc,var(--red));display:flex;gap:6px;align-items:baseline}
 .sr h4 small{color:var(--mut);font-weight:600}
-.c-sc .grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
-.c-nd .grid{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px 6px}
-.c-ex .grid{grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:10px 6px}
 .c-nd .pr,.c-ex .pr{font-size:13px}
 .empty{padding:30px;border-radius:12px;background:var(--sf);color:var(--mut);grid-column:1/-1}
 </style>
@@ -405,7 +409,7 @@ rank(B.filter(x=>x.r.some(r=>r[1]==='재판')).sort((a,b)=>ym(last(b)[0])-ym(las
 rank(B.filter(x=>isUp(x)&&x.y).sort((a,b)=>a.y-b.y).slice(0,5),'m-pop');
 
 /* 곧 발매, 진열장, 입고 예정, 소식 */
-$('soon').innerHTML=ups().map(pc).join('');
+{const u=ups(),seen=new Set(u.map(x=>x.id)),fresh=B.filter(x=>!seen.has(x.id)&&x.raw).sort((a,b)=>b.id.localeCompare(a.id,undefined,{numeric:true})).slice(0,Math.max(0,14-u.length));$('soon').innerHTML=u.map(pc).join('')+(fresh.length?'<div class="sep"><b>새로 등록</b><small>발매월 확인 중</small></div>'+fresh.map(pc).join(''):'')}
 $('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><b>${esc(x.n)}</b><span>${esc(x.h||'크기 미확인')} · 원형 ${esc(x.sc||'미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
 $('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{const m=mleft(k);return `<div class="tm"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i style="background:${W[x.w].c}"></i>${esc(x.n)}</button></li>`).join('')}</ul></div>`}).join('');
@@ -430,7 +434,7 @@ const qv=()=>$('q').value.trim();
 const pool=()=>D;
 const pass=(x,skip)=>qm(x)&&FS.every(f=>f[0]===skip||!SEL[f[0]].size||SEL[f[0]].has(f[3](x)));
 function fbox(){$('fbox').innerHTML=FS.map(([k,l,opts,get])=>`<div class="fg2"><h4>${esc(l)}</h4>${opts.map(([v,t])=>{const n=pool().filter(x=>pass(x,k)&&get(x)===v).length;return `<label><input type="checkbox" data-f="${k}" value="${esc(v)}" ${SEL[k].has(v)?'checked':''}>${esc(t)}<small>${n}</small></label>`}).join('')}</div>`).join('')}
-const grp=h=>{const o=[],m={};h.forEach(x=>{if(!m[x.w]){m[x.w]=[];o.push(x.w)}m[x.w].push(x)});return o.map(w=>`<div class="sr" style="--sc:${W[w].c}"><h4>${esc(W[w].n)}<small>${m[w].length}</small></h4><div class="grid">${m[w].map(pc).join('')}</div></div>`).join('')};
+const grp=h=>{const o=[],m={};h.forEach(x=>{if(!m[x.w]){m[x.w]=[];o.push(x.w)}m[x.w].push(x)});return '<div class="gw">'+o.map(w=>`<div class="sr" style="--sc:${W[w].c}"><h4>${esc(W[w].n)}<small>${m[w].length}</small></h4><div class="grid">${m[w].map(pc).join('')}</div></div>`).join('')+'</div>'};
 function grid(){
  const k=x=>{const l=last(x);return l?ym(l[0]):999999};
  const f=pool().filter(x=>pass(x));
