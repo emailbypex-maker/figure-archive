@@ -43,7 +43,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
    <a class="logo" href="#top"><span>기</span>피규어 기록소</a>
    <label class="sb"><input id="q" type="search" placeholder="피규어, 캐릭터, 원작, 원형사 검색" aria-label="검색어"><b>검색</b></label>
   </div>
-  <nav class="nav" aria-label="바로가기"><a href="#s-soon">곧 발매</a><a href="#s-show">진열장</a><a href="#s-arr">입고 예정</a><a href="#s-news">제조사 소식</a><a href="#s-shop">국내 판매처</a><a href="#s-all">전체 피규어</a></nav>
+  <nav class="nav" aria-label="바로가기"><a href="#s-soon">곧 발매</a><a href="#s-all">전체 피규어</a><a href="#s-show">진열장</a><a href="#s-arr">입고 예정</a><a href="#s-news">제조사 소식</a><a href="#s-shop">국내 판매처</a><a href="#cal" id="nav-cal">연·월별 일정</a></nav>
  </div>
 </header>
 
@@ -62,6 +62,14 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 @media(max-width:600px){.ban .fig{width:auto;left:8%;right:8%;top:6%;bottom:auto;height:42%}.ban{align-items:flex-end;padding-top:58%}.ban .tx{max-width:100%}}
 .ban .fig svg{height:100%;width:auto;filter:drop-shadow(0 10px 18px rgb(0 0 0/.3))}
 .ban:hover .fig{transform:translateY(-6px) scale(1.03)}
+.ban{overflow:hidden;isolation:isolate}
+.ban::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(135deg,rgb(255 255 255/.07) 0 2px,transparent 2px 14px),radial-gradient(rgb(255 255 255/.16) 1.2px,transparent 1.6px) 0 0/22px 22px;mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.ban.flip::before{mask-image:linear-gradient(270deg,#000,transparent 70%)}
+.ban .lt{position:absolute;z-index:-1;right:2%;top:-10%;width:52%;height:120%;background:radial-gradient(closest-side,rgb(255 255 255/.38),transparent);filter:blur(8px)}
+.ban.flip .lt{right:auto;left:2%}
+.ban .wm{position:absolute;z-index:-1;left:-1%;bottom:-6%;font-size:clamp(60px,10vw,150px);font-weight:900;letter-spacing:-.03em;line-height:.85;color:transparent;-webkit-text-stroke:2px rgb(255 255 255/.22);white-space:nowrap;text-transform:uppercase;max-width:none}
+.ban.flip .wm{left:auto;right:-1%}
+.ban .fig .ph{outline:6px solid rgb(255 255 255/.18);outline-offset:0}
 .ban .tx{position:relative;max-width:48%;display:grid;gap:8px}
 .ban .tx small{font-weight:700;opacity:.92}
 .ban .tx h2{font-size:clamp(22px,3.2vw,36px)}
@@ -116,8 +124,24 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .bh h2{font-size:22px}
 .bh small{color:var(--mut);font-size:14px}
 .rowx{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
-.rowx>.sep{flex:0 0 auto;display:grid;align-content:center;gap:2px;padding:0 8px;border-left:2px dashed var(--line);color:var(--mut);font-size:12px}
-.rowx>.sep b{color:var(--ink);font-size:13px;writing-mode:horizontal-tb}
+.rowx>.more{all:unset;cursor:pointer;flex:0 0 clamp(118px,30vw,150px);aspect-ratio:1;border:2px dashed var(--line);border-radius:10px;display:grid;place-content:center;justify-items:center;gap:2px;color:var(--mut);background:var(--sf)}
+.rowx>.more b{font-size:38px;line-height:1;color:var(--red)}
+.rowx>.more span{font-weight:800;color:var(--ink);font-size:14px}
+.rowx>.more:hover{border-color:var(--red)}
+.cal-l{font-size:14px;font-weight:700;color:var(--red)}
+.calv{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto;display:none}
+.calv.on{display:block}
+.calh{position:sticky;top:0;z-index:2;background:var(--sf);border-bottom:1px solid var(--line)}
+.calh .wrap{display:flex;align-items:center;gap:12px;min-height:58px;flex-wrap:wrap}
+.calh h2{font-size:20px;margin:0}
+.calh .x2{margin-left:auto;border:0;background:var(--bg);border-radius:99px;min-height:40px;padding:0 16px;font-weight:800;cursor:pointer}
+.yrs{display:flex;gap:4px;flex-wrap:wrap}
+.yrs a{font-size:13px;font-weight:700;padding:5px 10px;border-radius:99px;background:var(--bg)}
+.cy{margin:18px 0 6px;font-size:24px}
+.cm{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.cm>div:first-child b{font-size:18px;display:block}.cm>div:first-child small{color:var(--mut);font-size:12px}
+.cm .grid{display:flex;flex-wrap:wrap;gap:10px 8px}.cm .pc{width:112px}
+@media(max-width:600px){.cm{grid-template-columns:minmax(0,1fr)}}
 .rowx>*,.rowx>.pc{flex:0 0 clamp(118px,30vw,150px);scroll-snap-align:start}
 .pc{all:unset;cursor:pointer;display:grid;grid-template-rows:auto 1.25em 2.6em 1.35em 1.3em;align-content:start;gap:3px;min-width:0}
 .pc:focus-visible{outline:3px solid var(--acc);border-radius:12px}
@@ -139,7 +163,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .sub{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <section class="wrap blk" id="s-soon" aria-labelledby="h-soon">
- <div class="bh"><h2 id="h-soon">곧 발매</h2><small>발매월이 가까운 순 · 이어서 새로 등록된 상품</small></div>
+ <div class="bh"><h2 id="h-soon">곧 발매</h2><a href="#cal" class="cal-l">연·월별 일정 보기 ›</a></div>
  <div class="rowx" id="soon"></div>
 </section>
 <style>
@@ -153,6 +177,66 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 @media(max-width:700px){.shb small{display:none}}
 </style>
 <section class="wrap" id="s-shop" aria-label="국내 판매처"><div class="shb"><b>국내 판매처</b><div class="shs" id="shop"></div><small id="shc"></small></div></section>
+<style>
+.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
+#fbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 18px}
+#fbox .fg2{max-height:230px;overflow:auto}
+@media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}}
+.flt{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:4px 16px 10px;position:static}
+@media(max-width:900px){.flt{position:static}}
+.flt summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:48px;font-weight:800}
+.flt summary::-webkit-details-marker{display:none}
+.fg2{border-top:1px solid var(--line);padding:10px 0}
+.fg2 h4{font-size:14px;margin-bottom:6px}
+.fg2 label{display:flex;align-items:center;gap:8px;min-height:34px;font-size:14px;cursor:pointer}
+.fg2 label small{margin-left:auto;color:var(--mut)}
+.fg2 input{width:18px;height:18px;accent-color:var(--red)}
+.rs{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer;margin-top:6px}
+.stab{display:flex;gap:0;border-bottom:2px solid var(--line);margin-bottom:10px;overflow-x:auto}
+.stab button{border:0;background:none;padding:10px 16px;font-size:15px;font-weight:700;color:var(--mut);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.stab button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.stab small{font-size:12px;margin-left:4px;color:var(--mut);font-weight:600}
+.tool{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
+.cnt{color:var(--mut);font-size:14px}
+.srt{display:flex;gap:4px;flex-wrap:wrap}
+.srt button{border:0;background:none;min-height:40px;padding:0 10px;font-size:14px;color:var(--mut);cursor:pointer;border-radius:8px}
+.srt button[aria-pressed=true]{color:var(--ink);font-weight:800;background:var(--sf)}
+.act{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.act button{border:1px solid var(--red);color:var(--red);background:var(--sf);border-radius:99px;min-height:34px;padding:0 12px;font-size:13px;font-weight:700;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px 8px}
+@media(max-width:480px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px}}
+.tri{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,2.2fr) minmax(0,1.1fr);gap:12px;align-items:start}
+@media(max-width:1100px){.tri{grid-template-columns:minmax(0,3fr) minmax(0,1.3fr)}.c-ex{grid-column:1/-1}}
+@media(max-width:700px){.tri{grid-template-columns:minmax(0,1fr)}}
+.col{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.c-nd,.c-ex{position:sticky;top:118px;max-height:calc(100vh - 132px);overflow:auto}
+@media(max-width:1100px){.c-nd,.c-ex{position:static;max-height:none}}
+.col h3{font-size:16px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.col h3 small{font-size:13px;color:var(--mut);font-weight:600}
+.col .empty{padding:14px;font-size:13px}
+.gw{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-start}
+.sr{min-width:0;max-width:100%}
+.sr .grid{display:flex;flex-wrap:wrap;gap:10px 8px}
+.sr .pc{width:var(--cw,112px)}
+.c-nd{--cw:100px}.c-ex{--cw:96px}
+@media(max-width:480px){.c-sc,.c-nd,.c-ex{--cw:calc((100vw - 72px)/3)}}
+.sr h4{font-size:13px;margin:0 0 6px;padding:4px 0 4px 8px;border-left:3px solid var(--sc,var(--red));display:flex;gap:6px;align-items:baseline}
+.sr h4 small{color:var(--mut);font-weight:600}
+.c-nd .pr,.c-ex .pr{font-size:13px}
+.empty{padding:30px;border-radius:12px;background:var(--sf);color:var(--mut);grid-column:1/-1}
+</style>
+<section class="wrap blk" id="s-all" aria-labelledby="h-all">
+ <div class="bh"><h2 id="h-all">전체 피규어</h2></div>
+ <div class="lay">
+  <details class="flt" id="flt"><summary>상세 검색 <span id="fc" class="smp"></span></summary><div id="fbox"></div><button class="rs" id="rs">조건 초기화</button></details>
+  <div>
+   <div class="stab" id="stab" role="tablist" aria-label="발매 상태 칸"></div><div class="tool"><span class="cnt" id="cnt"></span><div class="srt" id="srt"></div></div>
+   <div class="act" id="act"></div>
+   <div class="tri"><div class="col c-sc"><h3>스케일 <small id="c-scale"></small></h3><div id="g-scale"></div></div><div class="col c-nd"><h3>넨도로이드 <small id="c-nendo"></small></h3><div id="g-nendo"></div></div><div class="col c-ex"><h3>figma 외 <small id="c-ext"></small></h3><div id="g-ext"></div></div></div>
+  </div>
+ </div>
+</section>
+
 
 
 <style>
@@ -208,64 +292,10 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 </section>
 <div class="wrap"><div class="adb" style="margin-top:22px;min-height:64px">광고 자리 · 본문 중간 (애드센스 연결 전)</div></div>
 
-<style>
-.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
-#fbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 18px}
-#fbox .fg2{max-height:230px;overflow:auto}
-@media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}}
-.flt{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:4px 16px 10px;position:static}
-@media(max-width:900px){.flt{position:static}}
-.flt summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:48px;font-weight:800}
-.flt summary::-webkit-details-marker{display:none}
-.fg2{border-top:1px solid var(--line);padding:10px 0}
-.fg2 h4{font-size:14px;margin-bottom:6px}
-.fg2 label{display:flex;align-items:center;gap:8px;min-height:34px;font-size:14px;cursor:pointer}
-.fg2 label small{margin-left:auto;color:var(--mut)}
-.fg2 input{width:18px;height:18px;accent-color:var(--red)}
-.rs{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer;margin-top:6px}
-.tool{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
-.cnt{color:var(--mut);font-size:14px}
-.srt{display:flex;gap:4px;flex-wrap:wrap}
-.srt button{border:0;background:none;min-height:40px;padding:0 10px;font-size:14px;color:var(--mut);cursor:pointer;border-radius:8px}
-.srt button[aria-pressed=true]{color:var(--ink);font-weight:800;background:var(--sf)}
-.act{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.act button{border:1px solid var(--red);color:var(--red);background:var(--sf);border-radius:99px;min-height:34px;padding:0 12px;font-size:13px;font-weight:700;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px 8px}
-@media(max-width:480px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px}}
-.tri{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,2.2fr) minmax(0,1.1fr);gap:12px;align-items:start}
-@media(max-width:1100px){.tri{grid-template-columns:minmax(0,3fr) minmax(0,1.3fr)}.c-ex{grid-column:1/-1}}
-@media(max-width:700px){.tri{grid-template-columns:minmax(0,1fr)}}
-.col{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
-.c-nd,.c-ex{position:sticky;top:118px;max-height:calc(100vh - 132px);overflow:auto}
-@media(max-width:1100px){.c-nd,.c-ex{position:static;max-height:none}}
-.col h3{font-size:16px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline}
-.col h3 small{font-size:13px;color:var(--mut);font-weight:600}
-.col .empty{padding:14px;font-size:13px}
-.gw{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-start}
-.sr{min-width:0;max-width:100%}
-.sr .grid{display:flex;flex-wrap:wrap;gap:10px 8px}
-.sr .pc{width:var(--cw,112px)}
-.c-nd{--cw:100px}.c-ex{--cw:96px}
-@media(max-width:480px){.c-sc,.c-nd,.c-ex{--cw:calc((100vw - 72px)/3)}}
-.sr h4{font-size:13px;margin:0 0 6px;padding:4px 0 4px 8px;border-left:3px solid var(--sc,var(--red));display:flex;gap:6px;align-items:baseline}
-.sr h4 small{color:var(--mut);font-weight:600}
-.c-nd .pr,.c-ex .pr{font-size:13px}
-.empty{padding:30px;border-radius:12px;background:var(--sf);color:var(--mut);grid-column:1/-1}
-</style>
-<section class="wrap blk" id="s-all" aria-labelledby="h-all">
- <div class="bh"><h2 id="h-all">전체 피규어</h2></div>
- <div class="lay">
-  <details class="flt" id="flt"><summary>상세 검색 <span id="fc" class="smp"></span></summary><div id="fbox"></div><button class="rs" id="rs">조건 초기화</button></details>
-  <div>
-   <div class="tool"><span class="cnt" id="cnt"></span><div class="srt" id="srt"></div></div>
-   <div class="act" id="act"></div>
-   <div class="tri"><div class="col c-sc"><h3>스케일 <small id="c-scale"></small></h3><div id="g-scale"></div></div><div class="col c-nd"><h3>넨도로이드 <small id="c-nendo"></small></h3><div id="g-nendo"></div></div><div class="col c-ex"><h3>figma 외 <small id="c-ext"></small></h3><div id="g-ext"></div></div></div>
-  </div>
- </div>
-</section>
+
 
 <style>
-.dlg{position:fixed;inset:0;background:rgb(0 0 0/.55);display:none;align-items:flex-end;justify-content:center;z-index:30}
+.dlg{position:fixed;inset:0;background:rgb(0 0 0/.55);display:none;align-items:flex-end;justify-content:center;z-index:70}
 .dlg.on{display:flex}
 @media(min-width:760px){.dlg{align-items:center}}
 .box{position:relative;background:var(--sf);width:min(880px,100%);max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -309,6 +339,7 @@ dd{margin:0}
 .shops{display:flex;flex-wrap:wrap;gap:6px}
 .shops a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:99px;background:var(--red);color:#fff;font-size:14px;font-weight:700}
 </style>
+<div class="calv" id="calv" role="dialog" aria-modal="true" aria-label="연·월별 발매 일정"><div class="calh"><div class="wrap"><h2>연·월별 발매 일정</h2><div class="yrs" id="yrs"></div><button class="x2" id="calx">닫기 ×</button></div></div><div class="wrap" id="calb" style="padding-bottom:40px"></div></div>
 <div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="d-t"><div class="box" id="box"></div></div>
 
 
@@ -390,8 +421,9 @@ const B=D.filter(MAIN);
 const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0]));
 
 /* 배너 슬라이드 */
+const wmk=f=>(f.o||'').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
 const SL=[...ups().filter(x=>x.img).slice(0,3),...B.filter(x=>x.img&&x.t==='scale'&&!isUp(x)).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0]))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
-$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><div class="fig">${f.img?ph(f):art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.ln)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?`${won(f.y)}<span>¥${f.y.toLocaleString('ko-KR')}</span>`:'가격 미정'}</span></div></button>`}).join('');
+$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?ph(f):art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.ln)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?`${won(f.y)}<span>¥${f.y.toLocaleString('ko-KR')}</span>`:'가격 미정'}</span></div></button>`}).join('');
 $('cc').innerHTML='<span class="num" id="num"></span>'+SL.map((_,i)=>`<button class="dot" data-s="${i}" aria-label="${i+1}번째 배너"><i></i></button>`).join('')+'<span class="arr"><button id="pv" aria-label="이전 배너">‹</button><button id="nx" aria-label="다음 배너">›</button></span>';
 const sl=$('slides');let si=0;
 const go=i=>{si=(i+SL.length)%SL.length;sl.scrollTo({left:si*sl.clientWidth,behavior:'smooth'})};
@@ -409,12 +441,27 @@ rank(B.filter(x=>x.r.some(r=>r[1]==='재판')).sort((a,b)=>ym(last(b)[0])-ym(las
 rank(B.filter(x=>isUp(x)&&x.y).sort((a,b)=>a.y-b.y).slice(0,5),'m-pop');
 
 /* 곧 발매, 진열장, 입고 예정, 소식 */
-{const u=ups(),seen=new Set(u.map(x=>x.id)),fresh=B.filter(x=>!seen.has(x.id)&&x.raw).sort((a,b)=>b.id.localeCompare(a.id,undefined,{numeric:true})).slice(0,Math.max(0,14-u.length));$('soon').innerHTML=u.map(pc).join('')+(fresh.length?'<div class="sep"><b>새로 등록</b><small>발매월 확인 중</small></div>'+fresh.map(pc).join(''):'')}
+{const u=ups(),N=8;$('soon').innerHTML=u.slice(0,N).map(pc).join('')+`<button class="more" id="more"><b>+</b><span>${u.length>N?`${u.length-N}점 더`:'연·월별로'}</span><small>전체 일정 보기</small></button>`}
 $('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.h||'크기 미확인')} · 원형 ${esc(x.sc||'미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
 $('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{const m=mleft(k);return `<div class="tm"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i style="background:${W[x.w].c}"></i>${esc(x.n)}</button></li>`).join('')}</ul></div>`}).join('');
 $('shop').innerHTML=SHOPS.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener" title="${esc(x[3]||'')}">${esc(x[0])}<i>${esc(x[2])}</i></a>`).join('');$('shc').textContent=SHOPS.length+'곳 · 대가 없는 일반 링크';
 $('news').innerHTML=NEWS.map(n=>`<div class="nw"><small>${esc(n[0])}</small><b>${esc(n[1])}</b><a href="${esc(n[2])}" target="_blank" rel="noopener">공지 보기 ›</a></div>`).join('');
+
+/* 연·월별 일정 화면 */
+function calOpen(){
+ const g={};B.concat(D.filter(x=>!MAIN(x))).forEach(x=>x.r.forEach(r=>{(g[r[0]]=g[r[0]]||[]).push([x,r[1]])}));
+ const ks=Object.keys(g).sort((a,b)=>ym(b)-ym(a)),ys=[...new Set(ks.map(k=>k.slice(0,4)))];
+ $('yrs').innerHTML=ys.map(y=>`<a href="#cy-${y}">${y}</a>`).join('');
+ let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=`<h3 class="cy" id="cy-${y}">${y}년</h3>`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x])=>pc(x)).join('')}</div></div>`});
+ const un=D.filter(x=>!x.r.length).length;
+ $('calb').innerHTML=h+`<p class="smp" style="margin-top:18px">발매월이 확인되지 않은 ${un}점은 전체 피규어의 "일정 미정" 칸에 있습니다.</p>`;
+ $('calv').classList.add('on');document.body.style.overflow='hidden';
+}
+function calClose(){$('calv').classList.remove('on');document.body.style.overflow='';if(location.hash==='#cal')history.replaceState(null,'',location.pathname+location.search)}
+$('calx').onclick=calClose;
+document.addEventListener('click',e=>{if(e.target.closest('#more,.cal-l,#nav-cal')){e.preventDefault();calOpen()}});
+if(location.hash==='#cal')calOpen();
 
 /* 상세 검색 */
 const PR=[['p1','1만원 미만',v=>v<10000],['p2','1만~5만원',v=>v>=10000&&v<50000],['p3','5만~10만원',v=>v>=50000&&v<100000],['p4','10만~20만원',v=>v>=100000&&v<200000],['p5','20만원 이상',v=>v>=200000]];
@@ -428,7 +475,8 @@ const FS=[
 ];
 const SEL={};FS.forEach(f=>SEL[f[0]]=new Set());
 const SORTS=[['soon','발매 임박순'],['new','최근 발매순'],['lo','낮은 가격순'],['hi','높은 가격순'],['nm','이름순']];
-let sort='soon';
+let sort='soon',tab='all';
+const TABS=[['all','전체',x=>true],['ok','발매월 확인',x=>x.r.length>0],['unk','일정 미정',x=>!x.r.length],['nop','가격 미정',x=>!x.y]];
 const qm=x=>{const qs=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);if(!qs.length)return true;const w=W[x.w];const t=[x.n,x.o,x.c,x.mk,x.ln,x.k,x.sc,x.pt,w.n,w.k,TN[x.t]].join(' ').toLowerCase().replace(/\s+/g,'');return qs.every(q=>t.includes(q))};
 const qv=()=>$('q').value.trim();
 const pool=()=>D;
@@ -437,7 +485,8 @@ function fbox(){$('fbox').innerHTML=FS.map(([k,l,opts,get])=>`<div class="fg2"><
 const grp=h=>{const o=[],m={};h.forEach(x=>{if(!m[x.w]){m[x.w]=[];o.push(x.w)}m[x.w].push(x)});return '<div class="gw">'+o.map(w=>`<div class="sr" style="--sc:${W[w].c}"><h4>${esc(W[w].n)}<small>${m[w].length}</small></h4><div class="grid">${m[w].map(pc).join('')}</div></div>`).join('')+'</div>'};
 function grid(){
  const k=x=>{const l=last(x);return l?ym(l[0]):999999};
- const f=pool().filter(x=>pass(x));
+ const f0=pool().filter(x=>pass(x)),tf=TABS.find(t=>t[0]===tab)[2],f=f0.filter(tf);
+ $('stab').innerHTML=TABS.map(([v,t,fn])=>`<button role="tab" data-tab="${v}" aria-selected="${tab===v}">${t}<small>${f0.filter(fn).length}</small></button>`).join('');
  const S={lo:(a,b)=>(a.y||1e9)-(b.y||1e9),hi:(a,b)=>(b.y||0)-(a.y||0),nm:(a,b)=>a.n.localeCompare(b.n,'ko'),new:(a,b)=>(b.r[0]?ym(b.r[0][0]):0)-(a.r[0]?ym(a.r[0][0]):0),soon:(a,b)=>{const ua=isUp(a),ub=isUp(b);if(ua!==ub)return ua?-1:1;return ua?k(a)-k(b):k(b)-k(a)}};
  f.sort(S[sort]);
  $('cnt').textContent=`검색 결과 ${f.length}점`;
@@ -475,6 +524,7 @@ $('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')closeD()});
 addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
 document.body.addEventListener('click',e=>{
  const s=e.target.closest('[data-sort]');if(s){sort=s.dataset.sort;grid();return}
+ const tb=e.target.closest('[data-tab]');if(tb){tab=tb.dataset.tab;grid();return}
  const r=e.target.closest('[data-rm]');if(r){SEL[r.dataset.rm].delete(r.dataset.v);all();return}
  const c=e.target.closest('a[data-cat]');if(c){FS.forEach(f=>SEL[f[0]].clear());SEL.st.add(c.dataset.cat);all();return}
  const p=e.target.closest('[data-id]');if(p&&!p.closest('#box'))openD(p.dataset.id);
