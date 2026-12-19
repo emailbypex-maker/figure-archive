@@ -180,9 +180,11 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 <div class="wrap"><div class="adb" style="margin-top:22px;min-height:64px">광고 자리 · 본문 중간 (애드센스 연결 전)</div></div>
 
 <style>
-.lay{display:grid;grid-template-columns:230px minmax(0,1fr);gap:14px;align-items:start}
+.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
+#fbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 18px}
+#fbox .fg2{max-height:230px;overflow:auto}
 @media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}}
-.flt{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:6px 16px 14px;position:sticky;top:120px}
+.flt{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:4px 16px 10px;position:static}
 @media(max-width:900px){.flt{position:static}}
 .flt summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:48px;font-weight:800}
 .flt summary::-webkit-details-marker{display:none}
@@ -199,7 +201,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .srt button[aria-pressed=true]{color:var(--ink);font-weight:800;background:var(--sf)}
 .act{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .act button{border:1px solid var(--red);color:var(--red);background:var(--sf);border-radius:99px;min-height:34px;padding:0 12px;font-size:13px;font-weight:700;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px 8px}
 @media(max-width:480px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px}}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
 @media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
@@ -352,7 +354,8 @@ const SV={
 };
 const bgc=c=>`background:radial-gradient(120% 90% at 50% 100%,${c}55,${c}18 60%,transparent),var(--sf)`;
 const art=x=>SV[x.t](W[x.w].c);
-const ph=x=>x.img?`<img class="ph" src="${esc(x.img)}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
+const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
+const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
 const pc=x=>{const[c,l]=st(x);return `<button class="pc" data-id="${x.id}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div><span class="ln">${TN[x.t]}</span></div><span class="nm">${esc(x.n)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span></button>`};
 const MAIN=x=>x.t==='nendo'||x.t==='scale';
 const B=D.filter(MAIN);
@@ -420,7 +423,7 @@ function grid(){
 function all(){fbox();grid()}
 $('fbox').addEventListener('change',e=>{const c=e.target;if(!c.dataset.f)return;c.checked?SEL[c.dataset.f].add(c.value):SEL[c.dataset.f].delete(c.value);all()});
 $('rs').onclick=()=>{FS.forEach(f=>SEL[f[0]].clear());$('q').value='';all()};
-if(innerWidth>900)$('flt').open=true;
+
 
 /* 상세 창 */
 function openD(id){
