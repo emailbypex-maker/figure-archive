@@ -51,6 +51,8 @@ def tidy(x):
     elif x['t']=='nendo': x['sl']='논스케일'
     elif x['t']=='figma': x['sl']='논스케일 가동'
     else: x['sl']='비율 미표기'
+    if x['t']=='scale' and '스케일' not in x['n'] and not x.get('n0'):
+        x['n0']=x['n']; x['n']=f"{x['n']} {x['sl'] if x['sl']!='비율 미표기' else ''} 피규어".replace('  ',' ')
     x['mks']={'굿스마일컴퍼니':'굿스마일','굿스마일 아츠 상하이':'굿스마일 상하이','굿스마일 아츠':'굿스마일 아츠'}.get(x['mk'],x['mk'])
     return x
 D=[tidy(x) for x in D]
@@ -89,6 +91,14 @@ for x in D:
     shop=''.join(f'<a href="{e(u)}" rel="noopener" target="_blank" class="{LB[k][0]}">{e(n)}<small>{LB[k][1]}</small></a>' for n,u,k in sl)
     npg=sum(1 for r in sl if r[2]=='page')
     kw=kq(x)
+    ss=[f"{w['n']}의 {x.get('c') or '캐릭터'}를 {x['sl'] if x['t']=='scale' else x['ln']}(으)로 만든 {x['mk']} 피규어입니다."]
+    if x.get('h') or x.get('sc') or x.get('pt'):
+        ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}이(가) 맡았습니다." if x.get('pt') else '이(가) 맡았습니다.') if x.get('sc') else ''])))
+    if x.get('y'): ss.append(f"제조사 정가는 ¥{x['y']:,}이며 원화로 약 {won(x['y'])}입니다."+(f" 예약 마감은 {x['dl']}입니다." if x.get('dl') else ''))
+    ss.append(f"발매월: {fmk(x['r'][-1][0])}." if x['r'] else "발매월은 아직 공식 페이지에서 확인되지 않았고, 확인되면 갱신됩니다.")
+    nsim=sum(1 for y in D if y['w']==x['w'] and y['id']!=x['id'])
+    if nsim: ss.append(f"이 사이트에 같은 원작({w['n']}) 피규어가 {nsim}개 더 기록되어 있습니다.")
+    summ='<div class="sum"><h2>한눈에 보기</h2>'+''.join(f'<p>{e(t)}</p>' for t in ss if t.strip())+'</div>'
     det=''.join(f'<img src="{e(u)}" alt="{e(x["n"])} 상세 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer">' for i,u in enumerate(x.get('g') or ([x['img']] if x.get('img') else [])))
     nimg=len(x.get('g') or ([1] if x.get('img') else []))
     sim=[y for y in D if y['w']==x['w'] and y['id']!=x['id']][:12]
@@ -106,16 +116,16 @@ for x in D:
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html">← 피규어 기록소</a></div></header>
 <main class="w g"><div><div class="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
-<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
+<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
-{'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}<h2>발매 이력</h2><ul>{rel}</ul>
+{'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}{summ}<h2>발매 이력</h2><ul>{rel}</ul>
 <h2 id="buy">국내 구매처</h2><p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}나머지는 “{e(kw)}”(으)로 검색한 결과가 새 창으로 열리며, 다른 상품이 함께 나올 수 있습니다.</p><div class="sh">{shop}</div>
 <p class="f">원화는 100엔당 {cfg['rate_per_100yen']}원 단순 환산 참고값이며 실제 판매가와 다릅니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}</nav>
 <section class="w det" id="det"><h2>상세 사진 <small>제조사 공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div></section>' if simh else ''}
 <div class="w ads"><div class="adb">광고 자리 1 (애드센스 연결 전)</div><div class="adb">광고 자리 2 (애드센스 연결 전)</div></div>
-<footer class="w f" style="padding:24px 16px 40px">피규어 기록소 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
+<footer class="w f" style="padding:24px 16px 40px">피규어 기록소 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
     open(P('p',f"{x['id']}.html"),'w').write(page)
 urls=[cfg['base']+'/']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')

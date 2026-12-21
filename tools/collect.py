@@ -23,7 +23,8 @@ DELAY = float(os.environ.get('DELAY', '4'))
 MAX_PAGES = int(os.environ.get('MAX_PAGES', '120'))
 PRODUCT_RE = re.compile(r'^https://www\.goodsmile\.com/en/product/(\d+)')
 LINK_RE = re.compile(r'(?:https://www\.goodsmile\.com)?/en/product/(\d+)')
-SEEDS = [SITE + '/en', SITE + '/en/products']
+SEEDS = [SITE + '/en', SITE + '/en/products'] + [f'{SITE}/en/search?search_category={c}' for c in (1, 2, 6, 12, 84)]
+SCALE_RE = re.compile(r'/en/product/(\d+)/[^"\s]*?Scale', re.I)
 
 
 def log(*a):
@@ -226,21 +227,24 @@ def main():
         frontier |= {m.group(1) for x in cur for m in [LINK_RE.search(x.get('u', ''))] if m}
     except Exception:
         pass
+    scale_ids = set(st.get('scale_hint', []))
     for sd in SEEDS:
         if not rp.can_fetch(UA, sd):
             continue
         try:
             h = get(sd)
             frontier |= set(LINK_RE.findall(h))
+            scale_ids |= set(SCALE_RE.findall(h))
             os.makedirs(PROBE, exist_ok=True)
-            open(os.path.join(PROBE, 'seed_' + sd.rsplit('/', 1)[-1] + '.html'), 'w').write(h)
+            open(os.path.join(PROBE, 'seed_' + re.sub(r'\W+', '_', sd.rsplit('/', 1)[-1]) + '.html'), 'w').write(h)
             log('seed', sd, '상품 링크', len(set(LINK_RE.findall(h))))
         except Exception as e:
             log('seed 실패', sd, e)
         time.sleep(DELAY)
     urls = list(dict.fromkeys(urls + [f'{SITE}/en/product/{p}' for p in frontier]))
     todo = [u for u in urls if PRODUCT_RE.match(u).group(1) not in st['items']]
-    todo.sort(key=lambda u: -int(PRODUCT_RE.match(u).group(1)))   # 최신 번호부터
+    # 스케일 피규어로 보이는 링크(주소에 Scale)를 먼저, 그다음 최신 번호부터
+    todo.sort(key=lambda u: (PRODUCT_RE.match(u).group(1) not in scale_ids, -int(PRODUCT_RE.match(u).group(1))))
     # 이미 모은 상품 중 발매 예정인 것은 조금씩 다시 확인 (발매월·가격 변경 반영)
     now = datetime.now().strftime('%Y-%m')
     recheck = [v['url'] for v in st['items'].values() if v.get('ok') and v.get('releases') and v['releases'][-1][0] >= now]
@@ -271,6 +275,7 @@ def main():
         if len([f for f in os.listdir(PROBE) if not f.startswith('seed')]) < 2:
             open(os.path.join(PROBE, f'{pid}.html'), 'w').write(h)   # 파서 점검용 샘플 2개만 보관
         found = set(LINK_RE.findall(h)) - {pid}
+        scale_ids |= set(SCALE_RE.findall(h))
         frontier |= found
         it = parse(pid, u, h)
         it['fetched'] = datetime.now(timezone.utc).isoformat()
@@ -278,6 +283,7 @@ def main():
         n += 1
         log(pid, 'ok' if it.get('ok') else it.get('why'), it.get('name', '')[:60])
         time.sleep(DELAY)
+    st['scale_hint'] = sorted(scale_ids - set(st['items']), key=int, reverse=True)[:2000]
     st['frontier'] = sorted(frontier - set(st['items']), key=int, reverse=True)[:5000]
     st['runs'].append({'at': datetime.now(timezone.utc).isoformat(), 'known': len(urls), 'fetched': n, 'frontier': len(st['frontier']),
                        'ok': sum(1 for v in st['items'].values() if v.get('ok'))})
