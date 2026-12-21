@@ -27,7 +27,7 @@ for pid,it in sorted(COL['items'].items()):
     if re.search(r'figmaplus|parts set|base parts|option parts|face plate',it['name'],re.I): continue
     ko=KO.get(pid,{})
     if ko.get('ex'): continue
-    ser=it.get('series') or '기타'
+    ser=it.get('series') or ''
     sk=SK.get(ser,{})
     k=sk.get('key') or slug(ser)
     W.setdefault(k,{'n':sk.get('n',ser),'s':'원작','c':color(ser),'k':ser})
@@ -40,7 +40,7 @@ for pid,it in sorted(COL['items'].items()):
     if it.get('images'): x['g']=it['images']
     D.append(x)
 
-MKKO={'Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬'}
+MKKO={'KADOKAWA':'카도카와','Aniplex':'애니플렉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬'}
 def tidy(x):
     x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')
     ln=x.get('ln') or ''
