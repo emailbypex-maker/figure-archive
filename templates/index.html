@@ -145,7 +145,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .cm .grid{display:flex;flex-wrap:wrap;gap:10px 8px}.cm .pc{width:112px}
 @media(max-width:600px){.cm .pc{width:calc((100vw - 76px)/3)}}
 .rowx>*,.rowx>.pc{flex:0 0 clamp(118px,30vw,150px);scroll-snap-align:start}
-.pc{all:unset;cursor:pointer;display:grid;grid-template-rows:auto 1.25em 2.6em 1.35em 1.3em;align-content:start;gap:3px;min-width:0}
+.pc{all:unset;cursor:pointer;display:grid;grid-template-rows:auto 1.25em 2.6em 1.25em 1.35em 1.3em;align-content:start;gap:3px;min-width:0}
 .pc:focus-visible{outline:3px solid var(--acc);border-radius:12px}
 .th{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding-top:14%;border:1px solid var(--line)}
 .th svg{height:100%;width:auto;transition:transform .25s}
@@ -162,6 +162,8 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .pr{font-size:15px;font-weight:800;line-height:1.35em}
 .pr.no{font-size:13px;color:var(--mut);font-weight:600}
 .wk{font-size:11px;font-weight:700;color:var(--red);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
+.ms{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.ms b{color:var(--ink);font-weight:700}
 .sub{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <section class="wrap blk" id="s-soon" aria-labelledby="h-soon">
@@ -417,7 +419,7 @@ const bgc=c=>`background:radial-gradient(120% 90% at 50% 100%,${c}55,${c}18 60%,
 const art=x=>SV[x.t](W[x.w].c);
 const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
-const pc=x=>{const[c,l]=st(x);return `<a class="pc" href="p/${x.id}.html" target="_blank" rel="noopener" data-id="${x.id}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div><span class="ln">${TN[x.t]}</span></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span></a>`};
+const pc=x=>{const[c,l]=st(x);return `<a class="pc" href="p/${x.id}.html" target="_blank" rel="noopener" data-id="${x.id}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div><span class="ln">${TN[x.t]}</span></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span><span class="ms">${esc(x.mk)} · <b>${esc(x.sl)}</b></span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span></a>`};
 const MAIN=x=>x.t==='nendo'||x.t==='scale';
 const B=D.filter(MAIN);
 const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0]));
@@ -425,7 +427,7 @@ const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b
 /* 배너 슬라이드 */
 const wmk=f=>(f.o||'').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
 const SL=[...ups().filter(x=>x.img).slice(0,3),...B.filter(x=>x.img&&x.t==='scale'&&!isUp(x)).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0]))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
-$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?ph(f):art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.ln)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?`${won(f.y)}<span>¥${f.y.toLocaleString('ko-KR')}</span>`:'가격 미정'}</span></div></button>`}).join('');
+$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?ph(f):art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?`${won(f.y)}<span>¥${f.y.toLocaleString('ko-KR')}</span>`:'가격 미정'}</span></div></button>`}).join('');
 $('cc').innerHTML='<span class="num" id="num"></span>'+SL.map((_,i)=>`<button class="dot" data-s="${i}" aria-label="${i+1}번째 배너"><i></i></button>`).join('')+'<span class="arr"><button id="pv" aria-label="이전 배너">‹</button><button id="nx" aria-label="다음 배너">›</button></span>';
 const sl=$('slides');let si=0;
 const go=i=>{si=(i+SL.length)%SL.length;sl.scrollTo({left:si*sl.clientWidth,behavior:'smooth'})};
@@ -444,7 +446,7 @@ rank(B.filter(x=>isUp(x)&&x.y).sort((a,b)=>a.y-b.y).slice(0,5),'m-pop');
 
 /* 곧 발매, 진열장, 입고 예정, 소식 */
 {const u=ups(),N=8;$('soon').innerHTML=u.slice(0,N).map(pc).join('')+`<button class="more" id="more"><b>+</b><span>${u.length>N?`${u.length-N}점 더`:'연·월별로'}</span><small>전체 일정 보기</small></button>`}
-$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.h||'크기 미확인')} · 원형 ${esc(x.sc||'미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
+$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
 $('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{const m=mleft(k);return `<div class="tm"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i style="background:${W[x.w].c}"></i>${esc(x.n)}</button></li>`).join('')}</ul></div>`}).join('');
 $('shop').innerHTML=SHOPS.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener" title="${esc(x[3]||'')}">${esc(x[0])}<i>${esc(x[2])}</i></a>`).join('');$('shc').textContent=SHOPS.length+'곳 · 대가 없는 일반 링크';

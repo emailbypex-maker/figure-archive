@@ -39,6 +39,20 @@ for pid,it in sorted(COL['items'].items()):
     if it.get('deadline'): x['dl']=it['deadline']
     if it.get('images'): x['g']=it['images']
     D.append(x)
+
+MKKO={'Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬'}
+def tidy(x):
+    x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')
+    ln=x.get('ln') or ''
+    ln=re.sub(r'(?i)^nendoroid','넨도로이드',ln); ln=re.sub(r'(?i)(1/\d+)\s*scale',r'\1 스케일',ln); ln=re.sub(r'(?i)^scale figure$','스케일 피규어',ln)
+    x['ln']=ln
+    m=re.search(r'1/\d+',ln+' '+(x.get('o') or ''))
+    if m: x['sl']=m.group(0)+' 스케일'
+    elif x['t']=='nendo': x['sl']='논스케일'
+    elif x['t']=='figma': x['sl']='논스케일 가동'
+    else: x['sl']='비율 미표기'
+    return x
+D=[tidy(x) for x in D]
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 t=t.replace('/*RATE*/8.22',str(RATE)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
@@ -80,7 +94,7 @@ for x in D:
     def cimg(y): return f'<img src="{e(y["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if y.get('img') else ''
     simh=''.join(f'<a class="cd" href="{e(y["id"])}.html" target="_blank" rel="noopener"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y["y"]) if y.get("y") else "가격 미정"}</span></a>' for y in sim)
     desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"예상가 {won(x['y'])}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
-    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('예약 마감',x['dl'])] if x.get('dl') else [])
+    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('예약 마감',x['dl'])] if x.get('dl') else [])
     img=f'<img class="ph" id="mainimg" src="{e(x["img"])}" alt="{e(x["n"])}" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?\'wide\':\'tall\')">' if x.get('img') else ''
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
     note='<p class="f">이 상품은 제조사 페이지에서 자동으로 가져온 원문 정보이며 아직 한국어로 검수되지 않았습니다.</p>' if x.get('raw') else ''
@@ -91,7 +105,7 @@ for x in D:
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html">← 피규어 기록소</a></div></header>
 <main class="w g"><div><div class="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
-<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
+<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 {'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}<h2>발매 이력</h2><ul>{rel}</ul>
 <h2 id="buy">국내 구매처</h2><p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}나머지는 “{e(kw)}”(으)로 검색한 결과가 새 창으로 열리며, 다른 상품이 함께 나올 수 있습니다.</p><div class="sh">{shop}</div>
