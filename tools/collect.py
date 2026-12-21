@@ -137,7 +137,7 @@ SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 
                'claynel', 'ssr figure', 'aniplex', 'sushing', 'wonderful works', 'phat!', 'kadokawa', 'spiritale')
 # 굿스마일 공식 페이지에 올라온 다른 제조사 상품도 받되, 성인 지향 라인과 노출 강조 표기는 뺀다
 BLOCK_MAKERS = ('freeing', 'native', 'binding', 'rocket boy', 'skytube', 'hotvenus')
-BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|swimsuit|bath ?towel|nude|cast ?off|b-style', re.I)
+BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|negligee|restrained|bath ?towel|nude|cast ?off|b-style', re.I)
 CATS = {'scale figure': 'scale', 'nendoroid': 'nendo', 'figma': 'figma'}
 
 
