@@ -133,7 +133,11 @@ def classify(name, spec):
     return None, ''
 
 
-SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 'good smile arts')
+SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 'good smile arts',
+               'claynel', 'ssr figure', 'aniplex', 'sushing', 'wonderful works', 'phat!', 'kadokawa', 'spiritale')
+# 굿스마일 공식 페이지에 올라온 다른 제조사 상품도 받되, 성인 지향 라인과 노출 강조 표기는 뺀다
+BLOCK_MAKERS = ('freeing', 'native', 'binding', 'rocket boy', 'skytube', 'hotvenus')
+BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|swimsuit|bath ?towel|nude|cast ?off|b-style', re.I)
 CATS = {'scale figure': 'scale', 'nendoroid': 'nendo', 'figma': 'figma'}
 
 
@@ -156,6 +160,8 @@ def parse(pid, url, h):
         brand = ld['brand'].get('name', '')
     if re.search(r'\b(18\+|R-?18|adults only|Adult Product|age verification)\b', t, re.I):
         return {'ok': False, 'why': 'adult', 'name': name}
+    if brand.lower() in BLOCK_MAKERS or BLOCK_WORDS.search(name):
+        return {'ok': False, 'why': 'excluded', 'name': name, 'maker': brand}
     if brand.lower() not in SAFE_MAKERS:
         return {'ok': False, 'why': 'maker-out-of-scope', 'name': name, 'maker': brand}
     cat = (ld.get('category') or '').lower()
@@ -228,6 +234,13 @@ def main():
     except Exception:
         pass
     scale_ids = set(st.get('scale_hint', []))
+    redo = [k for k, v in st['items'].items() if v.get('why') == 'maker-out-of-scope' and (v.get('maker') or '').lower() in SAFE_MAKERS]
+    for k in redo:
+        v = st['items'].pop(k)
+        frontier.add(k)
+        if 'scale' in (v.get('name') or '').lower():
+            scale_ids.add(k)
+    log('범위 확대로 다시 볼 상품', len(redo))
     for sd in SEEDS:
         if not rp.can_fetch(UA, sd):
             continue
