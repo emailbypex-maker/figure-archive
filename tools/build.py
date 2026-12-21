@@ -51,6 +51,7 @@ def tidy(x):
     elif x['t']=='nendo': x['sl']='논스케일'
     elif x['t']=='figma': x['sl']='논스케일 가동'
     else: x['sl']='비율 미표기'
+    x['mks']={'굿스마일컴퍼니':'굿스마일','굿스마일 아츠 상하이':'굿스마일 상하이','굿스마일 아츠':'굿스마일 아츠'}.get(x['mk'],x['mk'])
     return x
 D=[tidy(x) for x in D]
 t=open(P('templates','index.html')).read()
