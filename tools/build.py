@@ -22,11 +22,14 @@ for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
             if not x.get(f) and it.get(g): x[f]=it[g]
 def slug(t): return 's-'+hashlib.md5(t.encode()).hexdigest()[:8]
 def color(t): h=int(hashlib.md5(t.encode()).hexdigest()[:6],16); return '#%02x%02x%02x'%(60+h%120,60+(h>>8)%120,60+(h>>16)%120)
+PENDING={}
 for pid,it in sorted(COL['items'].items()):
     if not it.get('ok') or it.get('url','').rstrip('/') in known: continue
-    if re.search(r'figmaplus|parts set|base parts|option parts|face plate',it['name'],re.I): continue
+    if re.search(r'figmaplus|parts set|base parts|option parts|face plate|joint set|rubber mascot',it['name'],re.I): continue
     ko=KO.get(pid,{})
     if ko.get('ex'): continue
+    if not ko.get('n'):
+        PENDING[pid]={'name':it['name'],'series':it.get('series'),'type':it['type']}; continue   # 번역 전 상품은 사이트에 올리지 않음
     ser=it.get('series') or ''
     sk=SK.get(ser,{})
     k=sk.get('key') or slug(ser)
@@ -40,6 +43,8 @@ for pid,it in sorted(COL['items'].items()):
     if it.get('images'): x['g']=it['images']
     D.append(x)
 
+json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
+if PENDING: print('번역 대기(사이트 미게시):',len(PENDING))
 MKKO={'KADOKAWA':'카도카와','Aniplex':'애니플렉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬'}
 def tidy(x):
     x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')

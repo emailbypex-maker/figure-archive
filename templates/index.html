@@ -521,6 +521,7 @@ $('dock-b').addEventListener('click',e=>{const u=e.target.closest('[data-unfav]'
 addEventListener('storage',()=>{if(dk.classList.contains('on'))dock()});
 addEventListener('focus',()=>{if(dk.classList.contains('on'))dock()});
 
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>grid(),200)});
 /* 상세 검색 */
 const PR=[['p1','1만원 미만',v=>v<10000],['p2','1만~5만원',v=>v>=10000&&v<50000],['p3','5만~10만원',v=>v>=50000&&v<100000],['p4','10만~20만원',v=>v>=100000&&v<200000],['p5','20만원 이상',v=>v>=200000]];
 const FS=[
@@ -541,7 +542,14 @@ const pool=()=>D;
 const pass=(x,skip)=>qm(x)&&FS.every(f=>f[0]===skip||!SEL[f[0]].size||SEL[f[0]].has(f[3](x)));
 function fbox(){$('fbox').innerHTML=FS.map(([k,l,opts,get])=>`<div class="fg2"><h4>${esc(l)}</h4>${opts.map(([v,t])=>{const n=pool().filter(x=>pass(x,k)&&get(x)===v).length;return `<label><input type="checkbox" data-f="${k}" value="${esc(v)}" ${SEL[k].has(v)?'checked':''}>${esc(t)}<small>${n}</small></label>`}).join('')}</div>`).join('')}
 let FULL=false;
-const grp=(h,lim0)=>{const lim=FULL||SEL.w.size?999:lim0;let o=[],m={};h.forEach(x=>{if(!m[x.w]){m[x.w]=[];o.push(x.w)}m[x.w].push(x)});const one=o.filter(w=>m[w].length===1);if(one.length>1){m._etc=one.flatMap(w=>m[w]);o=o.filter(w=>m[w].length>1).concat('_etc')}return '<div class="gw">'+o.map(w=>`<div class="sr" style="--sc:${w==='_etc'?'var(--line)':W[w].c}"><h4>${w==='_etc'?'그 밖의 원작':esc(W[w].n)}<small>${m[w].length}</small></h4><div class="grid">${m[w].slice(0,lim).map(pc).join('')}</div>${m[w].length>lim?(w==='_etc'?`<button class="more2" data-lim="1">+${m[w].length-lim}개 더 보기</button>`:`<button class="more2" data-ser="${w}">+${m[w].length-lim}개 더 · ${esc(W[w].n)}만 보기</button>`):''}</div>`).join('')+'</div>'};
+/* 칸 폭에 맞춰 한 줄 개수(cols)를 계산해, 묶음마다 꽉 찬 줄까지만 보여 준다 */
+const colsOf=id=>{const el=$(id);if(!el)return 4;const cs=getComputedStyle(el.closest('.col'));const cw=parseFloat(cs.getPropertyValue('--cw'))||112;const w=el.clientWidth||el.closest('.col').clientWidth-24;return Math.max(1,Math.floor((w+8)/(cw+8)))};
+const grp=(h,rows,cols)=>{const all=FULL||SEL.w.size;let o=[],m={};h.forEach(x=>{if(!m[x.w]){m[x.w]=[];o.push(x.w)}m[x.w].push(x)});
+ const small=o.filter(w=>m[w].length<cols);
+ if(small.length>1||(small.length===1&&o.length>1)){m._etc=small.flatMap(w=>m[w]);o=o.filter(w=>m[w].length>=cols).concat('_etc')}
+ return '<div class="gw">'+o.map(w=>{const L=m[w];let n=L.length;if(!all){const full=Math.floor(n/cols)*cols;n=Math.min(full||n,rows*cols)}
+  const rest=L.length-n;
+  return `<div class="sr" style="--sc:${w==='_etc'?'var(--line)':W[w].c}"><h4>${w==='_etc'?'그 밖의 원작':esc(W[w].n)}<small>${L.length}</small></h4><div class="grid">${L.slice(0,n).map(pc).join('')}</div>${rest>0?(w==='_etc'?`<button class="more2" data-lim="1">+${rest}개 더 보기</button>`:`<button class="more2" data-ser="${w}">+${rest}개 더 · ${esc(W[w].n)}만 보기</button>`):''}</div>`}).join('')+'</div>'};
 function grid(){
  const k=x=>{const l=last(x);return l?ym(l[0]):999999};
  const f0=pool().filter(x=>pass(x)),tf=TABS.find(t=>t[0]===tab)[2],f=f0.filter(tf);
@@ -555,7 +563,7 @@ function grid(){
  $('act').innerHTML=chips.map(([k,v,t])=>`<button data-rm="${k}" data-v="${esc(v)}">${esc(t)} ×</button>`).join('');
  const n=chips.length;$('fc').textContent=n?n+'개 선택':'';
  const E='<div class="empty">조건에 맞는 상품이 없습니다.</div>';
- for(const [t,h] of [['scale',f.filter(x=>x.t==='scale')],['nendo',f.filter(x=>x.t==='nendo')],['ext',f.filter(x=>!MAIN(x))]]){$('g-'+t).innerHTML=h.length?grp(h,{scale:16,nendo:6,ext:4}[t]):E;$('c-'+t).textContent=h.length+'개'}
+ for(const [t,h] of [['scale',f.filter(x=>x.t==='scale')],['nendo',f.filter(x=>x.t==='nendo')],['ext',f.filter(x=>!MAIN(x))]]){$('g-'+t).innerHTML=h.length?grp(h,{scale:3,nendo:4,ext:4}[t],colsOf('g-'+t)):E;$('c-'+t).textContent=h.length+'개'}
 }
 function all(){fbox();grid()}
 $('fbox').addEventListener('change',e=>{const c=e.target;if(!c.dataset.f)return;c.checked?SEL[c.dataset.f].add(c.value):SEL[c.dataset.f].delete(c.value);all()});
