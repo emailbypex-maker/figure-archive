@@ -21,6 +21,20 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .scroll{overflow-x:auto}
 .smp{font-size:12px;color:var(--mut)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 카드 v2: 틀 통일 */
+.pc{background:var(--card,#fff);border:1px solid var(--line);border-radius:12px;padding:6px 6px 8px;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative;grid-template-rows:auto 1.2em 2.6em 1.3em 1.35em 1.25em}
+.pc:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgb(0 0 0/.08);border-color:#d5d7dd}
+.pc::before{content:"";position:absolute;left:10px;right:10px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--stc,transparent)}
+.pc.s-near{--stc:#e0452f}.pc.s-avail{--stc:#1f7a4d}.pc.s-later{--stc:#7a6cf0}.pc.s-past{--stc:#9aa0a8}
+.pc .th{border-radius:8px;border:0;background-clip:padding-box}
+.pc .wk,.pc .nm,.pc .ms,.pc .pr,.pc .sub{padding:0 2px}
+.pc .ms{display:flex;gap:4px;align-items:center}
+.pc .ms b{flex:none;font-size:10px;font-weight:800;color:#fff;background:#2b2e36;padding:1px 5px;border-radius:4px}
+.pc .bdg{font-size:10px;padding:2px 5px;box-shadow:0 1px 2px rgb(0 0 0/.15)}
+.sr h4{flex-wrap:wrap;row-gap:0}
+.c-nd .sr h4 em,.c-ex .sr h4 em{display:none}
+.c-nd .sr h4,.c-ex .sr h4{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -230,7 +244,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .sr{min-width:0;max-width:100%}
 .sr .grid{display:grid;grid-template-columns:repeat(auto-fill,var(--cw,112px));justify-content:space-between;gap:10px 8px}
 .sr .pc{width:auto}
-.c-sc{--cw:116px}.c-nd{--cw:98px}.c-ex{--cw:96px}
+.c-sc{--cw:128px}.c-nd{--cw:108px}.c-ex{--cw:104px}
 @media(max-width:480px){.c-sc,.c-nd,.c-ex{--cw:calc((100vw - 72px)/3)}}
 .sr h4{font-size:13px;margin:0 0 6px;padding:4px 0 4px 8px;border-left:3px solid var(--sc,var(--red));display:flex;gap:6px;align-items:baseline}
 .sr h4 small{color:var(--mut);font-weight:600}
@@ -451,7 +465,10 @@ const bgc=c=>`background:radial-gradient(120% 90% at 50% 100%,${c}55,${c}18 60%,
 const art=x=>SV[x.t](W[x.w].c);
 const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
-const pc=x=>{const[c,l]=st(x);return `<a class="pc" href="p/${x.id}.html" target="_blank" rel="noopener" data-id="${x.id}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div><span class="ln">${x.t==='scale'?esc(x.sl):x.t==='nendo'?'넨도로이드':'figma'}</span></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span><span class="ms" title="${esc(x.mk)} · ${esc(x.sl)}">${esc(x.mks||x.mk)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span></a>`};
+const NEAR=3,AVAIL=18;   // 곧 발매: 3개월 이내 / 구매 가능: 발매 후 18개월 이내 / 그보다 오래되면 역대 발매
+const STAT=x=>{if(!x.r.length)return'unk';if(!x.y)return'nop';const m=mleft(last(x)[0]);return m>=0?(m<=NEAR?'near':'later'):(-m<=AVAIL?'avail':'past')};
+const SHL={'scale':x=>x.sl.replace(' 스케일','').replace('비율 미표기','스케일'),'nendo':()=>'넨도','figma':()=>'figma'};
+const pc=x=>{const[c,l]=st(x);const s=STAT(x);const lb=(SHL[x.t]||(()=>'figma'))(x);return `<a class="pc s-${s}" href="p/${x.id}.html" target="_blank" rel="noopener" data-id="${x.id}" title="${esc(x.n)}\n${esc(x.mk)} · ${esc(x.sl)}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span><span class="ms"><b>${esc(lb)}</b>${esc(x.mks||x.mk)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}</span></a>`};
 const MAIN=x=>x.t==='nendo'||x.t==='scale';
 const B=D.filter(MAIN);
 const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0]));
@@ -539,8 +556,6 @@ const FS=[
 const SEL={};FS.forEach(f=>SEL[f[0]]=new Set());
 const SORTS=[['soon','발매 임박순'],['new','최근 발매순'],['lo','낮은 가격순'],['hi','높은 가격순'],['nm','이름순']];
 let sort='soon',tab='buy';
-const NEAR=3,AVAIL=18;   // 곧 발매: 3개월 이내 / 구매 가능: 발매 후 18개월 이내 / 그보다 오래되면 역대 발매
-const STAT=x=>{if(!x.r.length)return'unk';if(!x.y)return'nop';const m=mleft(last(x)[0]);return m>=0?(m<=NEAR?'near':'later'):(-m<=AVAIL?'avail':'past')};
 const GL={near:['곧 발매','3개월 이내 발매 예정','#e0452f'],avail:['구매 가능','발매 후 18개월 이내 · 판매처 재고 확인','#1f7a4d'],later:['발매 예정','4개월 이후','#7a6cf0'],past:['역대 발매','발매 후 18개월이 지나 유통이 끝났을 수 있음','#8a8f98'],unk:['일정 미정','발매월이 아직 확인되지 않음','#8a8f98'],nop:['가격 미정','발매월은 나왔지만 가격이 없음','#8a8f98']};
 const TABS=[['buy','구매·예약',x=>['near','avail','later'].includes(STAT(x)),['near','avail','later']],['past','역대 발매 목록',x=>STAT(x)==='past',['past']],['unk','일정·가격 미정',x=>['unk','nop'].includes(STAT(x)),['unk','nop']]];
 const qm=x=>{const qs=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);if(!qs.length)return true;const w=W[x.w];const t=[x.n,x.o,x.c,x.mk,x.ln,x.k,x.sc,x.pt,w.n,w.k,TN[x.t]].join(' ').toLowerCase().replace(/\s+/g,'');return qs.every(q=>t.includes(q))};
@@ -554,7 +569,7 @@ const colsOf=id=>{const el=$(id);if(!el)return 4;const cs=getComputedStyle(el.cl
 const grp=(h,rows,cols,order)=>{const all=FULL;const m={};h.forEach(x=>{let k=STAT(x);if(k==='past')k='y'+last(x)[0].slice(0,4);(m[k]=m[k]||[]).push(x)});
  let ks=order[0]==='past'?Object.keys(m).sort().reverse():order.filter(k=>m[k]);
  return '<div class="gw">'+ks.map(k=>{const L=m[k],g=k[0]==='y'?[k.slice(1)+'년 발매','','#8a8f98']:GL[k];let n=L.length;if(!all){const full=Math.floor(n/cols)*cols;n=Math.min(full||n,rows*cols)}const rest=L.length-n;
-  return `<div class="sr" style="--sc:${g[2]}"><h4>${g[0]}<small>${L.length}</small>${g[1]?`<em>${g[1]}</em>`:''}</h4><div class="grid">${L.slice(0,n).map(pc).join('')}</div>${rest>0?`<button class="more2" data-lim="1">+${rest}개 더 보기</button>`:''}</div>`}).join('')+'</div>'};
+  return `<div class="sr" style="--sc:${g[2]}"><h4 title="${g[1]||''}">${g[0]}<small>${L.length}</small>${g[1]?`<em>${g[1]}</em>`:''}</h4><div class="grid">${L.slice(0,n).map(pc).join('')}</div>${rest>0?`<button class="more2" data-lim="1">+${rest}개 더 보기</button>`:''}</div>`}).join('')+'</div>'};
 function grid(){
  const k=x=>{const l=last(x);return l?ym(l[0]):999999};
  const f0=pool().filter(x=>pass(x)),TB=TABS.find(t=>t[0]===tab),f=f0.filter(TB[2]);

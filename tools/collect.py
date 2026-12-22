@@ -159,7 +159,7 @@ def classify(name, spec):
 
 
 SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 'good smile arts',
-               'claynel', 'ssr figure', 'aniplex', 'sushing', 'wonderful works', 'phat!', 'kadokawa', 'spiritale')
+               'claynel', 'ssr figure', 'aniplex', 'sushing', 'wonderful works', 'phat!', 'phat! company', 'kadokawa', 'spiritale', 'goodsmile racing', 'グッドスマイルカンパニー')
 # 굿스마일 공식 페이지에 올라온 다른 제조사 상품도 받되, 성인 지향 라인과 노출 강조 표기는 뺀다
 BLOCK_MAKERS = ('freeing', 'native', 'binding', 'rocket boy', 'skytube', 'hotvenus')
 BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|negligee|restrained|bath ?towel|nude|cast ?off|b-style', re.I)
@@ -266,6 +266,15 @@ def main():
         if 'scale' in (v.get('name') or '').lower():
             scale_ids.add(k)
     log('범위 확대로 다시 볼 상품', len(redo))
+    # 공식 목록에서 고른 스케일 상품(판매 중·예약)을 먼저 받는다
+    try:
+        pk = json.load(open(os.path.join(ROOT, 'data', 'scale_picks.json')))
+        ids = [i for k in ('in_stock', 'preorder') for i in pk.get(k, [])]
+        frontier |= set(ids)
+        scale_ids |= set(ids)
+        log('고른 스케일 상품', len(ids), '중 새것', len([i for i in ids if i not in st['items']]))
+    except Exception as e:
+        log('고른 스케일 상품 읽기 실패', e)
     for sd in SEEDS:
         if not rp.can_fetch(UA, sd):
             continue
