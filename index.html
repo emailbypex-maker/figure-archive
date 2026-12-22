@@ -549,7 +549,7 @@ const grp=(h,rows,cols)=>{const all=FULL||SEL.w.size;let o=[],m={};h.forEach(x=>
  if(small.length>1||(small.length===1&&o.length>1)){m._etc=small.flatMap(w=>m[w]);o=o.filter(w=>m[w].length>=cols).concat('_etc')}
  return '<div class="gw">'+o.map(w=>{const L=m[w];let n=L.length;if(!all){const full=Math.floor(n/cols)*cols;n=Math.min(full||n,rows*cols)}
   const rest=L.length-n;
-  return `<div class="sr" style="--sc:${w==='_etc'?'var(--line)':W[w].c}"><h4>${w==='_etc'?'그 밖의 원작':esc(W[w].n)}<small>${L.length}</small></h4><div class="grid">${L.slice(0,n).map(pc).join('')}</div>${rest>0?(w==='_etc'?`<button class="more2" data-lim="1">+${rest}개 더 보기</button>`:`<button class="more2" data-ser="${w}">+${rest}개 더 · ${esc(W[w].n)}만 보기</button>`):''}</div>`}).join('')+'</div>'};
+  return `<div class="sr" style="--sc:${w==='_etc'?'var(--line)':W[w].c}"><h4>${w==='_etc'?(o.length===1?'원작 순서로 모아 보기':'그 밖의 원작'):esc(W[w].n)}<small>${L.length}</small></h4><div class="grid">${L.slice(0,n).map(pc).join('')}</div>${rest>0?(w==='_etc'?`<button class="more2" data-lim="1">+${rest}개 더 보기</button>`:`<button class="more2" data-ser="${w}">+${rest}개 더 · ${esc(W[w].n)}만 보기</button>`):''}</div>`}).join('')+'</div>'};
 function grid(){
  const k=x=>{const l=last(x);return l?ym(l[0]):999999};
  const f0=pool().filter(x=>pass(x)),tf=TABS.find(t=>t[0]===tab)[2],f=f0.filter(tf);
