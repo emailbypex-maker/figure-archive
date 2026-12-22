@@ -96,6 +96,9 @@ for x in D:
     shop=''.join(f'<a href="{e(u)}" rel="noopener" target="_blank" class="{LB[k][0]}">{e(n)}<small>{LB[k][1]}</small></a>' for n,u,k in sl)
     npg=sum(1 for r in sl if r[2]=='page')
     kw=kq(x)
+    import datetime as _dt
+    _n=_dt.date.today(); _m=(lambda s:(int(s[:4])-_n.year)*12+int(s[5:7])-_n.month)
+    past=bool(x['r']) and _m(x['r'][-1][0])< -18
     ss=[f"{w['n']}의 {x.get('c') or '캐릭터'}를 {x['sl'] if x['t']=='scale' else x['ln']}(으)로 만든 {x['mk']} 피규어입니다."]
     if x.get('h') or x.get('sc') or x.get('pt'):
         ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}이(가) 맡았습니다." if x.get('pt') else '이(가) 맡았습니다.') if x.get('sc') else ''])))
@@ -124,7 +127,7 @@ for x in D:
 <div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 {'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}{summ}<h2>발매 이력</h2><ul>{rel}</ul>
-<h2 id="buy">국내 구매처</h2><p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}나머지는 “{e(kw)}”(으)로 검색한 결과가 새 창으로 열리며, 다른 상품이 함께 나올 수 있습니다.</p><div class="sh">{shop}</div>
+<h2 id="buy">{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}나머지는 “{e(kw)}”(으)로 검색한 결과가 새 창으로 열리며, 다른 상품이 함께 나올 수 있습니다.</p><div class="sh">{shop}</div>
 <p class="f">원화는 100엔당 {cfg['rate_per_100yen']}원 단순 환산 참고값이며 실제 판매가와 다릅니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}</nav>
 <section class="w det" id="det"><h2>상세 사진 <small>제조사 공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
