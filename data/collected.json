@@ -55,12 +55,13 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148099/94d6a73088baccfcf632f5eb01740511.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148099/94d6a73088baccfcf632f5eb01740511.jpg"
    ],
-   "fetched": "2026-12-18T15:17:59.909616+00:00"
+   "fetched": "2026-12-22T14:56:07.149899+00:00"
   },
   "1148091": {
    "ok": false,
@@ -89,13 +90,14 @@
    "price": 4400,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/HXCVRTQidpeb3f6zqtmKnLasY0kN4gEj.jpg"
    ],
-   "fetched": "2026-12-18T15:18:06.092592+00:00"
+   "fetched": "2026-12-22T14:56:13.399218+00:00"
   },
   "1148076": {
    "ok": true,
@@ -110,12 +112,13 @@
    "price": 3900,
    "height": "약 60mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148076/hLvHPur9R5ZdeaF8YBiXT2gz3Q7Jwjmf.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148076/hLvHPur9R5ZdeaF8YBiXT2gz3Q7Jwjmf.jpg"
    ],
-   "fetched": "2026-12-18T15:18:12.146390+00:00"
+   "fetched": "2026-12-22T14:56:19.504987+00:00"
   },
   "1148072": {
    "ok": true,
@@ -130,12 +133,13 @@
    "price": 3900,
    "height": "약 60mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148072/rg495GwVp3dbmFa7ZSnuWYUsKhv0LAxe.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148072/rg495GwVp3dbmFa7ZSnuWYUsKhv0LAxe.jpg"
    ],
-   "fetched": "2026-12-18T15:18:18.272860+00:00"
+   "fetched": "2026-12-22T14:56:26.094206+00:00"
   },
   "1148029": {
    "ok": false,
@@ -164,6 +168,7 @@
    "price": 15500,
    "height": "약 145mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/WvDi70L1qSNRXcVHwrjtYBefUKgFAMxu.jpg",
    "images": [
@@ -177,7 +182,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/ESLauYUTjM476pqb50iXDmdrAH2egWkf.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/9RbHwqpkaEv1LeyC0zFgYdjU6Pf5MZch.jpg"
    ],
-   "fetched": "2026-12-18T15:18:24.584621+00:00"
+   "fetched": "2026-12-22T14:56:32.387474+00:00"
   },
   "1147913": {
    "ok": false,
@@ -241,6 +246,7 @@
    "price": 25000,
    "height": "약 340mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/r8Y0XH7PMZvW9ebd4iq1U6nGafTmEFzV.jpg",
    "images": [
@@ -254,7 +260,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/vAtwp4d2yeMFEcuaPx9RhKi37f1Yz5jq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/tPN4UDBkuY3bj8e2EG6fvRsXWa1ZVpzm.jpg"
    ],
-   "fetched": "2026-12-18T15:18:37.086665+00:00"
+   "fetched": "2026-12-22T14:56:38.478134+00:00"
   },
   "1147663": {
    "ok": false,
@@ -367,6 +373,7 @@
    "price": 12000,
    "height": "약 140mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/533eb80acdf2ec497bd0c65923a73106.jpg",
    "images": [
@@ -383,7 +390,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/8ebd01382fb3fcf180e7b4b5c1678836.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/19056d5e570f94ca0c17967db1b6aa6e.jpg"
    ],
-   "fetched": "2026-12-18T15:18:43.423566+00:00"
+   "fetched": "2026-12-22T14:56:44.774756+00:00"
   },
   "1147028": {
    "ok": false,
@@ -405,6 +412,7 @@
    "price": 26800,
    "height": "약 250mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/QydeE4ixg3DbcXWFULztnZPk1ufwpNrV.jpg",
    "images": [
@@ -421,7 +429,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/hcNW3ZwLfedsngpDPG4iHFVCk1UK7tB0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/fRuBVt653KxwkprMcAZ2WzYjgSGbmnEP.jpg"
    ],
-   "fetched": "2026-12-18T15:18:49.412574+00:00"
+   "fetched": "2026-12-22T14:56:50.408639+00:00"
   },
   "1146921": {
    "ok": true,
@@ -436,6 +444,7 @@
    "price": 21800,
    "height": "약 150mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/TkmfhKL8SBAZgyN3bs0QvFMcq1JC2Wjn.jpg",
    "images": [
@@ -448,7 +457,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/37hvAg2JsXRVrt5jKmwkLPDSa9GdyQCW.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146921/mnZdVyz3DMuPbSvKQUtF1re5AcWhk672.jpg"
    ],
-   "fetched": "2026-12-18T15:18:55.971908+00:00"
+   "fetched": "2026-12-22T14:56:56.664820+00:00"
   },
   "1146696": {
    "ok": false,
@@ -484,6 +493,7 @@
    "price": 23400,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4NSrJBAyxqtY9wasQPh0LCjcmznUdHD1.jpg",
    "images": [
@@ -500,7 +510,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4up1y6kavei7BJQztsNUgjW2Z5TxqwdE.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/ugX3iCAc8WNqYr5jxFntMDJyvbLpRmsP.jpg"
    ],
-   "fetched": "2026-12-18T15:19:02.307258+00:00"
+   "fetched": "2026-12-22T14:57:02.946591+00:00"
   },
   "1146531": {
    "ok": true,
@@ -515,6 +525,7 @@
    "price": 12800,
    "height": "약 155mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/grQRAyBHCFjiP0U1Y64cJhdsE83KVfvu.jpg",
    "images": [
@@ -531,7 +542,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/TrK5yqfvnYJ9s4uwX6kdECZ2DhgHiA0x.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/CAP6DYkjaKV4XJybdZQzBWnE3Ths9wFv.jpg"
    ],
-   "fetched": "2026-12-18T15:19:08.685550+00:00"
+   "fetched": "2026-12-22T14:57:09.331964+00:00"
   },
   "1146208": {
    "ok": true,
@@ -546,6 +557,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/6putR97CTgacGmKfk24ivLBQ8w1rJUZA.jpg",
    "images": [
@@ -555,7 +567,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/mcpMb9Fi2LzED0JNRA8agne1CPBjQ5Yq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/aNFdJmjYKpg12vzyBL7rhTeDuMWw0ZcG.jpg"
    ],
-   "fetched": "2026-12-18T15:19:14.898711+00:00"
+   "fetched": "2026-12-22T14:57:15.926250+00:00"
   },
   "1146033": {
    "ok": false,
@@ -605,6 +617,7 @@
    "price": 6800,
    "height": "약 75mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/KPgmER7sBfiYSWHcLwhnkQ1tZd6M80eC.jpg",
    "images": [
@@ -620,7 +633,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/eH2wqWJTP8FhYfrKNS0kGiuRLAbn4dDm.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/2MizgmT30wUAHq17jc4f8FhkNn9LPZxr.jpg"
    ],
-   "fetched": "2026-12-18T15:19:21.142046+00:00"
+   "fetched": "2026-12-22T14:57:22.005100+00:00"
   },
   "1145514": {
    "ok": true,
@@ -635,6 +648,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/cb5qdmheD6tU9LA70T1nrzF4wp3H2fuM.jpg",
    "images": [
@@ -644,7 +658,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/tDN6s4cHPXTUZzQ19WRh2vnqYKMy3bmw.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/G5sBjrpRMkuc7aDmNgx2EW9fiZwHCve4.jpg"
    ],
-   "fetched": "2026-12-18T15:19:27.374294+00:00"
+   "fetched": "2026-12-22T14:57:28.200725+00:00"
   },
   "1145394": {
    "ok": true,
@@ -659,6 +673,7 @@
    "price": 8900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/symDAuS6cqh0k5aJT3UWHRKe7PEz9wNB.jpg",
    "images": [
@@ -668,7 +683,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/ejmCq7TrSXbc8w2svnzQ3VBJKhRGM604.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145394/CFahXSPEep2R9YTksGUvgzmAnijr1LMV.jpg"
    ],
-   "fetched": "2026-12-18T15:19:33.352262+00:00"
+   "fetched": "2026-12-22T14:57:34.298302+00:00"
   },
   "1145390": {
    "ok": false,
@@ -697,13 +712,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/6ee7c44ae9e0f5973da8d5f4faa72a18.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/6ee7c44ae9e0f5973da8d5f4faa72a18.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/c3df94e381d3f5eeb91a4b1ea5724e95.jpg"
    ],
-   "fetched": "2026-12-18T15:19:39.466335+00:00"
+   "fetched": "2026-12-22T14:57:40.570379+00:00"
   },
   "1145341": {
    "ok": true,
@@ -718,6 +734,7 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/wEiARrWVUNpnvuDMtz2Ha0dZk67KLs4X.jpg",
    "images": [
@@ -725,7 +742,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/CTmL84AjBhVtqgDdJ6cK2PeupGFnXQUa.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145341/WvSqFs5pjg8Zb4J0zhideaTE9V3UxB2y.jpg"
    ],
-   "fetched": "2026-12-18T15:19:45.678225+00:00"
+   "fetched": "2026-12-22T14:57:47.243577+00:00"
   },
   "1145337": {
    "ok": true,
@@ -740,6 +757,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/0Tqc9Beb3SYJaufhXzVpwjitFWRKEQNA.jpg",
    "images": [
@@ -750,7 +768,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/GHznJSi3cqDEU0mYb2g6VfstupevK75W.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/QAGFvghN38SaM2buVPqxU7ydEswiBcL6.jpg"
    ],
-   "fetched": "2026-12-18T15:19:52.083164+00:00"
+   "fetched": "2026-12-22T14:57:53.445995+00:00"
   },
   "1145328": {
    "ok": true,
@@ -765,6 +783,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/YDcnrRKZWFGt0ds8TeX1QaNwE2HpMfky.jpg",
    "images": [
@@ -774,7 +793,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/XECxf5J4BszdTRawk1VSjpyNgHc3Dbnv.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145328/VB8ZAHiQgL5D6R9EPecrKSFkzU4X0GmT.jpg"
    ],
-   "fetched": "2026-12-18T15:19:58.069553+00:00"
+   "fetched": "2026-12-22T14:57:59.796518+00:00"
   },
   "1145304": {
    "ok": false,
@@ -929,6 +948,7 @@
    "price": 26400,
    "height": "약 257mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/AcLPX370aKM28wBUTSZtr69kYVqWRyEs.jpg",
    "images": [
@@ -941,7 +961,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/bQG2LW41FnX9eDBUH0M6KEJmSszfTpiV.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144476/xm7kDCypSrAEejXULuKbvqQFsMftV84h.jpg"
    ],
-   "fetched": "2026-12-18T15:20:04.172956+00:00"
+   "fetched": "2026-12-22T14:58:06.048396+00:00"
   },
   "1144443": {
    "ok": true,
@@ -956,6 +976,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/vHbwSd7KJ1Q3N8Et5FBmUayxc4Ti6Gfg.jpg",
    "images": [
@@ -966,7 +987,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/XtPNZSF4u9WfVYjRUx2k1qsA8HgQTiMd.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/QvpsLXmYq9uZfzTidyb3JENPFBR7CkgG.jpg"
    ],
-   "fetched": "2026-12-18T15:20:10.314134+00:00"
+   "fetched": "2026-12-22T14:58:12.427801+00:00"
   },
   "1144441": {
    "ok": true,
@@ -981,6 +1002,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/3EcdmFMh4r8RgY5QKDT1u0pCwzHxNBkP.jpg",
    "images": [
@@ -990,7 +1012,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/1ThkzFawLV4bMtqr6ugcAWeis0DJBY9E.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144441/tLcShMi510vjCyqP8QBTYWm369472zXw.jpg"
    ],
-   "fetched": "2026-12-18T15:20:16.116400+00:00"
+   "fetched": "2026-12-22T14:58:18.779750+00:00"
   },
   "1144438": {
    "ok": true,
@@ -1005,6 +1027,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/VeCgP5LKfXzQmUWTMYD9Eau0iZxvHBpn.jpg",
    "images": [
@@ -1014,7 +1037,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/wZTUgAxGHRXaJQ5FWqj4hKVvLm1yztCd.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144438/t6LHMvKmekr9iETSfRJXxwzNZ7nG2PDB.jpg"
    ],
-   "fetched": "2026-12-18T15:20:22.402268+00:00"
+   "fetched": "2026-12-22T14:58:25.025847+00:00"
   },
   "1144349": {
    "ok": false,
@@ -1036,6 +1059,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/vtx2WZTz4UnmkSuEHiA1CcaKXYyM8Ps6.jpg",
    "images": [
@@ -1049,7 +1073,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/82gR3a1fjMYJQeut4rhESFd90Hv67wLy.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144172/iMVtT3Beu89Grpq6JjxvwKnNskyC1PLb.jpg"
    ],
-   "fetched": "2026-12-18T15:20:28.497080+00:00"
+   "fetched": "2026-12-22T14:58:31.198800+00:00"
   },
   "1144170": {
    "ok": true,
@@ -1064,6 +1088,7 @@
    "price": 32000,
    "height": "약 270mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/Vc4ZEnP5KjYSuy78BdMikFe1wXNa6CmQ.jpg",
    "images": [
@@ -1076,7 +1101,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/tJXy9vsSNa4WcmY3RxrMQFqHBP6pZ21k.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144170/SWCtvgyi2npwqsL1KGRmT8x6BeNHz5ha.jpg"
    ],
-   "fetched": "2026-12-18T15:20:34.941861+00:00"
+   "fetched": "2026-12-22T14:58:37.556507+00:00"
   },
   "1144122": {
    "ok": true,
@@ -1091,6 +1116,7 @@
    "price": 22900,
    "height": "약 190mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/SFb3XBzVmEjWw7sRD2ynNKUetu6MfigP.jpg",
    "images": [
@@ -1106,7 +1132,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/m1SX27kPANWUij3nZ9MawERGzYcVpDJ4.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144122/PLwARpVrtbMNgkJ6izcGxDf7hTvC8XUH.jpg"
    ],
-   "fetched": "2026-12-18T15:20:41.259207+00:00"
+   "fetched": "2026-12-22T14:58:44.105849+00:00"
   },
   "1143942": {
    "ok": true,
@@ -1121,6 +1147,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/fs0WYqDFH9dTNpamMU18vkXnrPZjiS5V.jpg",
    "images": [
@@ -1131,7 +1158,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/BQEnhCzuf5gpVZiKJTRAs8qyNrWUxPYt.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143942/xBsPnCSX1h7HrN6dW2Y3VtbM8eJLamk4.jpg"
    ],
-   "fetched": "2026-12-18T15:20:47.845153+00:00"
+   "fetched": "2026-12-22T14:58:50.216056+00:00"
   },
   "1143936": {
    "ok": true,
@@ -1146,6 +1173,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/U68jM5d4Wctab2izLnQJBwmkPDA9xEpT.jpg",
    "images": [
@@ -1156,7 +1184,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/4JvBh6TtmyLK8F0DPZqAW2jepNuC3bxQ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143936/HeqxRT98UmwrESd04vACZY5ujVGQanNM.jpg"
    ],
-   "fetched": "2026-12-18T15:20:54.074661+00:00"
+   "fetched": "2026-12-22T14:58:56.534658+00:00"
   },
   "1143934": {
    "ok": true,
@@ -1171,6 +1199,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/m6iHDPhFnEaB140xQVYyvNJ58eSCpKbf.jpg",
    "images": [
@@ -1180,7 +1209,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/tZvafBrK0FHSxUWbLkNpc9PhgX6zuAiV.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143934/q6DJzn4ha8t053pYHQjk2KUNECf7AVrG.jpg"
    ],
-   "fetched": "2026-12-18T15:20:59.897662+00:00"
+   "fetched": "2026-12-22T14:59:02.541415+00:00"
   },
   "1143907": {
    "ok": true,
@@ -1195,6 +1224,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/WK1ZFTpGwRq6QDUfjvBL4hs0Nk5PXcAY.jpg",
    "images": [
@@ -1204,7 +1234,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/Xs5GYn6f1DjtJiKNMAu79aEVHp3TwWm0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143907/Avas6z7FNGXpfBRxySKLY2ZJkQVWCH9m.jpg"
    ],
-   "fetched": "2026-12-18T15:21:06.086440+00:00"
+   "fetched": "2026-12-22T14:59:08.672982+00:00"
   },
   "1143892": {
    "ok": false,
@@ -1233,6 +1263,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-06-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/AGaMQ6gq7pf0C2zsBJw8XSY5Kjy3ReWN.jpg",
    "images": [
@@ -1242,7 +1273,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/A7KfbxVRzThL3c0DSeCuk5BjsqUtr2Wm.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143798/CKETyXdzHYafU54G0hmPcQ78eBvpx2rS.jpg"
    ],
-   "fetched": "2026-12-18T15:21:12.287361+00:00"
+   "fetched": "2026-12-22T14:59:14.844139+00:00"
   },
   "1143765": {
    "ok": false,
@@ -1299,6 +1330,7 @@
    "price": 9800,
    "height": "약 140mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/QMdLP1Kbc2S3jCpE9Bz6kHGqnwmyNDWF.jpg",
    "images": [
@@ -1313,7 +1345,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/X5PmbTVpewjJWAn3gt8D2BHqfZFd9M4y.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143272/MjAHkeZ82C6fmLTKQdb471gYRpSiEVFJ.jpg"
    ],
-   "fetched": "2026-12-18T15:21:18.516967+00:00"
+   "fetched": "2026-12-22T14:59:21.207287+00:00"
   },
   "1142840": {
    "ok": false,
@@ -1376,14 +1408,14 @@
    "why": "out-of-scope",
    "name": "Standard Preorder [Nendoroid Hatsune Miku: Magical Mirai 2024 Ver.]",
    "cat": "nendoroid series",
-   "fetched": "2026-12-21T15:13:18.288736+00:00"
+   "fetched": "2026-12-22T14:55:54.641720+00:00"
   },
   "60342": {
    "ok": false,
    "why": "out-of-scope",
    "name": "Rerelease [figma Yuuka Hayase]",
    "cat": "max factory",
-   "fetched": "2026-12-21T15:13:24.961280+00:00"
+   "fetched": "2026-12-22T14:56:01.215497+00:00"
   },
   "45694": {
    "ok": true,
@@ -1398,6 +1430,7 @@
    "price": 27500,
    "height": "약 280mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-08-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/XRtQws34CiUYpufnArWk2qaPV1mgFxLB.jpg",
    "images": [
@@ -1409,7 +1442,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/4xurDdRT2YA7syHbN1pieMJCvqc0j8kK.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/45694/hLQGKScTqENvHakd9m67FrBZeMUzYXDJ.jpg"
    ],
-   "fetched": "2026-12-18T15:21:45.124131+00:00"
+   "fetched": "2026-12-22T14:59:27.342206+00:00"
   },
   "56111": {
    "ok": true,
@@ -1423,7 +1456,21 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-07",
+     "최초"
+    ],
+    [
+     "2025-05",
+     "일반 예약분"
+    ],
+    [
+     "2026-08",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-02-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/ZFz5s8Ki2emG3DTykJWLYBq4gtSdj9Cr.jpg",
    "images": [
@@ -1435,7 +1482,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/eEs5xqpmSiwznBFdXrG4ML3vbukQyN2A.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56111/dvYbpg3csiEnCyHe98GBFrVUD56aTKqS.jpg"
    ],
-   "fetched": "2026-12-18T15:21:51.765599+00:00"
+   "fetched": "2026-12-22T14:59:34.147013+00:00"
   },
   "1138766": {
    "ok": true,
@@ -1450,6 +1497,7 @@
    "price": 32800,
    "height": "약 265mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-07-29",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/yfKHbhcLs29aD1GdiQ7NCYMrPnt8muvZ.jpg",
    "images": [
@@ -1463,7 +1511,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/81JwVK5ExjTD3fysWLMSmeNkFapAuP4X.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138766/tjXnEVd7F801BxpSavCZNL2M3zDiRcfA.jpg"
    ],
-   "fetched": "2026-12-18T15:21:57.986371+00:00"
+   "fetched": "2026-12-22T14:59:39.832736+00:00"
   },
   "1139828": {
    "ok": true,
@@ -1478,6 +1526,7 @@
    "price": 7600,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-03-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/ApMtfDXbexkrL9ZgjvQEKB4mJdC7hSVy.jpg",
    "images": [
@@ -1487,7 +1536,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/5cf06H1FNBVTbSExsdqtX9vJjePLMiwZ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139828/LweMvQnbgD6W5zFqkJTpU97fAZsaBiS2.jpg"
    ],
-   "fetched": "2026-12-18T15:22:04.198190+00:00"
+   "fetched": "2026-12-22T14:59:46.148847+00:00"
   },
   "1139183": {
    "ok": true,
@@ -1502,6 +1551,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/596d2681bfe0010b2712e5d5806db348.jpg",
    "images": [
@@ -1517,7 +1567,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/jH2NTtUGV1J7LanuXB4M9fchAmkgFSyq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139183/GUJHQCyaucK2qPwdvkbxFWi6gDL3BXt9.jpg"
    ],
-   "fetched": "2026-12-18T15:22:10.739040+00:00"
+   "fetched": "2026-12-22T14:59:52.244123+00:00"
   },
   "1148289": {
    "ok": false,
@@ -1658,6 +1708,7 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/pLdRE4KcDJMSsUAixPjCye8NqB2v3zTn.jpg",
    "images": [
@@ -1665,7 +1716,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/hn2JVS1A9BYKMgTiXtFRH5dv8P643yqW.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145340/caVtJr91GsgEwFixpdvh3meXq8ZfjbDu.jpg"
    ],
-   "fetched": "2026-12-18T15:24:09.201116+00:00"
+   "fetched": "2026-12-22T14:59:58.154636+00:00"
   },
   "1145327": {
    "ok": true,
@@ -1680,6 +1731,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/etzc8w6niHFBkS5f0Wu4xDQjhq3XG9Md.jpg",
    "images": [
@@ -1689,7 +1741,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/5zJtWS76HLP1NwAfr2Ym8VyQ9beXRh0C.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/Z3bg8LzpGkUyXHVjitfFxREhNYdwCJvm.jpg"
    ],
-   "fetched": "2026-12-18T15:24:15.304210+00:00"
+   "fetched": "2026-12-22T15:00:04.904497+00:00"
   },
   "1145021": {
    "ok": false,
@@ -1837,6 +1889,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/C1KdxErS6kgjesM7Bcu8XnWa20DANqY9.jpg",
    "images": [
@@ -1850,7 +1903,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/M1x8kLXj6fnRuQPz74cHJYN93ysdCbiG.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/nS9gZLjRFDM8eftPmYsh32WdNzCk7b6U.jpg"
    ],
-   "fetched": "2026-12-18T15:26:18.738824+00:00"
+   "fetched": "2026-12-22T15:00:11.572724+00:00"
   },
   "1144132": {
    "ok": true,
@@ -1865,6 +1918,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/iwuBnWN5d8T0sqLceKh1zC93gM6GQakX.jpg",
    "images": [
@@ -1878,7 +1932,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/5CkLUbYZ1KjP8Frvdfg9cqVuEtAsp2QM.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/Pd2aFYCMLehyDuKUpqw7BtnG546cZrvi.jpg"
    ],
-   "fetched": "2026-12-18T15:26:24.946184+00:00"
+   "fetched": "2026-12-22T15:00:17.805593+00:00"
   },
   "1144130": {
    "ok": true,
@@ -1893,6 +1947,7 @@
    "price": 9800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/W947ERJUkibNcrCsGZYvmnXgafH2VD05.jpg",
    "images": [
@@ -1906,7 +1961,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/fqtkdcVUJ2GXB1g0eTmF6i3D4ZuMYaEH.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144130/hszLAgRF4283k5Uwpqn7fZBjuKHSNCP0.jpg"
    ],
-   "fetched": "2026-12-18T15:26:31.063305+00:00"
+   "fetched": "2026-12-22T15:00:24.086710+00:00"
   },
   "1144129": {
    "ok": true,
@@ -1921,6 +1976,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/902f726a23a270dffb36d9efb939672e.jpg",
    "images": [
@@ -1934,7 +1990,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/02b34ddcf7bdf1f5f3ce20895bd75fbb.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/38348f65a310540a0e3dc432a4287ea1.jpg"
    ],
-   "fetched": "2026-12-18T15:26:37.034888+00:00"
+   "fetched": "2026-12-22T15:00:30.392869+00:00"
   },
   "1144121": {
    "ok": true,
@@ -1949,6 +2005,7 @@
    "price": 32000,
    "height": "약 340mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/pPnvCfGeWXugJ7aENT8HMYZQ3kwRS1rK.jpg",
    "images": [
@@ -1965,7 +2022,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/bU40ByAZrYxX3zcsLv6Dq2aEfHKP9T8p.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/68FMgnNv2sJt40wyQ3XpZGPV7AqKcujk.jpg"
    ],
-   "fetched": "2026-12-18T15:26:43.315407+00:00"
+   "fetched": "2026-12-22T15:00:36.337942+00:00"
   },
   "1144118": {
    "ok": true,
@@ -1980,6 +2037,7 @@
    "price": 8500,
    "height": "약 229mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/LcQN7id2V984Hzpx6ewDFgr5f1CjPGyU.jpg",
    "images": [
@@ -1991,7 +2049,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/6mtR835hdMXk1YyTKLGSDjrfUnAQFE7e.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/NKeai5b8VdWSfPB3FLG1CZvU0D67jTkx.jpg"
    ],
-   "fetched": "2026-12-18T15:26:48.992595+00:00"
+   "fetched": "2026-12-22T15:00:42.598709+00:00"
   },
   "1144096": {
    "ok": true,
@@ -2006,6 +2064,7 @@
    "price": 8690,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/X6vVFQE8iPqeBaWkc0GfwDA4KJY2ugjU.jpg",
    "images": [
@@ -2015,7 +2074,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/UBAyp0KuChiV49dGF3eTqQSNZfsP2Xcz.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/0iTz1nqM2wHaYDSm9d4UpJ3KVuRgX7hF.jpg"
    ],
-   "fetched": "2026-12-18T15:26:54.917313+00:00"
+   "fetched": "2026-12-22T15:00:49.128233+00:00"
   },
   "1143941": {
    "ok": true,
@@ -2030,6 +2089,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/MpwEH8VsRbtcTe2hkXmKfGd970qiPuaA.jpg",
    "images": [
@@ -2039,7 +2099,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/4WamkPVxGwj7d9SeuFHDAi2cn608ys3J.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143941/B0wkTCfUZpHgYaXzdbq3DAxLWcQR9rJ8.jpg"
    ],
-   "fetched": "2026-12-18T15:27:01.014215+00:00"
+   "fetched": "2026-12-22T15:00:55.279796+00:00"
   },
   "1143900": {
    "ok": false,
@@ -2397,6 +2457,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145338/0d3b407bc320973638985db3913274d2.jpg",
    "images": [
@@ -2406,7 +2467,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145338/f8cbc7fcad8ab634184a9cd4f39d7a36.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145338/2545f02641a2a3f351964f6bd5abdc68.jpg"
    ],
-   "fetched": "2026-12-21T13:35:18.201599+00:00"
+   "fetched": "2026-12-22T15:01:01.677394+00:00"
   },
   "1145204": {
    "ok": false,
@@ -2498,6 +2559,7 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143268/yJ7RhgSTmwZazkcNnuvjiErq1MYAxQtK.jpg",
    "images": [
@@ -2505,7 +2567,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143268/gGjd1wXuxVa7UDYBmMWTPey0ArpKcfE3.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143268/Z7H1QcyG8rDKAWqJxv3FktfNCh4Ta5RV.jpg"
    ],
-   "fetched": "2026-12-21T13:36:34.042545+00:00"
+   "fetched": "2026-12-22T15:01:08.148891+00:00"
   },
   "1143267": {
    "ok": true,
@@ -2520,6 +2582,7 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143267/wnfGSmk9Hu62TDd5U4q7iRYWCxMrcPK8.jpg",
    "images": [
@@ -2527,7 +2590,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143267/MwEpQ5R4DGebuWzXsZAt3c6nJ8UYKq1S.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143267/Mnxzj4W8eBvAcPRkCq1bErNyQp9dKu5w.jpg"
    ],
-   "fetched": "2026-12-21T13:36:40.568928+00:00"
+   "fetched": "2026-12-22T15:01:14.358563+00:00"
   },
   "1143259": {
    "ok": true,
@@ -2542,6 +2605,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143259/gdyqtb5SicM2LxC9QeVHvhwaDZ3TU7kK.jpg",
    "images": [
@@ -2551,7 +2615,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143259/3LxUAbKMchgVyYW8ekdGJZFa25HNv0Dz.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143259/Tb7ZnfSx3LcrCX0PQBHJEmhg6tqi9vAN.jpg"
    ],
-   "fetched": "2026-12-21T13:36:47.184647+00:00"
+   "fetched": "2026-12-22T15:01:20.777414+00:00"
   },
   "1143258": {
    "ok": true,
@@ -2566,6 +2630,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143258/nMg3tRQfruHPmsphBWLCNTz2JVwj6bqX.jpg",
    "images": [
@@ -2575,7 +2640,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143258/SKHiAyRqapsBmxr34UvQNn98wWdMtJu5.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143258/hQUD9jsuKX23YtMqcgfBCAnTFd5kHENm.jpg"
    ],
-   "fetched": "2026-12-21T13:36:53.399084+00:00"
+   "fetched": "2026-12-22T15:01:27.453572+00:00"
   },
   "1142652": {
    "ok": false,
@@ -2611,6 +2676,7 @@
    "price": 8800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142364/7m8qJrQD0gHdy6usaEXzANhPwbkvijFf.jpg",
    "images": [
@@ -2626,7 +2692,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142364/48E5mLZWzcB1V92sDpS0vCFJuyrgaQNT.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142364/JeFPA2XUmZcVD6iuE84LagqnzrCjMN53.jpg"
    ],
-   "fetched": "2026-12-21T13:37:18.998444+00:00"
+   "fetched": "2026-12-22T15:01:33.577141+00:00"
   },
   "1142362": {
    "ok": false,
@@ -2725,6 +2791,7 @@
    "price": 2650,
    "height": "약 50mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142130/T5HcxkaKVGutgrWXNU1Rfq2inAFP4S8M.jpg",
    "images": [
@@ -2735,7 +2802,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142130/AEU8qTsLxkaZSmrtheDY09WwGK6njQJg.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142130/FGP0W23sTz6d1rkXxbLYnSh8QDtpu7Cf.jpg"
    ],
-   "fetched": "2026-12-21T13:39:00.658107+00:00"
+   "fetched": "2026-12-22T15:01:39.915682+00:00"
   },
   "1142123": {
    "ok": false,
@@ -2757,6 +2824,7 @@
    "price": 2650,
    "height": "약 50mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142097/szNJCd9Em4pAcuVhkyQqR6G7YMLxPXBa.jpg",
    "images": [
@@ -2767,7 +2835,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142097/pF81fCRJvzhSibcPyKZQ2s0t7AwY6mk5.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142097/LmRjTKbWzMQ796nFDdGS5pcyrBhUJ2V8.jpg"
    ],
-   "fetched": "2026-12-21T13:39:13.473396+00:00"
+   "fetched": "2026-12-22T15:01:45.883575+00:00"
   },
   "1142073": {
    "ok": false,
@@ -2810,6 +2878,7 @@
    "price": 12800,
    "height": "약 170mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141834/bQGh9dcysuV61TSCPEeXBap3nw7ZjFWN.jpg",
    "images": [
@@ -2824,7 +2893,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141834/yJMEdWUYgtPxprhCFz9GX4je8RN3fA1n.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141834/zKf5jSQvg0N9WwdEDuHTZcC4VnFYkAJ7.jpg"
    ],
-   "fetched": "2026-12-21T13:39:45.300739+00:00"
+   "fetched": "2026-12-22T15:01:52.001521+00:00"
   },
   "1141791": {
    "ok": false,
@@ -2944,13 +3013,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-05-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141481/AzjZyFWrnf45uNbBPR7EcxVkSeMTm0Hd.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141481/AzjZyFWrnf45uNbBPR7EcxVkSeMTm0Hd.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141481/0RCENnyujDdq2ze4LBfxXK6wcGapHM3A.jpg"
    ],
-   "fetched": "2026-12-21T13:41:38.537976+00:00"
+   "fetched": "2026-12-22T15:01:58.198729+00:00"
   },
   "1141474": {
    "ok": true,
@@ -2965,6 +3035,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-04-29",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141474/UbZTF4gtYk3LrfN7eQmv2pKGMHxs1WdJ.jpg",
    "images": [
@@ -2977,7 +3048,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141474/7LMwhabG5q4veE0URyB3ArCp682xPKjY.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141474/PvbeUiS2HQdXy4mLnAWpEt37jwM0c5FZ.jpg"
    ],
-   "fetched": "2026-12-21T13:41:45.000406+00:00"
+   "fetched": "2026-12-22T15:02:04.569662+00:00"
   },
   "1141473": {
    "ok": true,
@@ -2992,6 +3063,7 @@
    "price": 6600,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-03-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141473/RbJzCXvHDjGh1LV9pdB4nKySUaE3tikQ.jpg",
    "images": [
@@ -3002,7 +3074,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141473/qpNWPQjr1TRxAEiU2sBmSuLJye35v8YK.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141473/mJUjNPCz1xcXKh2AV45G8ykLgETZwrDR.jpg"
    ],
-   "fetched": "2026-12-21T13:41:51.056214+00:00"
+   "fetched": "2026-12-22T15:02:10.631133+00:00"
   },
   "1141459": {
    "ok": false,
@@ -3080,6 +3152,7 @@
    "price": 12800,
    "height": "약 150mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141347/XtE5nYUHCx7L6bADzFVuQSyRPJdksa42.jpg",
    "images": [
@@ -3095,7 +3168,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141347/WpXbaj7RxdnskC4JTYLBiMVDquAtwr02.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141347/EuCHbcirK3RQmW5U9j2SfsdyPGv4D1Fp.jpg"
    ],
-   "fetched": "2026-12-21T13:42:53.967695+00:00"
+   "fetched": "2026-12-22T15:02:17.219693+00:00"
   },
   "1141346": {
    "ok": false,
@@ -3124,13 +3197,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141244/furRb0K9N5xcventSM7EJ3pkhZBTUs21.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141244/furRb0K9N5xcventSM7EJ3pkhZBTUs21.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141244/TpRvtG2MYxa6kA1nhPf8zbELc0Zi9VSC.jpg"
    ],
-   "fetched": "2026-12-21T13:43:12.862147+00:00"
+   "fetched": "2026-12-22T15:02:23.476766+00:00"
   },
   "1141240": {
    "ok": false,
@@ -3166,13 +3240,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141056/mYtsQZVT84NXJdKHA6kCfB1G3WDp20j7.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141056/mYtsQZVT84NXJdKHA6kCfB1G3WDp20j7.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141056/qLmr4X9TWfMiDdPvk0ycBxGu1QYte2Fh.jpg"
    ],
-   "fetched": "2026-12-21T13:43:45.232512+00:00"
+   "fetched": "2026-12-22T15:02:30.269497+00:00"
   },
   "1141055": {
    "ok": true,
@@ -3187,6 +3262,7 @@
    "price": 27500,
    "height": "약 230mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-10",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141055/n7ULc3J2bp9ivHFCaq5khAGytYeK1sTr.jpg",
    "images": [
@@ -3200,7 +3276,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141055/arLWd3ZgjhRu5vPnG7FEiXt2yqT1VmUN.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141055/0cbPxLgfrFesRvCuA3y6Em1zMYqk2Q9V.jpg"
    ],
-   "fetched": "2026-12-21T13:43:51.182281+00:00"
+   "fetched": "2026-12-22T15:02:36.509567+00:00"
   },
   "1141010": {
    "ok": false,
@@ -3243,6 +3319,7 @@
    "price": 8000,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140973/ang4uvEcKktATPiFq0wVyULdHeSB6hmf.jpg",
    "images": [
@@ -3254,7 +3331,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140973/PHL8NdCmatSTRKcBhvjQ5EA2FYZngGXU.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140973/sfxGimAP6TrzMk5Z9Dj0gybe48WCKUNB.jpg"
    ],
-   "fetched": "2026-12-21T13:44:23.075556+00:00"
+   "fetched": "2026-12-22T15:02:42.785819+00:00"
   },
   "1140971": {
    "ok": true,
@@ -3269,6 +3346,7 @@
    "price": 11800,
    "height": "약 148mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-03-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140971/0UQ7nhkeWSGvwdc2MEgV6rx4qTHJYtmi.jpg",
    "images": [
@@ -3285,7 +3363,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140971/Yru7b6nvacV0e2wdGp5xhq3WEX8QK1tZ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140971/TmL451RpKxbUrEP0uFVWD8ZfQvsHjywq.jpg"
    ],
-   "fetched": "2026-12-21T13:44:28.903990+00:00"
+   "fetched": "2026-12-22T15:02:49.189334+00:00"
   },
   "1140855": {
    "ok": false,
@@ -3349,6 +3427,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144124/bSUihDk7rsjdGJHLFuKCwTMYvZmaV63c.jpg",
    "images": [
@@ -3362,7 +3441,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144124/nBKeqHWzcMuwSv46GYVfphkm2QZaEs9i.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144124/qL7U0J2pEgSPWwzbBDAFyVj9vam6chnx.jpg"
    ],
-   "fetched": "2026-12-21T13:47:31.387429+00:00"
+   "fetched": "2026-12-22T15:02:55.352724+00:00"
   },
   "1143967": {
    "ok": false,
@@ -3412,6 +3491,7 @@
    "price": 8500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142462/5CS71q0BRsm8pwPTJgdtrZfxLvHDY63i.jpg",
    "images": [
@@ -3425,7 +3505,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142462/j4H9KP0yTUsGC3txEnRJh2dNf6kzaYiu.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142462/Xky0TbsLB3v8jV5NMUEfczPZu4nFGW2C.jpg"
    ],
-   "fetched": "2026-12-21T13:48:08.165920+00:00"
+   "fetched": "2026-12-22T15:03:01.697798+00:00"
   },
   "1142311": {
    "ok": false,
@@ -3601,6 +3681,7 @@
    "price": 12800,
    "height": "약 145mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140491/LjND4JT5f6CyaAtskYpWrXn8ev9Mg2BP.jpg",
    "images": [
@@ -3617,7 +3698,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140491/1aGrW4bzHVPMRTeBDj5SgpLEU0Nkywd3.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140491/tqDPivbM98n1VUJsGp2WwNThjCmKRYdH.jpg"
    ],
-   "fetched": "2026-12-21T13:50:47.202986+00:00"
+   "fetched": "2026-12-22T15:03:08.152865+00:00"
   },
   "1140464": {
    "ok": true,
@@ -3632,6 +3713,7 @@
    "price": 7000,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-10-29",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140464/ynHzMWPjeuXKQBpN31kgCiDUY24F9hLE.jpg",
    "images": [
@@ -3645,7 +3727,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140464/K4uHBhULmCtVXkwY2Tj6Q9sFnJ3igAz8.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140464/a3VwPzT4UN9q7y1GHDKLB8jtME0S2Rr5.jpg"
    ],
-   "fetched": "2026-12-21T13:50:53.241468+00:00"
+   "fetched": "2026-12-22T15:03:14.523612+00:00"
   },
   "1140364": {
    "ok": true,
@@ -3660,13 +3742,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-05-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140364/YW4BnycvtZ23eK0s8gujLV6dHJR5zaDh.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140364/YW4BnycvtZ23eK0s8gujLV6dHJR5zaDh.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140364/MWv8ZYPiRQVp6NuB70Ss2rc5e1dnfhFK.jpg"
    ],
-   "fetched": "2026-12-21T13:51:05.203853+00:00"
+   "fetched": "2026-12-22T15:03:21.097441+00:00"
   },
   "1140363": {
    "ok": true,
@@ -3681,13 +3764,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-05-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140363/VY1MqPepzdx3jSrcEwKhD9vTb4N5CH7B.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140363/VY1MqPepzdx3jSrcEwKhD9vTb4N5CH7B.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140363/N2mJHVtL4FhxpUbKTWRZcnMrzGigfQv1.jpg"
    ],
-   "fetched": "2026-12-21T13:51:11.243896+00:00"
+   "fetched": "2026-12-22T15:03:27.541546+00:00"
   },
   "1140343": {
    "ok": false,
@@ -3786,6 +3870,7 @@
    "price": 9900,
    "height": "약 145mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-10-22",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140236/iUweM8yQFzbrJNkEtfLc0XDmaxdR6HGp.jpg",
    "images": [
@@ -3800,7 +3885,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140236/pd1D5wKmMksEgF9hUBtbZaRQ0Y28GNHn.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140236/8J2hWrdaZjcAz3si4pkHMDTCbfKXE6qP.jpg"
    ],
-   "fetched": "2026-12-21T13:52:35.892407+00:00"
+   "fetched": "2026-12-22T15:03:34.149947+00:00"
   },
   "1140217": {
    "ok": false,
@@ -3870,13 +3955,23 @@
    "paint": "",
    "price": 3500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2026-02",
+     "최초"
+    ],
+    [
+     "2027-04",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139898/d95N47GVxevpsL23SEg0kqtBuYyQAUJc.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139898/d95N47GVxevpsL23SEg0kqtBuYyQAUJc.jpg"
    ],
-   "fetched": "2026-12-21T13:53:35.967190+00:00"
+   "fetched": "2026-12-22T15:03:40.617286+00:00"
   },
   "1139836": {
    "ok": false,
@@ -3898,6 +3993,7 @@
    "price": 15000,
    "height": "약 200mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139831/dwcMFNEXkQyRHeC4jbWmKn71VpatP95S.jpg",
    "images": [
@@ -3906,7 +4002,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139831/uY5KcsaVB983kRQvzD76en1WxX4GNwdL.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139831/4M9HjdsEgvyXcSWYZBrnPKuqJRFLpxQ3.jpg"
    ],
-   "fetched": "2026-12-21T13:53:48.055162+00:00"
+   "fetched": "2026-12-22T15:03:46.804216+00:00"
   },
   "1139829": {
    "ok": true,
@@ -3921,6 +4017,7 @@
    "price": 8000,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139829/5fbPWkgcm1UMsAp0qanSVDwQ6z9RdBJZ.jpg",
    "images": [
@@ -3931,7 +4028,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139829/3PbHdCkaVNtpz2usASYmwj6MiLR0Tf4W.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139829/RCBVu2jZYhf7vbdEei5x6ApcPgJGz0QL.jpg"
    ],
-   "fetched": "2026-12-21T13:53:53.899620+00:00"
+   "fetched": "2026-12-22T15:03:53.028624+00:00"
   },
   "1139826": {
    "ok": true,
@@ -3946,13 +4043,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-03-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139826/RrWV9qAe4Lm3PEXhD12NzU6KJHYcdbaZ.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139826/RrWV9qAe4Lm3PEXhD12NzU6KJHYcdbaZ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139826/gu2RknHC3YKtLxv41abrjiWfyQEh7GAD.jpg"
    ],
-   "fetched": "2026-12-21T13:54:00.018709+00:00"
+   "fetched": "2026-12-22T15:03:59.454149+00:00"
   },
   "1139819": {
    "ok": false,
@@ -4008,7 +4106,17 @@
    "paint": "",
    "price": 5800,
    "height": "약 85mm",
-   "releases": [],
+   "releases": [
+    [
+     "2026-03",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139582/YGrxkBWRy0TjK1wfCaF5n8bHNpPVmqU4.jpg",
    "images": [
@@ -4019,7 +4127,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139582/Rb7zhBKuYgkVawvGqZWE8C1FLH56pjNe.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139582/0Uxb5tZmGTRKa7fQi824CwHycDurMWv1.jpg"
    ],
-   "fetched": "2026-12-21T13:54:48.507846+00:00"
+   "fetched": "2026-12-22T15:04:06.087403+00:00"
   },
   "1139581": {
    "ok": true,
@@ -4034,6 +4142,7 @@
    "price": 17800,
    "height": "약 140mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139581/6a6056b9d9e2e541b6c2cda6fcacca82.jpg",
    "images": [
@@ -4050,7 +4159,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139581/d903e8139f3e07a5ed78331d67d83dcb.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139581/4fa16ca1d9746fa96031e1298219aaf1.jpg"
    ],
-   "fetched": "2026-12-21T13:54:54.680582+00:00"
+   "fetched": "2026-12-22T15:04:12.499063+00:00"
   },
   "1139573": {
    "ok": false,
@@ -4086,6 +4195,7 @@
    "price": 13800,
    "height": "약 123mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139515/4xS3KJjc5LZnbqkiyupaBHRvsY168hNF.jpg",
    "images": [
@@ -4096,7 +4206,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139515/R4CiyqcTpF7xXewbQA9uBWSGD0gUVvhn.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139515/qLjMeJS5tQHBRmvCbi1f3x2XKEU0DGd8.jpg"
    ],
-   "fetched": "2026-12-21T13:55:17.719440+00:00"
+   "fetched": "2026-12-22T15:04:18.773325+00:00"
   },
   "1139486": {
    "ok": false,
@@ -4146,6 +4256,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139393/0b5e7b036be654a3963c461a13924848.jpg",
    "images": [
@@ -4156,7 +4267,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139393/3aa159cfe7761bfff02836a61179aeab.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139393/97d2f97f40f57f08a6b994aa3f7ace5a.jpg"
    ],
-   "fetched": "2026-12-21T13:55:53.951495+00:00"
+   "fetched": "2026-12-22T15:04:25.127343+00:00"
   },
   "1139371": {
    "ok": false,
@@ -4206,6 +4317,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139339/e5a3d968b7b62c923d0b4c205585047f.jpg",
    "images": [
@@ -4216,7 +4328,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139339/qHYDmJ4n2w8au9xL63WitjzFRcpfAPEV.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139339/RxhMyZd7HDXBQYbVA4F5tP0WnU1a9kcz.jpg"
    ],
-   "fetched": "2026-12-21T13:56:29.388811+00:00"
+   "fetched": "2026-12-22T15:04:31.462135+00:00"
   },
   "1139287": {
    "ok": false,
@@ -4272,14 +4384,24 @@
    "paint": "",
    "price": 3900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2026-08",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-04-15",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139202/TtNyr9USBuFm72Abj1P3Gp4cRa6eKvxs.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139202/TtNyr9USBuFm72Abj1P3Gp4cRa6eKvxs.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139202/wnF8thymAJ3WqukzHvCGsf7p1ViN02TL.jpg"
    ],
-   "fetched": "2026-12-21T13:57:11.676691+00:00"
+   "fetched": "2026-12-22T15:04:38.322110+00:00"
   },
   "1139201": {
    "ok": true,
@@ -4293,14 +4415,24 @@
    "paint": "",
    "price": 3900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2026-04",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139201/G47YXigzjwQef5Kr96dakEBJUCyMu3SD.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139201/G47YXigzjwQef5Kr96dakEBJUCyMu3SD.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139201/Ju0m5BE1eTHfdZ8pLXAKwt7n9a3kyjh2.jpg"
    ],
-   "fetched": "2026-12-21T13:57:18.201863+00:00"
+   "fetched": "2026-12-22T15:04:45.252335+00:00"
   },
   "1139182": {
    "ok": false,
@@ -4329,6 +4461,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-06-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139158/fd617b557037140c0ad9a9a9898d8be8.jpg",
    "images": [
@@ -4339,7 +4472,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139158/8268bcabf9d83b7a560d9fa5a157be68.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139158/ba540fdc5d0f8f96f4fa51315053dea8.jpg"
    ],
-   "fetched": "2026-12-21T13:57:36.237252+00:00"
+   "fetched": "2026-12-22T15:04:51.491864+00:00"
   },
   "1139129": {
    "ok": false,
@@ -4382,6 +4515,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139076/x36e1DXL587mjQwHpzSciatyPZhFVk2K.jpg",
    "images": [
@@ -4396,7 +4530,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139076/Uyj1wg2uqcezTE38ShPVDr5tvp0BLFfG.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139076/vSP7dVm9arBpfhGjAZN3QJ2X6HiYtgzR.jpg"
    ],
-   "fetched": "2026-12-21T13:58:05.972342+00:00"
+   "fetched": "2026-12-22T15:04:57.765941+00:00"
   },
   "1139075": {
    "ok": false,
@@ -4453,6 +4587,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-04-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139014/aBsNcWE470JPk25nyU6AepLTrbRdMX8F.jpg",
    "images": [
@@ -4466,7 +4601,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139014/8w5ExGHqargXhmtvUY2Wi1QjMpSBLfFV.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139014/z8VnFaBEDCWAdxfr90Q4jb5skmTtqeYS.jpg"
    ],
-   "fetched": "2026-12-21T13:58:47.690909+00:00"
+   "fetched": "2026-12-22T15:05:04.187171+00:00"
   },
   "1139013": {
    "ok": true,
@@ -4481,6 +4616,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-04-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139013/qsGZwVLx3kYE1QCWeNvHTrStjpbB8afX.jpg",
    "images": [
@@ -4494,7 +4630,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139013/yJkQSNndZve6bDxhR970fEUp8iFLPurz.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139013/CK10G8bWSfRAugjB6ewLakmt92FJpy7U.jpg"
    ],
-   "fetched": "2026-12-21T13:58:53.734536+00:00"
+   "fetched": "2026-12-22T15:05:10.313151+00:00"
   },
   "1139009": {
    "ok": false,
@@ -4523,6 +4659,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138993/167d5177fbf1b6dcc54b609244a39d51.jpg",
    "images": [
@@ -4532,7 +4669,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138993/e10a4db85d452e2aeb777062ebef81f8.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138993/F4g3vRUMTeWPGd8zaA0bpcBShXCJLKn6.jpg"
    ],
-   "fetched": "2026-12-21T13:59:11.626763+00:00"
+   "fetched": "2026-12-22T15:05:16.548076+00:00"
   },
   "1138878": {
    "ok": false,
@@ -4554,6 +4691,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-07-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138865/zFPRd4ufhbNQYKAULJjSBp8D2nwc67Hr.jpg",
    "images": [
@@ -4570,7 +4708,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138865/0NT3ZrfvGg72AtUBpyJnsVewqFKLkXMa.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138865/9AZ3FXVLm17eBvJtxyMKYT8d2a0CcruH.jpg"
    ],
-   "fetched": "2026-12-21T13:59:23.093814+00:00"
+   "fetched": "2026-12-22T15:05:22.355982+00:00"
   },
   "1138850": {
    "ok": false,
@@ -4592,6 +4730,7 @@
    "price": 7000,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138835/wLQABbrj5zqiEGZWUVMtHND7us0cRJvp.jpg",
    "images": [
@@ -4603,7 +4742,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138835/mT5cDZ9C3eGkxpsS0h4wHzV6YfLXqKri.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138835/jH2DhAbmvz1RxNwqQpTrZc3YPSL5nW4a.jpg"
    ],
-   "fetched": "2026-12-21T13:59:34.695159+00:00"
+   "fetched": "2026-12-22T15:05:28.824645+00:00"
   },
   "1138793": {
    "ok": false,
@@ -4625,6 +4764,7 @@
    "price": 11000,
    "height": "약 150mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138763/6vgFxhpG2X5wbnPaMVEcmS0Z34TYQ1Ue.jpg",
    "images": [
@@ -4634,7 +4774,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138763/4R5ZxstY9EbNQXrhGkM1iAC8aHcudjwq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138763/9749a6995e1b64a14823605336bdfdb7.jpg"
    ],
-   "fetched": "2026-12-21T13:59:46.404511+00:00"
+   "fetched": "2026-12-22T15:05:34.759362+00:00"
   },
   "1138674": {
    "ok": false,
@@ -4711,7 +4851,17 @@
    "paint": "",
    "price": 8000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2026-07",
+     "최초"
+    ],
+    [
+     "2027-03",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-06-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138612/g4TY8qutWy1nVHGMF3PmAB0Kis6Qdeha.jpg",
    "images": [
@@ -4722,7 +4872,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138612/npFT6DkEczbtqhwHL4NeGU5R70A9C2xW.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138612/b3DZqcHaUNVyeMWPvmisdrS8T14gA9KQ.jpg"
    ],
-   "fetched": "2026-12-21T14:00:45.430551+00:00"
+   "fetched": "2026-12-22T15:05:41.253187+00:00"
   },
   "1138609": {
    "ok": false,
@@ -4744,6 +4894,7 @@
    "price": 6300,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-10",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138592/kLCxfGEH53JuFKq2y4pUsDSmv8Y9zZVt.jpg",
    "images": [
@@ -4753,7 +4904,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138592/wtaxMjbHNcK8XrD9mEVygBh4kQYnfGzd.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138592/7Bqgf2s1eaWVyn9rZuU0cAdJLG6RHNiv.jpg"
    ],
-   "fetched": "2026-12-21T14:00:56.818493+00:00"
+   "fetched": "2026-12-22T15:05:47.469056+00:00"
   },
   "1138588": {
    "ok": false,
@@ -4824,6 +4975,7 @@
    "price": 1300,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138405/mwLX4PCJuBc7pU36nj9gikyWSHMRVEtZ.jpg",
    "images": [
@@ -4831,7 +4983,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138405/LEim8hyv0jXx2tsaD17ubPJeGQwCqA54.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138405/c6aeZs3NVb9Gxp7KAPLzR2W8r1gjHETQ.jpg"
    ],
-   "fetched": "2026-12-21T14:01:57.009366+00:00"
+   "fetched": "2026-12-22T15:05:53.996379+00:00"
   },
   "1138396": {
    "ok": false,
@@ -4860,6 +5012,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138375/AqmkahbrjP8XVKD4i7pzZsy5QBnGEH0R.jpg",
    "images": [
@@ -4870,7 +5023,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138375/iH4dY5taqbURMGgDfL1rJWTPeVxQ73zj.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138375/Y9gyduAevt5iWV7Kh6LUXGDbjEsBqPZ0.jpg"
    ],
-   "fetched": "2026-12-21T14:02:15.027867+00:00"
+   "fetched": "2026-12-22T15:06:00.176128+00:00"
   },
   "1138369": {
    "ok": false,
@@ -4912,7 +5065,17 @@
    "paint": "milk",
    "price": 26800,
    "height": "약 250mm",
-   "releases": [],
+   "releases": [
+    [
+     "2026-09",
+     "최초"
+    ],
+    [
+     "2027-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-09-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138207/LyQUNrizWEnxfZB0KhevVsaAbF4CmkYc.jpg",
    "images": [
@@ -4929,7 +5092,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138207/Bt23isdYp4NCueqWZ9TwE0hfLr6bmHgX.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138207/wju3sEARxzHXgh6cpCWDndUr8mT1tQBb.jpg"
    ],
-   "fetched": "2026-12-21T14:02:46.148580+00:00"
+   "fetched": "2026-12-22T15:06:06.619134+00:00"
   },
   "1138147": {
    "ok": true,
@@ -4944,6 +5107,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138147/a6GZu9zdAVNJwvFWPmqcExDyjhL24UBe.jpg",
    "images": [
@@ -4957,7 +5121,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138147/ViU6B8NMT9wmkp3H4KGvPCdSDbFschqJ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138147/ikgKRp6bfjx5AMGCeLDza3UsV14hSqT7.jpg"
    ],
-   "fetched": "2026-12-21T14:02:51.952834+00:00"
+   "fetched": "2026-12-22T15:06:12.780810+00:00"
   },
   "1138144": {
    "ok": true,
@@ -4972,6 +5136,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138144/zRNivj3G9pdbtsCwQV7U86fxTaAr4S5m.jpg",
    "images": [
@@ -4988,7 +5153,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138144/gqnEXcrZJkNambt1TL3D0iyVFj8RPzwS.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138144/DxMkt4rBnC06cm3duYj7pbQU2EgKsNTP.jpg"
    ],
-   "fetched": "2026-12-21T14:02:57.867763+00:00"
+   "fetched": "2026-12-22T15:06:19.068836+00:00"
   },
   "1138124": {
    "ok": true,
@@ -5003,13 +5168,14 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-06-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138124/gAhXsQ0RYkaSeKPTiUqWcjVpy5LrMxf3.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138124/gAhXsQ0RYkaSeKPTiUqWcjVpy5LrMxf3.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138124/4YdJH5wtqLvZP6FCfS1gyDU9rGuejKTM.jpg"
    ],
-   "fetched": "2026-12-21T14:03:04.043764+00:00"
+   "fetched": "2026-12-22T15:06:25.391381+00:00"
   },
   "1138045": {
    "ok": true,
@@ -5024,6 +5190,7 @@
    "price": 2650,
    "height": "약 50mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-05-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138045/JBE3kCxuGSazc1Nt2yRqH9TnwX0PhvLK.jpg",
    "images": [
@@ -5034,7 +5201,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138045/cRUp7rftKx8mDe9yFAYNHCZdSnbv5Vh3.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138045/GTVs52kBb7iAXP3CwgrKuZjH19cmUQqD.jpg"
    ],
-   "fetched": "2026-12-21T14:03:10.017231+00:00"
+   "fetched": "2026-12-22T15:06:31.800783+00:00"
   },
   "1138037": {
    "ok": true,
@@ -5049,6 +5216,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138037/ec6THqaXRbZ9CzrhYF4Dg7GSt5N8pds0.jpg",
    "images": [
@@ -5059,7 +5227,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138037/wGMXmA9WptqnCQF0zrPKe6DxLRBbH34Y.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138037/5b7NpmekgGVJnu1RvZsxWKh9F4PLYHdf.jpg"
    ],
-   "fetched": "2026-12-21T14:03:15.774812+00:00"
+   "fetched": "2026-12-22T15:06:37.694342+00:00"
   },
   "1138011": {
    "ok": false,
@@ -5095,13 +5263,14 @@
    "price": 1300,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-10-15",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137984/MYj7hZ2f80py6bXwTPDSNnixQcdJmHsR.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137984/MYj7hZ2f80py6bXwTPDSNnixQcdJmHsR.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137984/PrMJA5BSkYzFdpDNU8u3igfnQa621cLq.jpg"
    ],
-   "fetched": "2026-12-21T14:03:39.922370+00:00"
+   "fetched": "2026-12-22T15:06:43.922259+00:00"
   },
   "1137955": {
    "ok": false,
@@ -5123,6 +5292,7 @@
    "price": 59800,
    "height": "약 500mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-03-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137910/380b469f1f441ef37447cf5475ce6dad.jpg",
    "images": [
@@ -5139,7 +5309,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137910/3b1b7a1367c2c36cc9012dea8f594033.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137910/8badf17a9fc54312a1f6b94216dc5277.jpg"
    ],
-   "fetched": "2026-12-21T14:03:51.059359+00:00"
+   "fetched": "2026-12-22T15:06:49.915364+00:00"
   },
   "1137880": {
    "ok": false,
@@ -5266,6 +5436,7 @@
    "price": 6500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-09-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137295/eQ2rbDh9VyvSqipWwzuJY60UKjxc4NGC.jpg",
    "images": [
@@ -5275,7 +5446,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137295/WxNTqKQcG97PthRni8A5yuJZwLf0vges.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137295/SMG04dpqNxEH7RynVh1wikrKmfJFb32T.jpg"
    ],
-   "fetched": "2026-12-21T14:05:32.401415+00:00"
+   "fetched": "2026-12-22T15:06:55.964950+00:00"
   },
   "1137233": {
    "ok": true,
@@ -5290,6 +5461,7 @@
    "price": 6500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137233/QNgcVxJh2a6GyS7LedK4kpbBqjMYwiRA.jpg",
    "images": [
@@ -5299,7 +5471,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137233/efjwFy5sQMA8nHRDkYacgid4z6q0Gxr2.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137233/2DnALRyG3qxBTZUkmb9hfK41rSet8Yw6.jpg"
    ],
-   "fetched": "2026-12-21T14:05:38.253531+00:00"
+   "fetched": "2026-12-22T15:07:02.448263+00:00"
   },
   "1137150": {
    "ok": false,
@@ -5349,6 +5521,7 @@
    "price": 6500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-09-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136969/7GQhmMpy6rSs08eDw5nAfHgCidK1jXbv.jpg",
    "images": [
@@ -5362,7 +5535,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136969/FXTaSnuN4VkJLyb8gPK2CmRzpBYhvix7.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136969/sCBEWkUn2wxAKtGRe3Hca0jTyNXYmDv5.jpg"
    ],
-   "fetched": "2026-12-21T14:06:15.080138+00:00"
+   "fetched": "2026-12-22T15:07:08.731772+00:00"
   },
   "1136930": {
    "ok": false,
@@ -5398,6 +5571,7 @@
    "price": 41400,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136853/tYjHFQfwv3J2A9XC6rDnp4MLhgZV7xiu.jpg",
    "images": [
@@ -5408,7 +5582,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136853/WZNjdDqYpEkVg49L56iFC0Rx3BAzmQHS.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136853/fbc566884836f06758df3d57902d74f9.jpg"
    ],
-   "fetched": "2026-12-21T14:06:38.685740+00:00"
+   "fetched": "2026-12-22T15:07:15.229309+00:00"
   },
   "1136797": {
    "ok": false,
@@ -5444,6 +5618,7 @@
    "price": 9800,
    "height": "약 140mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-04-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136756/hdyEFsKi12p39V6jLPTq0zWuAHZDr5Bk.jpg",
    "images": [
@@ -5457,7 +5632,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136756/DAew25fGUkrmiWhMH47Egp10YuazcbsX.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136756/hxkMawR4ydVzvC0HBu97mUGcXriEDse3.jpg"
    ],
-   "fetched": "2026-12-21T14:07:08.427884+00:00"
+   "fetched": "2026-12-22T15:07:21.355588+00:00"
   },
   "1136700": {
    "ok": false,
@@ -5507,6 +5682,7 @@
    "price": 7700,
    "height": "약 130mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-08-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136496/8a80f863a6c9a6efe5ffd151f85a8de9.jpg",
    "images": [
@@ -5516,7 +5692,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136496/4d79ba334d671d253b3c90439c15aa3c.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136496/1dac1e4efc4b59bf318f7e4c07e7e08d.jpg"
    ],
-   "fetched": "2026-12-21T14:07:44.607164+00:00"
+   "fetched": "2026-12-22T15:07:27.357473+00:00"
   },
   "1136476": {
    "ok": false,
@@ -5538,6 +5714,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-08-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136430/kPtcnE9SR8egi3MXbsfj7yY61TLapVur.jpg",
    "images": [
@@ -5552,7 +5729,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136430/vP0h1NwpWdYCJ8Z2x45KM36qAVU9tfzE.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136430/J9DmqypkhzHj2FLxSvtYa853RbX4QGKs.jpg"
    ],
-   "fetched": "2026-12-21T14:07:56.684159+00:00"
+   "fetched": "2026-12-22T15:07:33.506214+00:00"
   },
   "1136375": {
    "ok": false,
@@ -5651,6 +5828,7 @@
    "price": 8500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62079/VsvRwTXSFpjqrGL9cUDn8JAidg7kmhu5.jpg",
    "images": [
@@ -5661,7 +5839,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62079/055333fc7d5516aa0341902f32290dd7.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62079/3bbda79a9d6dcf10ee9197da7823862a.jpg"
    ],
-   "fetched": "2026-12-21T14:09:48.539216+00:00"
+   "fetched": "2026-12-22T15:07:39.518624+00:00"
   },
   "62078": {
    "ok": false,
@@ -5682,7 +5860,17 @@
    "paint": "",
    "price": 7800,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2025-08",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-03-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62067/M2ENGdUwq7aLrWXhVRvF65tPAkf8Bgex.jpg",
    "images": [
@@ -5693,7 +5881,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62067/jXwx5H7FG8kaBZPpuRSE1Wqd0zty42iD.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62067/g31VBTfemWJMLz25svaRKqDxP47QXyt8.jpg"
    ],
-   "fetched": "2026-12-21T14:10:00.851138+00:00"
+   "fetched": "2026-12-22T15:07:46.141413+00:00"
   },
   "61962": {
    "ok": false,
@@ -5750,6 +5938,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-01-15",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61630/BWfSPgEK6y7VYXdGamwzi21ARxvpjsJ5.jpg",
    "images": [
@@ -5760,7 +5949,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61630/xcVvY53jwpgWrhMNtTG4RJPunFm9ZQDK.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61630/i5JFXExDPkKHWS1mNhTcCfeGbj7tA0LZ.jpg"
    ],
-   "fetched": "2026-12-21T14:10:55.785591+00:00"
+   "fetched": "2026-12-22T15:07:52.279792+00:00"
   },
   "61554": {
    "ok": false,
@@ -5831,6 +6020,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-21",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61236/iCVB7X0ug4LA2683zwZEQTDyWHfnqsrU.jpg",
    "images": [
@@ -5840,7 +6030,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61236/LBHq3uankED2F0Jb1pYS8hf9MKxTsvQV.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61236/jaXbE7wZpYhRKHemDftWusrGTyL20F4i.jpg"
    ],
-   "fetched": "2026-12-21T14:12:00.236139+00:00"
+   "fetched": "2026-12-22T15:07:58.654328+00:00"
   },
   "61235": {
    "ok": true,
@@ -5855,6 +6045,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61235/3rH9WtvXK6fJzBwhygcbqe2kPnNR1pL4.jpg",
    "images": [
@@ -5864,7 +6055,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61235/HTyDckF41Mif57XKPUspJhEWQNqC20dr.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61235/b5uQdF78RmJEyPDj41zVXU9TZHLWBwC2.jpg"
    ],
-   "fetched": "2026-12-21T14:12:06.345474+00:00"
+   "fetched": "2026-12-22T15:08:04.683928+00:00"
   },
   "61234": {
    "ok": true,
@@ -5879,6 +6070,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61234/PbkUpdNeZYxFQw2f0B6nyXT4W7v9jRDg.jpg",
    "images": [
@@ -5888,7 +6080,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61234/8zQXwvKrBLg1MjA6TFiJuVxSykefW7tq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61234/54vWmtq3TXLSM68YJHhdKcg9Q7REZyVn.jpg"
    ],
-   "fetched": "2026-12-21T14:12:12.265617+00:00"
+   "fetched": "2026-12-22T15:08:10.926895+00:00"
   },
   "61233": {
    "ok": true,
@@ -5903,6 +6095,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61233/rK136VBEwcNPenYghJLjtRAUy8Z7xTvC.jpg",
    "images": [
@@ -5912,7 +6105,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61233/mSudTW457V39ArK8jizyxv6P2ehXCpgR.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61233/fM1Sj47uKXnELVGTzeYkrHys2Uidpg9w.jpg"
    ],
-   "fetched": "2026-12-21T14:12:18.280213+00:00"
+   "fetched": "2026-12-22T15:08:16.967270+00:00"
   },
   "61202": {
    "ok": true,
@@ -5927,6 +6120,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-05-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61202/EfNV0M2rA5ZWwTcQdzSnJH14bYPeLFRx.jpg",
    "images": [
@@ -5936,7 +6130,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61202/5cfbpvgDiqj9yFXdSrkMGU6tuznHNZWT.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61202/YVzahH3DvmJXnWfu0CQSZsR416dGk5yP.jpg"
    ],
-   "fetched": "2026-12-21T14:12:24.200337+00:00"
+   "fetched": "2026-12-22T15:08:23.144326+00:00"
   },
   "61199": {
    "ok": false,
@@ -5978,7 +6172,17 @@
    "paint": "Inaba (Claynel)",
    "price": 19800,
    "height": "약 225mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-12",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-08-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60897/ak8AJMvSwefEi6gzytUx5qNKQpZrThXB.jpg",
    "images": [
@@ -5995,7 +6199,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60897/hCXFPV42UQ5AHe0ntyK9EuSbwZsc7zJ6.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60897/vJpbfjB72U9e08duSFgWt3hDHRGi4KNx.jpg"
    ],
-   "fetched": "2026-12-21T14:43:46.401128+00:00"
+   "fetched": "2026-12-22T15:08:29.492009+00:00"
   },
   "1148097": {
    "ok": true,
@@ -6010,6 +6214,7 @@
    "price": 27500,
    "height": "약 220mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148097/gG1e8ar4u9pmDJz67UFVx3vcLiQkKX0q.jpg",
    "images": [
@@ -6026,7 +6231,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148097/24aa84e6bf7475925daf1d96dc199b51.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148097/3b0ed6b2e29b95490ddc72c3e6d2331f.jpg"
    ],
-   "fetched": "2026-12-21T14:43:52.330692+00:00"
+   "fetched": "2026-12-22T15:08:35.798278+00:00"
   },
   "1148096": {
    "ok": true,
@@ -6041,6 +6246,7 @@
    "price": 27500,
    "height": "약 230mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148096/RpFbC6WyVre5vt3NJUgi9D1whBaYEjXM.jpg",
    "images": [
@@ -6057,7 +6263,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148096/ded9129ea97e37f066ad7214cca7ae94.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148096/fe9184683aad02d794b14989ee6cdf7e.jpg"
    ],
-   "fetched": "2026-12-21T14:43:58.754397+00:00"
+   "fetched": "2026-12-22T15:08:41.811704+00:00"
   },
   "1148095": {
    "ok": true,
@@ -6072,6 +6278,7 @@
    "price": 27500,
    "height": "약 259mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148095/37f1kUqSwNHGnr2pe6TQyaPgC0RYiZ98.jpg",
    "images": [
@@ -6088,7 +6295,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148095/TiRWKPUFZuxHhNJv8S97p5XBzV4bwqeD.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148095/f6KJhqNLiHmCw8Vtd1ayGzMpe5bUjsnx.jpg"
    ],
-   "fetched": "2026-12-21T14:44:05.584555+00:00"
+   "fetched": "2026-12-22T15:08:48.254017+00:00"
   },
   "1148027": {
    "ok": false,
@@ -6124,6 +6331,7 @@
    "price": 26500,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147581/8N54wUQhHMpiKcBtXuVzEngSmLbeDAYR.jpg",
    "images": [
@@ -6139,7 +6347,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147581/TjWG1cpBF0mACwtqb63sJ94xUYD7dMQk.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147581/RQ9eg1Ya4H0Vf7AjqWbKiUxkPpdrwhyT.jpg"
    ],
-   "fetched": "2026-12-21T14:44:31.241738+00:00"
+   "fetched": "2026-12-22T15:08:54.715821+00:00"
   },
   "1147566": {
    "ok": true,
@@ -6154,6 +6362,7 @@
    "price": 26500,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-12-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147566/XcgGi4SU6et2AxkmnaWdw5F39jfMVqQ1.jpg",
    "images": [
@@ -6169,7 +6378,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147566/7MWE0miS9sNG1FZu5e8gUtYyRnDdhPrq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147566/xL3neYyjrAUdu02zVcSfFR4pHtQq1kPw.jpg"
    ],
-   "fetched": "2026-12-21T14:44:37.715824+00:00"
+   "fetched": "2026-12-22T15:09:01.247774+00:00"
   },
   "1147376": {
    "ok": false,
@@ -6226,6 +6435,7 @@
    "price": 28600,
    "height": "약 244mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-02-10",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146641/grMiFbcNCHR4dwpTq3En8VW7sSJGumeD.jpg",
    "images": [
@@ -6242,7 +6452,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146641/nLpdjFu8z3Z5hP6SbgAt9Bvq2RWXaCTx.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146641/arpKuVEkwNF5yXjJYWq6tTURcmz8S7QB.jpg"
    ],
-   "fetched": "2026-12-21T14:45:22.171420+00:00"
+   "fetched": "2026-12-22T15:09:07.601829+00:00"
   },
   "1146449": {
    "ok": false,
@@ -6264,6 +6474,7 @@
    "price": 27500,
    "height": "약 260mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-03-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142178/YtSm2eHd6CEZpiM7VJubUkQ9znqvrN8X.jpg",
    "images": [
@@ -6280,7 +6491,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142178/Ews8diHDW6SQm9zPxhKARXgBJT5qj23n.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142178/iqNG9kMbKJDmCvX1swQS56EU2RdLzHnu.jpg"
    ],
-   "fetched": "2026-12-21T14:45:34.918190+00:00"
+   "fetched": "2026-12-22T15:09:13.780572+00:00"
   },
   "1141752": {
    "ok": true,
@@ -6295,6 +6506,7 @@
    "price": 27500,
    "height": "약 254mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141752/q1SPVD58AXfr0yjhd6eQgziH9JmTUGns.jpg",
    "images": [
@@ -6311,7 +6523,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141752/TZYaCjKM4BkeVpQzAi5ytr73uEmvdFPx.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141752/PcaXLUTeWikCwjsqJpx0Q4A6huF1d57N.jpg"
    ],
-   "fetched": "2026-12-21T14:45:40.959977+00:00"
+   "fetched": "2026-12-22T15:09:19.879966+00:00"
   },
   "1141063": {
    "ok": true,
@@ -6326,6 +6538,7 @@
    "price": 27500,
    "height": "약 280mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141063/bEW12y5wRaMKmeSk06gLPTuU8ih4AZHq.jpg",
    "images": [
@@ -6342,7 +6555,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141063/XrNFfeuWkimcSQJxGy9P4H7AbLnd3CR8.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141063/B5yVCcFEvpM7rwfD6hSUuje0nds31m2T.jpg"
    ],
-   "fetched": "2026-12-21T14:45:46.985597+00:00"
+   "fetched": "2026-12-22T15:09:25.659198+00:00"
   },
   "1140376": {
    "ok": false,
@@ -6462,6 +6675,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144089/x86kQgW42MfPnvsA1KiVTJyBehwr35YU.jpg",
    "images": [
@@ -6474,7 +6688,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144089/bd1t7Kjm5yNkDJ28Ca3FqigzEG4xXhWZ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144089/U3qs9jX2PdmeGQtC8V6Y0NkLSRxwyFpH.jpg"
    ],
-   "fetched": "2026-12-21T14:47:27.585482+00:00"
+   "fetched": "2026-12-22T15:09:32.506603+00:00"
   },
   "1143291": {
    "ok": false,
@@ -6545,6 +6759,7 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142747/ce1c28a7192f9e1e9ab562bf1886327f.jpg",
    "images": [
@@ -6552,7 +6767,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142747/fad8e21157b7199a89dfecf2b88780bf.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142747/1bff59623d001aff40e29fce2c9bae89.jpg"
    ],
-   "fetched": "2026-12-21T14:48:23.950709+00:00"
+   "fetched": "2026-12-22T15:09:38.506347+00:00"
   },
   "1142340": {
    "ok": false,
@@ -6602,6 +6817,7 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142162/072e94a5d6fd36bb693719368a855176.jpg",
    "images": [
@@ -6609,7 +6825,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142162/44946f4845faa5d617ab913aab8c9a90.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142162/5xGTJMrubt4BaqyRFA7Wk8NHPgZUCQzd.jpg"
    ],
-   "fetched": "2026-12-21T14:49:02.095251+00:00"
+   "fetched": "2026-12-22T15:09:44.344899+00:00"
   },
   "1142161": {
    "ok": false,
@@ -6722,6 +6938,7 @@
    "price": 21780,
    "height": "약 250mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141208/0Q83ZKmBJn4g6tFaHYTAj5UwVeLx2WSp.jpg",
    "images": [
@@ -6737,7 +6954,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141208/a72EAvJLmPgqhB6Kj5kNdxy9DH03Gtzr.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141208/zxFRSYnDcdXP1wJNjHegytZ4Gf2hW5k0.jpg"
    ],
-   "fetched": "2026-12-21T14:50:36.502631+00:00"
+   "fetched": "2026-12-22T15:09:50.222868+00:00"
   },
   "1140974": {
    "ok": false,
@@ -6766,6 +6983,7 @@
    "price": 22000,
    "height": "약 253mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140949/4uGZQgvdkts7S3bFCVnXDWEacyLrfjTY.jpg",
    "images": [
@@ -6781,7 +6999,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140949/03ZyYv29dg1tNV6kKBLsDbUauHRnzPXJ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140949/qH0EP8kYiGAmp5sJVQytgCURaTheLuw7.jpg"
    ],
-   "fetched": "2026-12-21T14:50:55.138823+00:00"
+   "fetched": "2026-12-22T15:09:56.217232+00:00"
   },
   "1140737": {
    "ok": false,
@@ -6845,6 +7063,7 @@
    "price": 28000,
    "height": "약 235mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-10-29",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140242/xC83TtXsb94LgFmfDniQ0uzeNVB2HGSA.jpg",
    "images": [
@@ -6860,7 +7079,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140242/QwzhNbU4Mx5AJRDanTgL12r0PFW7iCEy.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140242/gautHPchiYn51V028Ajsqy4M7CDJvX6k.jpg"
    ],
-   "fetched": "2026-12-21T14:51:45.794599+00:00"
+   "fetched": "2026-12-22T15:10:02.583794+00:00"
   },
   "1140237": {
    "ok": true,
@@ -6875,6 +7094,7 @@
    "price": 12800,
    "height": "약 145mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140237/LseUAkdWpyQX5cFE7vZN84t01fPnxK23.jpg",
    "images": [
@@ -6891,7 +7111,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140237/9e0Edcz2Ftyk5vrBigMXK7U3VAQ6HZGa.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140237/m06DNcfsZ2GwXM4vqFhKpUduVW8gJCiL.jpg"
    ],
-   "fetched": "2026-12-21T14:51:52.066215+00:00"
+   "fetched": "2026-12-22T15:10:08.800188+00:00"
   },
   "1140116": {
    "ok": false,
@@ -6955,6 +7175,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139392/rNqLhKS3epD487EBYC1XQdvakHZATGPi.jpg",
    "images": [
@@ -6965,7 +7186,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139392/A5tdhZr3uTxEURSkPm6WFzB4n8bD0Lqv.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139392/jSAs4n5PXgZBxWRiYL3VhTEtM1mFDcyz.jpg"
    ],
-   "fetched": "2026-12-21T14:52:43.284988+00:00"
+   "fetched": "2026-12-22T15:10:14.939504+00:00"
   },
   "1139376": {
    "ok": false,
@@ -7057,6 +7278,7 @@
    "price": 7300,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139096/5M0jenR63xyZ9NrXJPSVsqQvKUcz1pGC.jpg",
    "images": [
@@ -7066,7 +7288,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139096/p7XHLN4nRdiF2QbjDxWrGPVzYuZ31C5q.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139096/jhg5pKm8UVFQWLsXkucAfqMEJR3zBHvD.jpg"
    ],
-   "fetched": "2026-12-21T14:53:57.255990+00:00"
+   "fetched": "2026-12-22T15:10:21.218166+00:00"
   },
   "1139092": {
    "ok": false,
@@ -7109,6 +7331,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138999/vxieuXdBj3NP8Th09Z6HCbJDU5V7aEfc.jpg",
    "images": [
@@ -7118,7 +7341,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138999/sHvetrj0yUN4ScGuJaCT3XpzkbnVLi5D.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138999/htrqV1vJ2Z8mRke5gPBMunWFa4CSd9cN.jpg"
    ],
-   "fetched": "2026-12-21T14:54:29.592118+00:00"
+   "fetched": "2026-12-22T15:10:27.266488+00:00"
   },
   "1138868": {
    "ok": false,
@@ -7147,6 +7370,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138622/VwSAPvM6p58QCK4rN3yRt1DmBzc9TUWE.jpg",
    "images": [
@@ -7156,7 +7380,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138622/skQypaiDVeBRLJzS8chZYgEAxHW9bXj2.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138622/zxg3ThmK8QEL2MUfAwB7S9JnVvcWY1Hy.jpg"
    ],
-   "fetched": "2026-12-21T14:54:48.552584+00:00"
+   "fetched": "2026-12-22T15:10:33.617870+00:00"
   },
   "1138597": {
    "ok": true,
@@ -7171,6 +7395,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-01-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138597/LrPdNvKVuz6TCw4gMkHi8A5JmYB9j0ca.jpg",
    "images": [
@@ -7180,7 +7405,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138597/SF8f4Pa9byWzLTiJ3VDxv1mEXCcMYgun.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138597/fA6HRaTgUQc9dWVEPByDZ327rFe8Ghms.jpg"
    ],
-   "fetched": "2026-12-21T14:54:55.042770+00:00"
+   "fetched": "2026-12-22T15:10:39.590632+00:00"
   },
   "1138516": {
    "ok": false,
@@ -7209,6 +7434,7 @@
    "price": 6600,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-09-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138039/1b915af0048af5658271321b60eda65d.jpg",
    "images": [
@@ -7219,7 +7445,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138039/d2b214065f13f0b47bb72f42ef44b454.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138039/0c3f8bf6184e11b587cf5b713256545d.jpg"
    ],
-   "fetched": "2026-12-21T14:55:14.107784+00:00"
+   "fetched": "2026-12-22T15:10:45.682101+00:00"
   },
   "1137894": {
    "ok": false,
@@ -7269,6 +7495,7 @@
    "price": 30580,
    "height": "약 290mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-03-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137566/wWFEpBXi57SRtncLAGus39YbfNvQD2Ug.jpg",
    "images": [
@@ -7285,7 +7512,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137566/T2EZG1MNuKU5cvSdJBb79h6Rxw3PrzCs.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137566/MRJGrLUQeXWm9Y60iD38qdbyNhfsHjcw.jpg"
    ],
-   "fetched": "2026-12-21T14:55:52.840215+00:00"
+   "fetched": "2026-12-22T15:10:51.621660+00:00"
   },
   "1137444": {
    "ok": false,
@@ -7307,6 +7534,7 @@
    "price": 28500,
    "height": "약 270mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-03-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137292/9H5nrsLF7Aa30CvWiuVEmYURk1zDdeN6.jpg",
    "images": [
@@ -7321,7 +7549,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137292/D48dpqA25J1wHv3mzbR9QsPGWYFnre60.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137292/pMiTzDSkF2WERGvQKb9drHqtcfjJ0Uns.jpg"
    ],
-   "fetched": "2026-12-21T14:56:05.994955+00:00"
+   "fetched": "2026-12-22T15:10:57.748789+00:00"
   },
   "1137159": {
    "ok": false,
@@ -7357,6 +7585,7 @@
    "price": 15000,
    "height": "약 195mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136982/8mDSfcyXJhUG9i7zwtRNFCEnWujM2s4b.jpg",
    "images": [
@@ -7365,7 +7594,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136982/NLj5dyP6zX2urYxp178H3ZVgGTCJbKkh.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136982/FtaLzBCjZnD4hd0wGreXy2gspVUxkPHc.jpg"
    ],
-   "fetched": "2026-12-21T14:56:31.672052+00:00"
+   "fetched": "2026-12-22T15:11:03.663704+00:00"
   },
   "1136881": {
    "ok": false,
@@ -7408,6 +7637,7 @@
    "price": 6600,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-08-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136493/peiV70shjK9MxXaYgBtSEGN3HdwCTRqW.jpg",
    "images": [
@@ -7417,7 +7647,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136493/1ytNgmpurRaXbi85USzJM4ZWkjA6Qxws.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136493/X9vtWNpARkyh4M2ZVB8d0ci51QgaYFnT.jpg"
    ],
-   "fetched": "2026-12-21T14:57:03.072043+00:00"
+   "fetched": "2026-12-22T15:11:10.009579+00:00"
   },
   "1136447": {
    "ok": true,
@@ -7432,6 +7662,7 @@
    "price": 20900,
    "height": "약 40mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-11-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136447/xPvKAH3pW2y0MZmdrfetTnVUE5jR1Sub.jpg",
    "images": [
@@ -7446,7 +7677,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136447/eJVXcijMsfSgUuW37KGPt618mFk50pqZ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136447/ruJRfkTQP2EBsUqhZyYN3mLvKVj18HwA.jpg"
    ],
-   "fetched": "2026-12-21T14:57:09.657362+00:00"
+   "fetched": "2026-12-22T15:11:16.606226+00:00"
   },
   "1136362": {
    "ok": true,
@@ -7461,6 +7692,7 @@
    "price": 34650,
    "height": "약 270mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-10-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136362/rgbLJMwvSH5dkTq6nFeuD4pcjQzf1CWi.jpg",
    "images": [
@@ -7475,7 +7707,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136362/HkDE9yj2xtp4giZ0Pm8aAQCKVbvLXsMU.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136362/2qvWjCUZ8MLEswT7YhibK3kmP941HSfQ.jpg"
    ],
-   "fetched": "2026-12-21T14:57:16.124915+00:00"
+   "fetched": "2026-12-22T15:11:22.805645+00:00"
   },
   "1136358": {
    "ok": true,
@@ -7490,6 +7722,7 @@
    "price": 25850,
    "height": "약 216mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-11-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136358/sFJqg2mAETcXuG51kZVezDaywWKP7Lbx.jpg",
    "images": [
@@ -7503,7 +7736,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136358/LrwAngc3S0HiEsXxfhb76vtmFUYp4kRK.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136358/Gq1nAuRXkS7aZ8T3MyvLQ9Jsti0UgB2h.jpg"
    ],
-   "fetched": "2026-12-21T14:57:22.503206+00:00"
+   "fetched": "2026-12-22T15:11:28.808968+00:00"
   },
   "1136299": {
    "ok": false,
@@ -7525,6 +7758,7 @@
    "price": 28380,
    "height": "약 250mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-11-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136258/PymDEkQ983TR65s4ScvhYAVu07XNKZwq.jpg",
    "images": [
@@ -7541,7 +7775,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136258/PGWb2H5KNzsEgMrcjmap7F1C4LJyqvnT.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136258/jFamLqDWJNxKSRE6vUMVyXetf5rwHgip.jpg"
    ],
-   "fetched": "2026-12-21T14:57:36.105892+00:00"
+   "fetched": "2026-12-22T15:11:35.129769+00:00"
   },
   "1136220": {
    "ok": true,
@@ -7556,6 +7790,7 @@
    "price": 26950,
    "height": "약 220mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-10-16",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136220/gMQ6V29SpCjYs3htbymRBE8GcFDTiHdv.jpg",
    "images": [
@@ -7568,7 +7803,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136220/XUukFpGdVb0qD5QJN1YviEc3WMsheRBx.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136220/NwL23yYAKpdbc0RJ5uSQks9mMXnGPgiz.jpg"
    ],
-   "fetched": "2026-12-21T14:57:42.419539+00:00"
+   "fetched": "2026-12-22T15:11:41.481179+00:00"
   },
   "1136219": {
    "ok": true,
@@ -7583,6 +7818,7 @@
    "price": 25850,
    "height": "약 220mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-10-16",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136219/Ft59XDGzQaf6VqLBycUxn3hReKT7Spjm.jpg",
    "images": [
@@ -7594,7 +7830,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136219/Q6UXwT1Mrmh4Cq95cVHsyndxERFLJGA8.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136219/gi18u5bMzrv2N74YRy0U6hCpTmqXKaWj.jpg"
    ],
-   "fetched": "2026-12-21T14:57:48.662528+00:00"
+   "fetched": "2026-12-22T15:11:47.951413+00:00"
   },
   "1136139": {
    "ok": false,
@@ -7616,6 +7852,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-07-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136137/3Z5VE9ftdYeHavC76XKAnGsc4SrFTNhi.jpg",
    "images": [
@@ -7625,7 +7862,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136137/9Gq8WBvUuLanzTK0P2kEMhQfeNjYC5st.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136137/F7bk9PTKsB4C18JwWh0uQGMpvqL5HgXA.jpg"
    ],
-   "fetched": "2026-12-21T14:58:00.924069+00:00"
+   "fetched": "2026-12-22T15:11:53.968554+00:00"
   },
   "62235": {
    "ok": false,
@@ -7654,6 +7891,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-07-23",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62066/ZDb6zdfHwW1PMg3j0sepAvc57mu94qBL.jpg",
    "images": [
@@ -7664,7 +7902,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62066/ZCuBV7KvTjehMLfFAwHiayXxJd16PtUS.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62066/9K0AuriUBJkQGmp3qNEtY2aMb4XD8Vch.jpg"
    ],
-   "fetched": "2026-12-21T14:58:20.599443+00:00"
+   "fetched": "2026-12-22T15:12:00.339285+00:00"
   },
   "62048": {
    "ok": true,
@@ -7678,7 +7916,13 @@
    "paint": "Akane Nakane",
    "price": 21978,
    "height": "약 150mm",
-   "releases": [],
+   "releases": [
+    [
+     "2025-08",
+     "최초"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-10-02",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62048/SsgKv5Brqiu9dJf3YMpe6UL2PhDWZyCE.jpg",
    "images": [
@@ -7695,7 +7939,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62048/iz6ujcFBe8UHxEPAXa437DhKq5QS19b0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62048/dAtqjvCTpKZ1SPR5MGWYefs6ziDNVn8w.jpg"
    ],
-   "fetched": "2026-12-21T14:58:27.251903+00:00"
+   "fetched": "2026-12-22T15:12:06.714969+00:00"
   },
   "62022": {
    "ok": false,
@@ -7717,6 +7961,7 @@
    "price": 39600,
    "height": "약 240mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-09-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62013/KXfMx1wSUbNdnTRH6kZ8qEyFc4JmVsLh.jpg",
    "images": [
@@ -7731,7 +7976,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62013/gVRtwP96p2Wmd8J1BA4DGbYhLCTHixQU.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62013/dwYmjMGe7aVcJk5C1SBiyXTUAzvxQ4ug.jpg"
    ],
-   "fetched": "2026-12-21T14:58:40.092626+00:00"
+   "fetched": "2026-12-22T15:12:13.331213+00:00"
   },
   "61950": {
    "ok": false,
@@ -7774,6 +8019,7 @@
    "price": 25300,
    "height": "약 272mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-07-31",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61508/G0vseWTrKR1P9Zcqt23jpMAfXSgDVaUL.jpg",
    "images": [
@@ -7790,7 +8036,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61508/MbY3qg2UC90fwrGBV1vykK7RXaemdisJ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61508/f4nJvLyW5tw3VdFmDk62YBMcjqpSrZxN.jpg"
    ],
-   "fetched": "2026-12-21T14:59:12.265729+00:00"
+   "fetched": "2026-12-22T15:12:19.710098+00:00"
   },
   "61475": {
    "ok": false,
@@ -7812,6 +8058,7 @@
    "price": 8800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-03-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61363/yjqYXMZCgGcRAV7F8DWBkLpi96vK4xur.jpg",
    "images": [
@@ -7822,7 +8069,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61363/Vju8q329xhf5kyswrLFtCeUTSPpEXWR4.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61363/i9QcHXP6xC4m1jGuqLpynEWNF3gAVshT.jpg"
    ],
-   "fetched": "2026-12-21T14:59:24.666484+00:00"
+   "fetched": "2026-12-22T15:12:25.979727+00:00"
   },
   "61296": {
    "ok": false,
@@ -7851,6 +8098,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-09-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61210/aTxsyiX3gZ1SE9FbLw8rv6kKnWPDuAqB.jpg",
    "images": [
@@ -7860,7 +8108,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61210/DprM7nbiczehj2Xx8PWwug9YVJEAH13S.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/61210/SwvzUFDJZYE5tpLa4hByReqmGjbxiX2g.jpg"
    ],
-   "fetched": "2026-12-21T14:59:43.097617+00:00"
+   "fetched": "2026-12-22T15:12:32.129875+00:00"
   },
   "61054": {
    "ok": false,
@@ -7889,6 +8137,7 @@
    "price": 19800,
    "height": "약 230mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-06-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60870/erKMm3LjQ4DC2dnwzpAWSTiH9cfJbkRF.jpg",
    "images": [
@@ -7904,7 +8153,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60870/4TqKazWRHY2yBD7wE3bGJNV5tmnUc10Z.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60870/WjxMgKyFRbJ1wz4Bp3Uh5iYavQZ2VdC0.jpg"
    ],
-   "fetched": "2026-12-21T15:00:01.811039+00:00"
+   "fetched": "2026-12-22T15:12:38.442268+00:00"
   },
   "60825": {
    "ok": false,
@@ -7926,6 +8175,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-03-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60823/WcY5iKQ61AaXPHBgNZhMDGSm08fuwUxv.jpg",
    "images": [
@@ -7941,7 +8191,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60823/bmCv8Ban9Kgw2i4qVSrfQyGp1ULxtdhT.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60823/gK3Yh0G14QNavLrwVHXyWnPJFpCsMAeS.jpg"
    ],
-   "fetched": "2026-12-21T15:00:15.025000+00:00"
+   "fetched": "2026-12-22T15:12:44.656111+00:00"
   },
   "60789": {
    "ok": false,
@@ -7977,6 +8227,7 @@
    "price": 9800,
    "height": "약 150mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-02-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60706/sjVrHMkcUw8g5FEay2vdApK7Sf49iJYb.jpg",
    "images": [
@@ -7988,7 +8239,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60706/U8H3h6Byzwu2qQdbCEmWP97igeN1Ysfp.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60706/ye2xjdLwWnTVS96RBKMa7vtJXDCFuYbs.jpg"
    ],
-   "fetched": "2026-12-21T15:00:42.309518+00:00"
+   "fetched": "2026-12-22T15:12:50.531387+00:00"
   },
   "60625": {
    "ok": false,
@@ -8010,6 +8261,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-11-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60611/WbpXZVqYGQgafjB7r3izm19t46JvdNT2.jpg",
    "images": [
@@ -8019,7 +8271,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60611/uspJay0Z89xwcfFdL74HkgBYmXM3REeN.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60611/Vj6vYzbpJR7WiFxswB0GPUuCKy2Ne39k.jpg"
    ],
-   "fetched": "2026-12-21T15:00:55.741770+00:00"
+   "fetched": "2026-12-22T15:12:57.040546+00:00"
   },
   "60607": {
    "ok": true,
@@ -8033,7 +8285,17 @@
    "paint": "",
    "price": 8000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2025-03",
+     "최초"
+    ],
+    [
+     "2025-10",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2100-01-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60607/RZtw9vjixgpLBd34C8yNbTfSe2JGXUcA.jpg",
    "images": [
@@ -8044,7 +8306,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60607/gUxWpLvFJr1MVZG08nNh4SmyDBujwRaX.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60607/VcuTFS75Zh06q8RxJMrbXkivpPj4CsDB.jpg"
    ],
-   "fetched": "2026-12-21T15:01:02.860175+00:00"
+   "fetched": "2026-12-22T15:13:03.321084+00:00"
   },
   "60583": {
    "ok": false,
@@ -8122,6 +8384,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-01-29",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60285/ejr9pKFY6an5uQgsv7VizJZHSLcMUkCx.jpg",
    "images": [
@@ -8131,7 +8394,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60285/GWJEzCdYp0t6iu8k2yfjcxUFwhveQb49.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60285/ykqUXT6NmAGBhCRgaxj7JQi0f9s5wFD8.jpg"
    ],
-   "fetched": "2026-12-21T15:02:10.199051+00:00"
+   "fetched": "2026-12-22T15:13:09.594480+00:00"
   },
   "60266": {
    "ok": false,
@@ -8243,7 +8506,17 @@
    "paint": "",
    "price": 8000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2015-03",
+     "최초"
+    ],
+    [
+     "2026-03",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2014-12-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/59292/r537UY8AdDvcmC01gpjyb24LQ6tNHfFT.jpg",
    "images": [
@@ -8255,7 +8528,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/59292/RfmQz85ha1r0GZvkT7wAj3pDsHYdi9MC.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/59292/kpXY2bMeTZLKfyDiU4NWvBhnSzwHJmxC.jpg"
    ],
-   "fetched": "2026-12-21T15:03:48.919207+00:00"
+   "fetched": "2026-12-22T15:13:16.116276+00:00"
   },
   "59101": {
    "ok": false,
@@ -8276,7 +8549,17 @@
    "paint": "",
    "price": 8100,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2016-12",
+     "최초"
+    ],
+    [
+     "2024-10",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2016-06-22",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/58669/zC1PrcBhijYJWxQ8gep5d4LU20GwuMFZ.jpg",
    "images": [
@@ -8286,38 +8569,14 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/58669/vZJgPFqSmB2s4cbrzD5XMApHue0QKnjd.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/58669/T2JDueYyR6A9f4GxkmEBZgcs1L5rUF8n.jpg"
    ],
-   "fetched": "2026-12-21T15:04:02.744002+00:00"
+   "fetched": "2026-12-22T15:13:22.707305+00:00"
   },
   "57806": {
-   "ok": true,
-   "url": "https://www.goodsmile.com/en/product/57806",
+   "ok": false,
+   "why": "excluded",
    "name": "Albedo: Restrained Ver.",
-   "type": "scale",
-   "line": "1/7 scale",
-   "series": "OVERLORD",
    "maker": "KADOKAWA",
-   "sculptor": "",
-   "paint": "Animester",
-   "price": 25300,
-   "height": "약 230mm",
-   "releases": [],
-   "deadline": "2100-01-01",
-   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/vfXuitqeVKgY1DBM0TEPrACZ2JkFSH5a.jpg",
-   "images": [
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/vfXuitqeVKgY1DBM0TEPrACZ2JkFSH5a.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/GUVEiRhxJCgQzDuWcAqP24yd7Lb5Ssak.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/Pci0f6xkbRFD4NG92hwqjuZgTAVm3Le5.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/3JG592P1BkcXiKm6DdRS7aHh0gjFtYnU.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/LyhZ1bGiSPM4YxXUaFsNKD0JrRBT3czn.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/YDPrbTd9ZphMzq6R2nGQxX1KAHJvamtg.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/a4mvG1R3J8gFHncWL6zkZAw7tPC0Tefx.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/6d0EFKwhQPbptBexT9s7qyVYNWM3uziv.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/3hUL6yJSaGjkrKbWvsczM4qA7eXPN9fR.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/HXu7hmCfyQibgwDVZKAT6qL0rFc2vJYd.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/6J2dBneZYx3bmC9jKPUvSsA8wt7zWrHf.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57806/6xjb1aV42sG5vA8qrfYCQTKSHpihzUe3.jpg"
-   ],
-   "fetched": "2026-12-21T15:04:09.091041+00:00"
+   "fetched": "2026-12-22T15:13:29.361038+00:00"
   },
   "57702": {
    "ok": false,
@@ -8339,6 +8598,7 @@
    "price": 23000,
    "height": "약 135mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-09-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57700/0xySNdrTgpB1buPVhWUnq9YzCK4v3mk8.jpg",
    "images": [
@@ -8355,7 +8615,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57700/zyCu2fcXkpxQad8BJ6i5rLgsnZmeRAGh.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57700/dQCqLRvBngM9bEymXUDYjzxWT1Hi7s5G.jpg"
    ],
-   "fetched": "2026-12-21T15:04:21.543826+00:00"
+   "fetched": "2026-12-22T15:13:35.500181+00:00"
   },
   "57599": {
    "ok": false,
@@ -8383,7 +8643,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-12",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-09-04",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57522/5Y6rbhiKBfDsuS7QxU0gc2eVR9yAMNqH.jpg",
    "images": [
@@ -8395,7 +8665,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57522/w4JWdt1EygCsR0ePF9uaGpf8SiHAvZLD.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57522/26Bni1gHMkhJpXd3UeAWPbyKuZCQvtfc.jpg"
    ],
-   "fetched": "2026-12-21T15:04:41.352728+00:00"
+   "fetched": "2026-12-22T15:13:42.301575+00:00"
   },
   "57521": {
    "ok": true,
@@ -8409,7 +8679,17 @@
    "paint": "",
    "price": 7000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2025-06",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-02-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57521/tEGewVA64vdSbXmUj2xC5KqLc3nPsHiB.jpg",
    "images": [
@@ -8421,7 +8701,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57521/MYPqaV7zR8QC1bvZDu4ynSBx5F6NrwUK.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57521/1qNK3JPaGzr9cL5AWZxgvtknQH4FRDyU.jpg"
    ],
-   "fetched": "2026-12-21T15:04:47.912124+00:00"
+   "fetched": "2026-12-22T15:13:49.108211+00:00"
   },
   "57519": {
    "ok": false,
@@ -8442,7 +8722,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-08",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-03-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57503/bKJCj9wE6vxWP1L45GSD8qQHY3n0ykVd.jpg",
    "images": [
@@ -8452,7 +8742,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57503/3qh5gkbJRFzieBnW69dGKyvjS0UHLQuX.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57503/vw68K90VDN5CgrsPuTdxfB2tSjaQX3nh.jpg"
    ],
-   "fetched": "2026-12-21T15:05:01.705761+00:00"
+   "fetched": "2026-12-22T15:13:55.824800+00:00"
   },
   "57502": {
    "ok": true,
@@ -8466,7 +8756,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-07",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-02-28",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57502/3j9v5rAw8RY4mTdNCtapUnPEygshf6Wk.jpg",
    "images": [
@@ -8476,7 +8776,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57502/5ngpMSAHyWUXQPvktizrKEJmBsR401fD.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57502/39ibgaDqHLcVXNdxECv2fAukSQrPWh7e.jpg"
    ],
-   "fetched": "2026-12-21T15:05:08.658081+00:00"
+   "fetched": "2026-12-22T15:14:02.044704+00:00"
   },
   "57485": {
    "ok": false,
@@ -8497,7 +8797,17 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-11",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-07-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57430/qxBAp19tNEXmR2vnZ4c30WLrz7dSJUCg.jpg",
    "images": [
@@ -8507,7 +8817,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57430/dkD5HLUcFmtaXTjgru19V6NiMWxBPnA4.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57430/fqvPwmpgn2LDuExQBeM7tVFhdK1YCHZ9.jpg"
    ],
-   "fetched": "2026-12-21T15:05:21.732886+00:00"
+   "fetched": "2026-12-22T15:14:08.920960+00:00"
   },
   "57429": {
    "ok": true,
@@ -8521,7 +8831,17 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-11",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-07-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57429/3K7pz1cNjPETYwhRdyrV8xMSb4JHmusF.jpg",
    "images": [
@@ -8532,7 +8852,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57429/168WkDeCZULRjgMzqa30n9NJdtrE7XSb.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57429/xGbkLWyNaptSZjJ5wAX7nzdT03CPHDEe.jpg"
    ],
-   "fetched": "2026-12-21T15:05:28.534859+00:00"
+   "fetched": "2026-12-22T15:14:15.630816+00:00"
   },
   "56925": {
    "ok": false,
@@ -8554,6 +8874,7 @@
    "price": 6500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-05-22",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56921/SkF24njWd67hK0pw35TmEXqxysDrc8AL.jpg",
    "images": [
@@ -8563,7 +8884,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56921/RL7gV13PZHmJrCsDhnFM25XKezSaUGBN.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56921/T4fL3Rbjx2FkziEyHDQgWCB7cuZMeaPq.jpg"
    ],
-   "fetched": "2026-12-21T15:05:41.896191+00:00"
+   "fetched": "2026-12-22T15:14:21.422851+00:00"
   },
   "56834": {
    "ok": true,
@@ -8577,7 +8898,17 @@
    "paint": "",
    "price": 7500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-09",
+     "최초"
+    ],
+    [
+     "2026-10",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-05-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56834/82VPB3ZYQGcvbuHpnyaRJK7E9rSAh6DL.jpg",
    "images": [
@@ -8587,7 +8918,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56834/Tyb8dH7Aq0jNEVKfzxrZF9Ynp652GPvM.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56834/z0wNxQVruG6XAFM3phjDPKWT5UmYdvgR.jpg"
    ],
-   "fetched": "2026-12-21T15:05:48.898137+00:00"
+   "fetched": "2026-12-22T15:14:28.114502+00:00"
   },
   "56707": {
    "ok": false,
@@ -8650,7 +8981,17 @@
    "paint": "",
    "price": 7500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-10",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-04-10",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56347/0fi1A29GHFceXEyjDTKsrVWBdw3bqgxP.jpg",
    "images": [
@@ -8661,7 +9002,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56347/vCjhfXgyQuViJaWZUDS6T1GnE7s8NBbq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56347/bvs2XxU3ZE6DaQyd7YikVWL9qp8ejR0h.jpg"
    ],
-   "fetched": "2026-12-21T15:06:39.751287+00:00"
+   "fetched": "2026-12-22T15:14:34.699213+00:00"
   },
   "56329": {
    "ok": true,
@@ -8675,7 +9016,17 @@
    "paint": "",
    "price": 6200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-06",
+     "최초"
+    ],
+    [
+     "2026-02",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-31",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56329/eZcWwriRJAUSP2bCfHTkxNtDVKMGzX9y.jpg",
    "images": [
@@ -8686,7 +9037,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56329/7Gcw6DAUFN0jyHBsWgEehKSYi4vJXVQT.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56329/8RWzT0SPEA1vgD3JbdXKhuNpkeY7rfiC.jpg"
    ],
-   "fetched": "2026-12-21T15:06:46.726104+00:00"
+   "fetched": "2026-12-22T15:14:41.512847+00:00"
   },
   "56112": {
    "ok": true,
@@ -8700,7 +9051,21 @@
    "paint": "",
    "price": 5900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-07",
+     "최초"
+    ],
+    [
+     "2025-05",
+     "일반 예약분"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-02-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56112/JMbcEu6BRfdeH9Yg7QAxhPLFnv0tqZCN.jpg",
    "images": [
@@ -8712,7 +9077,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56112/RbVh2K0FtYaGM1Qwjer6Ls8nu9PNvZci.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56112/qRdD2WkGMzig4FZEexshSNLy37a80HPY.jpg"
    ],
-   "fetched": "2026-12-21T15:06:53.873102+00:00"
+   "fetched": "2026-12-22T15:14:48.941666+00:00"
   },
   "56036": {
    "ok": true,
@@ -8727,6 +9092,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-03-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56036/4Si7ZkCc1htJFKbRWuwVsLdNmfjvr2ez.jpg",
    "images": [
@@ -8736,7 +9102,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56036/EnFrepYPNf1ysDiQM680XgaJWCV9TGtS.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56036/f3FbANy1YRujc8qgLXQ0whri7vVCanST.jpg"
    ],
-   "fetched": "2026-12-21T15:07:00.453664+00:00"
+   "fetched": "2026-12-22T15:14:55.362711+00:00"
   },
   "56028": {
    "ok": true,
@@ -8751,6 +9117,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56028/ZE8sfPKjrTyLJm73hD0YpVkU6gF1vuxt.jpg",
    "images": [
@@ -8760,7 +9127,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56028/hnLB19MdCeSx5TfJ6Ku7HzFDcWwUGAE4.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56028/3WjPni2EcHp18TFJsKDYNkqwQ40Lbv5S.jpg"
    ],
-   "fetched": "2026-12-21T15:07:06.813124+00:00"
+   "fetched": "2026-12-22T15:15:01.255453+00:00"
   },
   "56026": {
    "ok": true,
@@ -8774,7 +9141,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-09",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-03-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56026/3ayVbzsXMhHGeWfnExt7YvBrQgT4ZJuw.jpg",
    "images": [
@@ -8785,7 +9162,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56026/qh40Ti2M1R5x39YQZwrCJPXuEmjN7pGA.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56026/fmv8tgVan9ShC4qG6d5FJ71cEBxWiPjX.jpg"
    ],
-   "fetched": "2026-12-21T15:07:13.707444+00:00"
+   "fetched": "2026-12-22T15:15:07.945890+00:00"
   },
   "56002": {
    "ok": true,
@@ -8800,6 +9177,7 @@
    "price": 25000,
    "height": "약 380mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-07-02",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56002/UHtEJzsXqArcmaPQB9gSf8CuM7hKYejb.jpg",
    "images": [
@@ -8812,7 +9190,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56002/GfTbPjipkL78AFJ93VUXtEHZKu1svB6z.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/56002/ZAhPaDg1URy63rYvtF0Mx2Bm7csGSjTN.jpg"
    ],
-   "fetched": "2026-12-21T15:07:19.866399+00:00"
+   "fetched": "2026-12-22T15:15:14.083210+00:00"
   },
   "55996": {
    "ok": false,
@@ -8883,6 +9261,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-02-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55739/aq6R8js5wXKfuxey1NHdzF0pZGBh4bAU.jpg",
    "images": [
@@ -8892,7 +9271,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55739/GVTb1kuaci4wdCHXNSMQ5AeZ9nhpW7Rr.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55739/nEdwX2ag06hze4FyQAtKDprGYu9bVMUP.jpg"
    ],
-   "fetched": "2026-12-21T15:08:17.797413+00:00"
+   "fetched": "2026-12-22T15:15:20.299577+00:00"
   },
   "55560": {
    "ok": false,
@@ -8920,7 +9299,17 @@
    "paint": "",
    "price": 7000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-10",
+     "최초"
+    ],
+    [
+     "2025-11",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-03-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55198/c11b8b45b2757c214375bc8537aac8ba.jpg",
    "images": [
@@ -8931,33 +9320,14 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55198/JdDvFNB3ZPjn9ywzk1LbHRaQSsmqCxW6.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55198/ShW27FYpXQ5Jac1Tw0s4gRrUMNH98d6k.gif"
    ],
-   "fetched": "2026-12-21T15:08:37.218081+00:00"
+   "fetched": "2026-12-22T15:15:26.526389+00:00"
   },
   "55134": {
-   "ok": true,
-   "url": "https://www.goodsmile.com/en/product/55134",
+   "ok": false,
+   "why": "excluded",
    "name": "Albedo: Negligee Ver.",
-   "type": "scale",
-   "line": "1/7 scale",
-   "series": "OVERLORD",
    "maker": "Good Smile Arts Shanghai",
-   "sculptor": "GSAS",
-   "paint": "Melon Soda",
-   "price": 23000,
-   "height": "약 170mm",
-   "releases": [],
-   "deadline": "2024-04-10",
-   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/ribapkSUFmegzqVyh25ZjPW7MQJEdLxs.jpg",
-   "images": [
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/ribapkSUFmegzqVyh25ZjPW7MQJEdLxs.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/uwGXmxnMKEVWiq8BYpPNd2Sk5Lr1ftb3.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/Dxewr6XMQhjzatWbGdAZYnVKH8p3UkSR.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/WfmF4vdAwiK70TNsrz53PybUSHce6Lhu.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/6VkyKwF3ACcQp1r9UtLqnBxaHXs75uTd.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/QUCzJALYa59dhrbke2xgX8qRnvcmFuBN.jpg",
-    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/55134/xGC8dz2H0gfqen3m7rjRN4PFKQEM5WLZ.jpg"
-   ],
-   "fetched": "2026-12-21T15:08:43.798518+00:00"
+   "fetched": "2026-12-22T15:15:32.510406+00:00"
   },
   "55089": {
    "ok": false,
@@ -8999,7 +9369,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-07",
+     "최초"
+    ],
+    [
+     "2025-10",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/54528/g451RD2nU7WQhMNT0KC6EiPkHzBXJGub.jpg",
    "images": [
@@ -9012,7 +9392,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/54528/N7Ay0Fvb16im3rG5aPW4REkjnfJsL9pe.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/54528/D3mvjU594cM8dAFCPtuSVLb1pxErQazf.jpg"
    ],
-   "fetched": "2026-12-21T15:09:16.097094+00:00"
+   "fetched": "2026-12-22T15:15:39.269916+00:00"
   },
   "51439": {
    "ok": false,
@@ -9041,6 +9421,7 @@
    "price": 8580,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-07-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47542/uy7QaqvFgRsmeWr1Xh0DbTdLVK6wAztJ.jpg",
    "images": [
@@ -9054,7 +9435,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47542/ULZBNz0ntf64QFhbpWuaDwGc7qSjdgP9.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47542/aUpbicDNfRB6vxuPVsqSEAMGTz4CKYF9.jpg"
    ],
-   "fetched": "2026-12-21T15:09:36.474944+00:00"
+   "fetched": "2026-12-22T15:15:45.573507+00:00"
   },
   "47541": {
    "ok": true,
@@ -9069,6 +9450,7 @@
    "price": 7800,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47541/BF8LXpkqwDrguSZTRnC0VY5yzhsdA6P3.jpg",
    "images": [
@@ -9085,7 +9467,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47541/jdkwSM6mH9ZBhYqKGFt08DbvfWQUsT4r.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47541/9PJx6UhfdQARra83XcVuv54TBSFEGe1z.jpg"
    ],
-   "fetched": "2026-12-21T15:09:42.716233+00:00"
+   "fetched": "2026-12-22T15:15:51.359318+00:00"
   },
   "47330": {
    "ok": false,
@@ -9134,7 +9516,17 @@
    "paint": "",
    "price": 6200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2014-07",
+     "최초"
+    ],
+    [
+     "2025-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2015-09-02",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/37314/DPY7xHBnEqUmMQRXfdakitsThVSuJv2W.jpg",
    "images": [
@@ -9143,7 +9535,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/37314/E5ycePShGUFHRpkaYLuWZdxJ46fsMCAz.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/37314/n28ah53jpYXtTvJCWM4xkPV71u6LFzUK.jpg"
    ],
-   "fetched": "2026-12-21T15:10:22.218781+00:00"
+   "fetched": "2026-12-22T15:15:57.803452+00:00"
   },
   "36342": {
    "ok": false,
@@ -9185,7 +9577,17 @@
    "paint": "Graham Kamen",
    "price": 16000,
    "height": "약 180mm",
-   "releases": [],
+   "releases": [
+    [
+     "2025-06",
+     "최초"
+    ],
+    [
+     "2027-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-07-31",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36282/VrWTQn0miqv7S31DzxCh4Zp9Ff6KJuy8.jpg",
    "images": [
@@ -9196,7 +9598,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36282/GgVAwUzFQsKhrfvup25yE0SBtCHjNDq3.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36282/acb69d6102370683e9763c36ac55561c.jpg"
    ],
-   "fetched": "2026-12-21T15:10:58.736784+00:00"
+   "fetched": "2026-12-22T15:16:04.465971+00:00"
   },
   "36204": {
    "ok": true,
@@ -9210,7 +9612,17 @@
    "paint": "",
    "price": 9900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-07",
+     "최초"
+    ],
+    [
+     "2025-10",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36204/UYCZvV2ADyBFq5rhHsw4J1jng9E63WbR.jpg",
    "images": [
@@ -9227,7 +9639,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36204/Qm9G8bNBCchFX1wKHpLdWxns4PS6ATMY.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36204/8ALkHyXY1WCEajv965TPgmdeJMs7cKZ3.jpg"
    ],
-   "fetched": "2026-12-21T15:11:05.410282+00:00"
+   "fetched": "2026-12-22T15:16:10.533019+00:00"
   },
   "36052": {
    "ok": false,
@@ -9333,6 +9745,7 @@
    "price": 28380,
    "height": "약 235mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2026-02-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141802/BEqyTaS4MpQFbJxCPvzu6YRk0fVNA79d.jpg",
    "images": [
@@ -9348,7 +9761,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141802/MpW8zXvKjce57D0VxkGQBLmnyHbF4YTq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141802/LD8kzsNip9r7yVuX2aBGt10CheRdT6PZ.jpg"
    ],
-   "fetched": "2026-12-21T15:14:35.154533+00:00"
+   "fetched": "2026-12-22T15:16:16.870100+00:00"
   },
   "1141786": {
    "ok": false,
@@ -9454,6 +9867,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136472/1b9d081d6b411665616b1ad45605abd6.jpg",
    "images": [
@@ -9465,7 +9879,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136472/a36c2c13f3aad8aa7a320df1b69e7ba7.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136472/7d89d4f7cc86ee0c6237e3894b97481f.jpg"
    ],
-   "fetched": "2026-12-21T15:16:01.566582+00:00"
+   "fetched": "2026-12-22T15:16:23.146839+00:00"
   },
   "1136471": {
    "ok": true,
@@ -9480,6 +9894,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-11-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136471/4FaKdfiHEquDs7WPLmkxy0B3gvSwTzY1.jpg",
    "images": [
@@ -9491,7 +9906,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136471/J37MDjmVHKwLx2EzXGdhN5SYQAZ8BPpv.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136471/4SbXZBtdqcKv6zyEsPhjTQkL3WR5uxAH.jpg"
    ],
-   "fetched": "2026-12-21T15:16:07.551206+00:00"
+   "fetched": "2026-12-22T15:16:29.627624+00:00"
   },
   "1136222": {
    "ok": false,
@@ -9576,6 +9991,7 @@
    "price": 7000,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-07-03",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35765/CMaTrkGmyADYRVU9xecK6Bt4wjXQLgbP.jpg",
    "images": [
@@ -9588,7 +10004,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35765/CkMRGtZBe3QfW2rin4uvTJ1gYaxPDVjd.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35765/3QFfRZGuewxM4Kk7ihcUq02C9SjYHn8A.jpg"
    ],
-   "fetched": "2026-12-21T15:17:17.866010+00:00"
+   "fetched": "2026-12-22T15:16:36.089013+00:00"
   },
   "35685": {
    "ok": false,
@@ -9637,7 +10053,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-11",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-08-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35620/5j2qnp1HALm4kt9dUVCMxDw3i0BFJabX.jpg",
    "images": [
@@ -9648,7 +10074,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35620/NQB5zvGpCXm13LfAaqdiZV0DsxwW2rSb.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35620/RYvNdm5tEPGU1iKMF2cXks7Zpxaz6TSj.jpg"
    ],
-   "fetched": "2026-12-21T15:17:58.492330+00:00"
+   "fetched": "2026-12-22T15:16:42.697953+00:00"
   },
   "35480": {
    "ok": true,
@@ -9662,7 +10088,17 @@
    "paint": "Figure: Sakura (Fukufuku) / Base: Paintwork - Inaba (Claynel) / Decals - yosuke (Claynel)",
    "price": 22000,
    "height": "",
-   "releases": [],
+   "releases": [
+    [
+     "2024-12",
+     "최초"
+    ],
+    [
+     "2026-05",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-12-22",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35480/24fmFpDyRUwbnLJsQ5iTgeCxXqv3Z0zS.jpg",
    "images": [
@@ -9675,7 +10111,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35480/13CnMujDs0hPtfZrSKHdcXqpTmwA8veL.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35480/4BLj9fEnh2kte7DRr3aMNxAK05HzCVUs.jpg"
    ],
-   "fetched": "2026-12-21T15:18:04.802972+00:00"
+   "fetched": "2026-12-22T15:16:49.574533+00:00"
   },
   "35171": {
    "ok": false,
@@ -9746,6 +10182,7 @@
    "price": 11000,
    "height": "약 150mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-31",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/34655/PrU8Sd4yWtkVJ56a3jYzKTA2bqHcxfD9.jpg",
    "images": [
@@ -9760,7 +10197,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/34655/GjDucCr7a61QSRTMAxit0B2Ue3FmZqLJ.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/34655/X1Bb6q05MeZ3NKmQuzJTGgPrWdpaw97s.jpg"
    ],
-   "fetched": "2026-12-21T15:19:00.194662+00:00"
+   "fetched": "2026-12-22T15:16:55.865853+00:00"
   },
   "34654": {
    "ok": false,
@@ -9803,6 +10240,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-12-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21684/0q3SptdZv1zmRbx2hasXGCUjeYBufW5F.jpg",
    "images": [
@@ -9815,7 +10253,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21684/740RC3sxieAZbUD1NEJVvQB6LqkXngrK.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21684/CGd9Y364AFnefaRKLs1p2TzhyuQvSi7V.jpg"
    ],
-   "fetched": "2026-12-21T15:19:30.947823+00:00"
+   "fetched": "2026-12-22T15:17:02.070744+00:00"
   },
   "21681": {
    "ok": true,
@@ -9830,6 +10268,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2025-01-08",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21681/sap6MFmH9XjNbrd3YGAcyTtCEWQxZeU7.jpg",
    "images": [
@@ -9843,7 +10282,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21681/1P9QwsY8EFpvxLrVnauhf2WXkTAZBKt6.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21681/yLCN9FtVKR5h2mXEB3unrGwAbDSq8M6c.jpg"
    ],
-   "fetched": "2026-12-21T15:19:36.864423+00:00"
+   "fetched": "2026-12-22T15:17:08.181709+00:00"
   },
   "21670": {
    "ok": true,
@@ -9858,6 +10297,7 @@
    "price": 7500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-10-30",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21670/6Rasx28EkcWBTiYnUt1FfuyheJHXKwGL.jpg",
    "images": [
@@ -9871,7 +10311,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21670/WLjdy9c6BQUSswp4nPGRa1Chz5MDmJAe.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/21670/BTGcCpySHsQmnwbAR13iKjrhM2tFkg4x.jpg"
    ],
-   "fetched": "2026-12-21T15:19:42.569418+00:00"
+   "fetched": "2026-12-22T15:17:14.409284+00:00"
   },
   "19305": {
    "ok": false,
@@ -9913,7 +10353,17 @@
    "paint": "",
    "price": 5800,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-06",
+     "최초"
+    ],
+    [
+     "2025-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-02-14",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231204/15315/124341/large/ef9ebc0aaffc16be9eea0100307e2cb2.jpg",
    "images": [
@@ -9923,7 +10373,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231204/15315/124344/large/eb63fe64fb78601b7fdc217fcdc64075.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231204/15315/124345/large/17cb348fbe12cc44c24a37743f705a97.jpg"
    ],
-   "fetched": "2026-12-21T15:20:22.467275+00:00"
+   "fetched": "2026-12-22T15:17:21.032743+00:00"
   },
   "12996": {
    "ok": false,
@@ -9986,7 +10436,17 @@
    "paint": "",
    "price": 6200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-05",
+     "최초"
+    ],
+    [
+     "2026-02",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231116/15217/123334/large/d969225b825892f64246e42876692d08.jpg",
    "images": [
@@ -9996,7 +10456,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231116/15217/123337/large/57aba627156da8dddf14c516c61b4eb2.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231116/15217/123338/large/a6cc5528d4e84c788546eda01c8d77c5.jpg"
    ],
-   "fetched": "2026-12-21T15:21:11.664268+00:00"
+   "fetched": "2026-12-22T15:17:27.555015+00:00"
   },
   "12884": {
    "ok": true,
@@ -10011,6 +10471,7 @@
    "price": 9200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231116/15201/123205/large/e0ab1f1c95620f539ea03a25eca5445e.jpg",
    "images": [
@@ -10020,7 +10481,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231116/15201/123207/large/14bfa6c935ed4ab1bfc81fcc7621ec29.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231116/15201/123208/large/86da1355fdc36e8723308116baef9ddd.jpg"
    ],
-   "fetched": "2026-12-21T15:21:17.536930+00:00"
+   "fetched": "2026-12-22T15:17:33.835352+00:00"
   },
   "12841": {
    "ok": false,
@@ -10048,7 +10509,17 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-05",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231026/15149/122784/large/a7a3529435bbf04a6b5c432c2bf4c37c.jpg",
    "images": [
@@ -10061,7 +10532,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12832/HzSCRWUQEq2DjVyie5t6AX7JnFwxha13.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231026/15149/122789/large/dd1ce4cf0f4cbc676646afbca2fbb3e7.jpg"
    ],
-   "fetched": "2026-12-21T15:21:35.220726+00:00"
+   "fetched": "2026-12-22T15:17:40.233161+00:00"
   },
   "12821": {
    "ok": false,
@@ -10110,7 +10581,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-05",
+     "최초"
+    ],
+    [
+     "2026-12",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-15",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231003/15045/121833/large/75afd6e06b263f285cb26ca7ec46e2b9.jpg",
    "images": [
@@ -10121,7 +10602,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231003/15045/121837/large/7291e4aa85b5d3273bc8945acc112516.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20231003/15045/121838/large/b6bda8a7a21fd4f0d6d58675d6f447b9.jpg"
    ],
-   "fetched": "2026-12-21T15:22:10.077559+00:00"
+   "fetched": "2026-12-22T15:17:46.393548+00:00"
   },
   "12722": {
    "ok": true,
@@ -10135,7 +10616,17 @@
    "paint": "",
    "price": 6300,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-04",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-22",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15038/121757/large/c81530ee5066393b5d37d6a5012a5019.jpg",
    "images": [
@@ -10146,7 +10637,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15038/121761/large/24c2dab6e6c5d2fd0aa820f97a57ef33.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15038/121756/large/69a93290755435e8caab9df85a113f8b.jpg"
    ],
-   "fetched": "2026-12-21T15:22:16.232203+00:00"
+   "fetched": "2026-12-22T15:17:52.991769+00:00"
   },
   "12721": {
    "ok": false,
@@ -10167,7 +10658,17 @@
    "paint": "",
    "price": 5800,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-04",
+     "최초"
+    ],
+    [
+     "2025-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-22",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15036/121739/large/ae3a9d3f8844877cd3688c79d3ef1168.jpg",
    "images": [
@@ -10179,7 +10680,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15036/121744/large/f9468b8cd528748bbd1c124a2c43277d.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15036/121745/large/42be39a01ffcf86c81d185068edec08b.jpg"
    ],
-   "fetched": "2026-12-21T15:22:29.366176+00:00"
+   "fetched": "2026-12-22T15:17:59.644690+00:00"
   },
   "12716": {
    "ok": false,
@@ -10214,7 +10715,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-05",
+     "최초"
+    ],
+    [
+     "2026-12",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-08",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230925/15014/121516/large/f4f9f66caf1913dd154785c3c7fdcb3c.jpg",
    "images": [
@@ -10224,7 +10735,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230925/15014/121519/large/8872cdf45301104c7ebabada34ffbd53.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230925/15014/121520/large/03409a9a3a802b44190970eae19f589b.jpg"
    ],
-   "fetched": "2026-12-21T15:22:54.221982+00:00"
+   "fetched": "2026-12-22T15:18:06.139701+00:00"
   },
   "12697": {
    "ok": false,
@@ -10246,6 +10757,7 @@
    "price": 7900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-10-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230920/14988/121287/large/7a6f7ba271f970610fb7c34299b1622a.jpg",
    "images": [
@@ -10256,7 +10768,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230920/14988/121291/large/d44f6a73c3edbb223b2515925b61e48e.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230920/14988/121292/large/34a1bcd2ac1ac09340fd3f0a3de0e44b.jpg"
    ],
-   "fetched": "2026-12-21T15:23:06.426763+00:00"
+   "fetched": "2026-12-22T15:18:12.283812+00:00"
   },
   "12664": {
    "ok": false,
@@ -10277,7 +10789,17 @@
    "paint": "",
    "price": 7500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-03",
+     "최초"
+    ],
+    [
+     "2025-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-08",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230915/14964/121018/large/62e1e0534d88536f071cf6ff67b81682.jpg",
    "images": [
@@ -10290,7 +10812,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230915/14964/121024/large/0d20f2fd653305f3248a8b5591bd88d0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230915/14964/121025/large/aa54cfe38a3db9adc2bc16c44cb96109.jpg"
    ],
-   "fetched": "2026-12-21T15:23:18.525820+00:00"
+   "fetched": "2026-12-22T15:18:18.642116+00:00"
   },
   "12635": {
    "ok": false,
@@ -10326,6 +10848,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-10-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230906/14917/120629/large/213d8e37dddb0f96ca33757361d74623.jpg",
    "images": [
@@ -10336,7 +10859,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230906/14917/120633/large/6a0a9db96c71b5715d42a04506fb9ef1.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230906/14917/120634/large/cb5dad022fa153ca23fc48080c5d9fe3.jpg"
    ],
-   "fetched": "2026-12-21T15:23:41.564287+00:00"
+   "fetched": "2026-12-22T15:18:24.965896+00:00"
   },
   "12597": {
    "ok": false,
@@ -10364,7 +10887,17 @@
    "paint": "",
    "price": 7200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-02",
+     "최초"
+    ],
+    [
+     "2027-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-10-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230829/14890/120354/large/c73948bb79e2c983bf3f7c28c4c9e49b.jpg",
    "images": [
@@ -10375,7 +10908,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230829/14890/120358/large/46b8a7ac1b5cc0e2aea9ed8da4ebf6c8.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230829/14890/120359/large/2d288b97f1965544a6e7231a18713198.jpg"
    ],
-   "fetched": "2026-12-21T15:24:00.958873+00:00"
+   "fetched": "2026-12-22T15:18:31.829790+00:00"
   },
   "12541": {
    "ok": true,
@@ -10389,7 +10922,17 @@
    "paint": "",
    "price": 5800,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-02",
+     "최초"
+    ],
+    [
+     "2025-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-09-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230825/14856/119979/large/dbb8d81b010d0eb328da3922ddfc59cc.jpg",
    "images": [
@@ -10400,7 +10943,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230825/14856/119983/large/d4e86a344f58d0fade04eca07231e5a1.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230825/14856/119984/large/ec6182e6a5b9edd89c9c4abcd757bfab.jpg"
    ],
-   "fetched": "2026-12-21T15:24:07.236413+00:00"
+   "fetched": "2026-12-22T15:18:38.369775+00:00"
   },
   "12509": {
    "ok": false,
@@ -10449,7 +10992,17 @@
    "paint": "",
    "price": 7300,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-01",
+     "최초"
+    ],
+    [
+     "2025-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-09-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230804/14783/119294/large/dffc8c836406c985c74ff5e94fc7d050.jpg",
    "images": [
@@ -10460,7 +11013,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230804/14783/119298/large/18c2c3e1b3c6a689fb990510c5f8d6d1.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230804/14783/119299/large/a5258e74110c8fcea97fd52922a1f506.jpg"
    ],
-   "fetched": "2026-12-21T15:24:45.295733+00:00"
+   "fetched": "2026-12-22T15:18:44.477287+00:00"
   },
   "12429": {
    "ok": false,
@@ -10488,7 +11041,17 @@
    "paint": "",
    "price": 7300,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-12",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12375/f3cb36f3a1b7f0e99ace81a3c267efb9.jpg",
    "images": [
@@ -10499,7 +11062,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12375/ee46f2cabc9e03eb50c3a55af08b5a3f.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12375/ba6b34f6f69eb5c595c08bcea5faf081.jpg"
    ],
-   "fetched": "2026-12-21T15:25:03.364153+00:00"
+   "fetched": "2026-12-22T15:18:51.154728+00:00"
   },
   "12374": {
    "ok": true,
@@ -10513,7 +11076,17 @@
    "paint": "",
    "price": 7000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-04",
+     "최초"
+    ],
+    [
+     "2027-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-10-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230720/14689/118448/large/464a4074d9d18765aa35f5744f14cbf7.jpg",
    "images": [
@@ -10524,7 +11097,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230720/14689/118451/large/e3b45a253e5864f9ba4fbea4b7a9f847.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230720/14689/118452/large/03d0e164d30e358cc759920f1844fb13.jpg"
    ],
-   "fetched": "2026-12-21T15:25:09.455568+00:00"
+   "fetched": "2026-12-22T15:18:57.542267+00:00"
   },
   "12348": {
    "ok": false,
@@ -10559,7 +11132,21 @@
    "paint": "",
    "price": 6300,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-12",
+     "최초"
+    ],
+    [
+     "2024-10",
+     "일반 예약분"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-08-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230703/14605/117620/large/be92333d92d8264c16d669fbca14eb15.jpg",
    "images": [
@@ -10573,7 +11160,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230703/14605/117629/large/d0c34b8049e0cfefa22783e19b671783.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230703/14605/117630/large/cb4c113cc0a9f6415ea16b100483daa4.jpg"
    ],
-   "fetched": "2026-12-21T15:25:35.318353+00:00"
+   "fetched": "2026-12-22T15:19:03.319708+00:00"
   },
   "12289": {
    "ok": true,
@@ -10587,7 +11174,21 @@
    "paint": "",
    "price": 6300,
    "height": "",
-   "releases": [],
+   "releases": [
+    [
+     "2023-12",
+     "최초"
+    ],
+    [
+     "2024-10",
+     "일반 예약분"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-08-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230703/14604/117608/large/5041ff99ab6038f67b91549c5f0e2e0e.jpg",
    "images": [
@@ -10602,7 +11203,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230703/14604/117616/large/d0c34b8049e0cfefa22783e19b671783.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230703/14604/117617/large/cb4c113cc0a9f6415ea16b100483daa4.jpg"
    ],
-   "fetched": "2026-12-21T15:25:41.873923+00:00"
+   "fetched": "2026-12-22T15:19:10.273949+00:00"
   },
   "12252": {
    "ok": false,
@@ -10651,7 +11252,17 @@
    "paint": "Ekoshi",
    "price": 13900,
    "height": "약 240mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-05",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-08-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12232/Lwr2W8q3Fp1QdAYJVSey5x0KRbED7muk.jpg",
    "images": [
@@ -10663,7 +11274,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12232/TVFKpLG3i1D7eyHuN652hJrnQX9UvZkE.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12232/DzNCtx56Gpe2m3HdyQEcrsUPwKhZM4Yj.jpg"
    ],
-   "fetched": "2026-12-21T15:26:22.583023+00:00"
+   "fetched": "2026-12-22T15:19:16.620486+00:00"
   },
   "12229": {
    "ok": false,
@@ -10698,7 +11309,17 @@
    "paint": "",
    "price": 7200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-12",
+     "최초"
+    ],
+    [
+     "2026-02",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-11-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230619/14512/116688/large/f1cddf8f97c6994914e664484cdadfb8.jpg",
    "images": [
@@ -10708,7 +11329,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230619/14512/116691/large/d0fcdd8658881dc308f8f60cf4392f11.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230619/14512/116692/large/3e8ace63aae58244f1733c1a0cb64a57.jpg"
    ],
-   "fetched": "2026-12-21T15:26:47.831021+00:00"
+   "fetched": "2026-12-22T15:19:23.145989+00:00"
   },
   "12157": {
    "ok": false,
@@ -10757,7 +11378,17 @@
    "paint": "",
    "price": 7900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-10",
+     "최초"
+    ],
+    [
+     "2026-02",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-06-28",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230509/14352/115093/large/ed24f904e7cfd11b8c3f8b02185868c1.jpg",
    "images": [
@@ -10767,7 +11398,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230509/14352/115096/large/5a8b87886857753a8c1cb2b1fe125ec7.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230509/14352/115097/large/748708e7a2f64b59354c3d8dc9e61513.jpg"
    ],
-   "fetched": "2026-12-21T15:27:32.837590+00:00"
+   "fetched": "2026-12-22T15:19:29.617574+00:00"
   },
   "11995": {
    "ok": false,
@@ -10795,7 +11426,17 @@
    "paint": "",
    "price": 7000,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-09",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-06-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230405/14224/113924/large/06ea32c3f21ecb7df7864d7d72e1b00b.jpg",
    "images": [
@@ -10805,7 +11446,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230405/14224/113927/large/79337b545598d769e7fd9f79abef3b84.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230405/14224/113928/large/03cce8e71466038c17000fe614770f03.jpg"
    ],
-   "fetched": "2026-12-21T15:27:52.196578+00:00"
+   "fetched": "2026-12-22T15:19:36.348986+00:00"
   },
   "11903": {
    "ok": false,
@@ -10833,7 +11474,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-09",
+     "최초"
+    ],
+    [
+     "2026-05",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-05-31",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230327/14173/114006/large/a680b17d60c3568de055b4a71321d3fd.jpg",
    "images": [
@@ -10846,7 +11497,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230327/14173/114016/large/5e5c89a293cb9f3d72db4de40fb6d085.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230327/14173/114018/large/eb74fcee2fefb03c0270ba5c06c0a785.jpg"
    ],
-   "fetched": "2026-12-21T15:28:10.441525+00:00"
+   "fetched": "2026-12-22T15:19:42.640610+00:00"
   },
   "11834": {
    "ok": false,
@@ -10868,6 +11519,7 @@
    "price": 22880,
    "height": "약 160mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-05-10",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230313/14104/112816/large/ae16e4f6c3f80aee255b5bf43c45a7a0.jpg",
    "images": [
@@ -10884,7 +11536,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230313/14104/112826/large/10e29e45ba0f1d682d5ae5af43b05140.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230313/14104/112827/large/723cee01b3b8428ac3b004d4e063c72b.jpg"
    ],
-   "fetched": "2026-12-21T15:28:24.101740+00:00"
+   "fetched": "2026-12-22T15:19:49.034465+00:00"
   },
   "11771": {
    "ok": false,
@@ -10906,6 +11558,7 @@
    "price": 8500,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-04-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230306/14083/112660/large/4bce984eaee279b95a9fd69400a7f9d8.jpg",
    "images": [
@@ -10915,7 +11568,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230306/14083/112663/large/ed7860f3a22bb6c058895185646433f9.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230306/14083/112664/large/199837db7bc3895d45bbe0dbc67b72ff.jpg"
    ],
-   "fetched": "2026-12-21T15:28:36.055276+00:00"
+   "fetched": "2026-12-22T15:19:55.130609+00:00"
   },
   "11729": {
    "ok": true,
@@ -10930,6 +11583,7 @@
    "price": 7200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-04-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230227/14044/112300/large/0ca2502cf2a37b16679949a726196a7b.jpg",
    "images": [
@@ -10939,7 +11593,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230227/14044/112303/large/c0caf08ce225eb3679c590bee0cb21fe.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230227/14044/112304/large/7b365d7621fec3a5ec82de11cf2fbb76.jpg"
    ],
-   "fetched": "2026-12-21T15:28:41.936430+00:00"
+   "fetched": "2026-12-22T15:20:01.853234+00:00"
   },
   "11723": {
    "ok": false,
@@ -10960,7 +11614,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-07",
+     "최초"
+    ],
+    [
+     "2026-02",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-04-12",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230222/14037/112235/large/f387804636131cdf17347589e6fc103f.jpg",
    "images": [
@@ -10971,7 +11635,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230222/14037/112239/large/9e06570a055143055bd8f9185c04ffda.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230222/14037/112240/large/d2a80458683e5d2848f3d96e76d17ab8.jpg"
    ],
-   "fetched": "2026-12-21T15:28:53.992696+00:00"
+   "fetched": "2026-12-22T15:20:08.470877+00:00"
   },
   "11715": {
    "ok": false,
@@ -10999,7 +11663,17 @@
    "paint": "Iwabitsu",
    "price": 19800,
    "height": "약 155mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-11",
+     "최초"
+    ],
+    [
+     "2025-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-04-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230130/13905/110960/large/e401a57f66d5d86591b33868cc1684f3.jpg",
    "images": [
@@ -11013,7 +11687,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230130/13905/110967/large/84b91c49bdfd57111c7b08ce34136cb0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230130/13905/110959/large/1e5ed10041f76a6b7d619da4e76ea480.jpg"
    ],
-   "fetched": "2026-12-21T15:29:12.137724+00:00"
+   "fetched": "2026-12-22T15:20:15.105742+00:00"
   },
   "11566": {
    "ok": false,
@@ -11063,6 +11737,7 @@
    "price": 25900,
    "height": "약 300mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2023-04-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221227/13752/109548/large/a30222c05d4af8f7647c36c6aed8365a.jpg",
    "images": [
@@ -11073,7 +11748,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221227/13752/109552/large/37a7241cbb2b3632b49c45a3c7d92d3f.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221227/13752/109553/large/01eacfe3c096b71bc4b071cd275207f2.jpg"
    ],
-   "fetched": "2026-12-21T15:29:54.883333+00:00"
+   "fetched": "2026-12-22T15:20:21.102369+00:00"
   },
   "11430": {
    "ok": false,
@@ -11101,7 +11776,17 @@
    "paint": "",
    "price": 6800,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-07",
+     "최초"
+    ],
+    [
+     "2026-08",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2024-01-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221129/13614/107951/large/2a39e7474151703cb87af80ed662e97c.jpg",
    "images": [
@@ -11115,7 +11800,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221129/13614/107958/large/2560eec3b73604eb5287929ea7140f08.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221129/13614/107959/large/02e8247e44dc3a2311debd527b821b27.jpg"
    ],
-   "fetched": "2026-12-21T15:30:13.532628+00:00"
+   "fetched": "2026-12-22T15:20:27.779028+00:00"
   },
   "11212": {
    "ok": false,
@@ -11150,7 +11835,17 @@
    "paint": "",
    "price": 7500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-05",
+     "최초"
+    ],
+    [
+     "2024-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-12-21",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221019/13432/106216/large/6fea58f088ebee0d5007c6462e13fe5e.jpg",
    "images": [
@@ -11162,7 +11857,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221019/13432/106221/large/e342bd43888d15e564aab67dd7379302.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221019/13432/106222/large/05bbd58ec8026218217f6b413a95c2ac.jpg"
    ],
-   "fetched": "2026-12-21T15:30:37.748422+00:00"
+   "fetched": "2026-12-22T15:20:34.078186+00:00"
   },
   "11101": {
    "ok": false,
@@ -11211,7 +11906,17 @@
    "paint": "",
    "price": 7500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-03",
+     "최초"
+    ],
+    [
+     "2026-05",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-10-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13228/103987/large/fdcc38d735eba9b23224f1bb3b829fbe.jpg",
    "images": [
@@ -11223,7 +11928,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13228/103992/large/9c66ac1fda6fdc50fc80541f51688168.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13228/103996/large/125294417cc48a2a558311164eef589c.jpg"
    ],
-   "fetched": "2026-12-21T15:31:15.179362+00:00"
+   "fetched": "2026-12-22T15:20:40.615036+00:00"
   },
   "10908": {
    "ok": true,
@@ -11238,6 +11943,7 @@
    "price": 7700,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-10-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13223/104039/large/2a877c0a833338da8670ca299d6bcde2.jpg",
    "images": [
@@ -11247,7 +11953,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13223/107974/large/a38e180bcbfbd010e2ee2f1aaee073d0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13223/107975/large/c9471d22914610b6e7d2e56bd3f658ab.jpg"
    ],
-   "fetched": "2026-12-21T15:31:20.821704+00:00"
+   "fetched": "2026-12-22T15:20:46.798077+00:00"
   },
   "10898": {
    "ok": true,
@@ -11261,7 +11967,17 @@
    "paint": "",
    "price": 6200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-03",
+     "최초"
+    ],
+    [
+     "2025-12",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-11-09",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13213/104239/large/62897949f924504f02276ffeaab1f2ee.jpg",
    "images": [
@@ -11275,7 +11991,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13213/107467/large/2336f21917466396a796012eac7e03ef.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220906/13213/107468/large/c3df66fd51f782482d5210d395de0e37.jpg"
    ],
-   "fetched": "2026-12-21T15:31:27.321759+00:00"
+   "fetched": "2026-12-22T15:20:53.151801+00:00"
   },
   "10873": {
    "ok": false,
@@ -11303,7 +12019,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-01",
+     "최초"
+    ],
+    [
+     "2025-05",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-09-28",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220803/13072/102554/large/a2ddab237fccdd976fda59f83e36d15b.jpg",
    "images": [
@@ -11314,7 +12040,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220803/13072/102561/large/520c38961fc2b90504d54766b5fc1b0a.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220803/13072/102562/large/1ad0fb14e52003adb8a524f406518f3a.jpg"
    ],
-   "fetched": "2026-12-21T15:31:45.813601+00:00"
+   "fetched": "2026-12-22T15:20:59.303093+00:00"
   },
   "10754": {
    "ok": true,
@@ -11328,7 +12054,17 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-03",
+     "최초"
+    ],
+    [
+     "2026-02",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-09-21",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/10754/edf6ef0c3a0093d651b2fbc1d1d45a78.jpg",
    "images": [
@@ -11339,7 +12075,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/10754/201156b0150d977da90b3fc54b5cd4b6.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/10754/bae4c828952497e4c980d87d8f17d8da.jpg"
    ],
-   "fetched": "2026-12-21T15:31:51.911509+00:00"
+   "fetched": "2026-12-22T15:21:05.532273+00:00"
   },
   "10745": {
    "ok": false,
@@ -11381,7 +12117,17 @@
    "paint": "Ekoshi",
    "price": 32800,
    "height": "약 240mm",
-   "releases": [],
+   "releases": [
+    [
+     "2024-01",
+     "최초"
+    ],
+    [
+     "2027-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-09-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220622/12855/100323/large/c627e48fbbeee24e3cecbf7073d84358.jpg",
    "images": [
@@ -11398,7 +12144,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220622/12855/100320/large/ed2dafd4dff62267ba3ec83a23f55a25.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220622/12855/100321/large/96deb2f35d61d78716d2ecd0c234b593.jpg"
    ],
-   "fetched": "2026-12-21T15:32:23.012144+00:00"
+   "fetched": "2026-12-22T15:21:12.244307+00:00"
   },
   "10525": {
    "ok": true,
@@ -11413,6 +12159,7 @@
    "price": 6900,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-08-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220621/12840/100150/large/3a49261caad72f78966dd3ddd5da9448.jpg",
    "images": [
@@ -11422,7 +12169,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220621/12840/100153/large/552c23d32246956cb6ea31fb5910229f.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220621/12840/100154/large/69e306177b569fe906a050536ae950e8.jpg"
    ],
-   "fetched": "2026-12-21T15:32:28.660310+00:00"
+   "fetched": "2026-12-22T15:21:18.387073+00:00"
   },
   "10434": {
    "ok": true,
@@ -11437,6 +12184,7 @@
    "price": 5200,
    "height": "약 60mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-07-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220526/12749/99235/large/681dd2fcb5cfce2517501966c87cff29.jpg",
    "images": [
@@ -11448,7 +12196,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220526/12749/99240/large/8309f15e85305a533e6122dacd0b7bee.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220526/12749/99266/large/0cce1a5592d7be2a93411fea784285ed.jpg"
    ],
-   "fetched": "2026-12-21T15:32:34.217487+00:00"
+   "fetched": "2026-12-22T15:21:24.227062+00:00"
   },
   "10349": {
    "ok": false,
@@ -11484,6 +12232,7 @@
    "price": 22000,
    "height": "약 220mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-06-01",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220412/12565/97462/large/9627c031fdef4fa06fecd1cabf76fa35.jpg",
    "images": [
@@ -11494,7 +12243,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220412/12565/97466/large/dcd60d373f17d821f0f73f17e32cc311.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220412/12565/97467/large/e9865ce4b07f7f2963ec8792fdf158a6.jpg"
    ],
-   "fetched": "2026-12-21T15:32:58.986211+00:00"
+   "fetched": "2026-12-22T15:21:30.013011+00:00"
   },
   "10214": {
    "ok": false,
@@ -11536,7 +12285,17 @@
    "paint": "",
    "price": 6300,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2022-09",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-05-11",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220308/12448/96617/large/52a5111a77cc36a1c4acb798b292358d.jpg",
    "images": [
@@ -11549,7 +12308,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220308/12448/96623/large/87bc1b1008cc6486d8a4330c2c89a9b0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220308/12448/96624/large/4cdc0939bf6cab596ede84bae2c6454f.jpg"
    ],
-   "fetched": "2026-12-21T15:33:29.808634+00:00"
+   "fetched": "2026-12-22T15:21:36.013412+00:00"
   },
   "9995": {
    "ok": true,
@@ -11563,7 +12322,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2022-10",
+     "최초"
+    ],
+    [
+     "2026-01",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-03-30",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220202/12307/95038/large/b39b8008aad5f532fbe3c070a99443fb.jpg",
    "images": [
@@ -11577,7 +12346,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220202/12307/95045/large/f90e1d6fe7681a4a206326bb3d331dfb.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20220202/12307/95047/large/3ac1f6980e30e3e4e460bb1cdd36ef1b.jpg"
    ],
-   "fetched": "2026-12-21T15:33:35.724848+00:00"
+   "fetched": "2026-12-22T15:21:42.491597+00:00"
   },
   "9934": {
    "ok": false,
@@ -11619,7 +12388,17 @@
    "paint": "Ichiro Ayabe",
    "price": 31800,
    "height": "약 245mm",
-   "releases": [],
+   "releases": [
+    [
+     "2023-01",
+     "최초"
+    ],
+    [
+     "2027-10",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-01-05",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9696/25d7753f7299e9082706d37c1506a4f7.jpg",
    "images": [
@@ -11636,7 +12415,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9696/5c6bbc32b32601b9a4dd936a285bbc52.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9696/3c629e78f1eef82ee69c296fcc6a4f12.jpg"
    ],
-   "fetched": "2026-12-21T15:34:11.086675+00:00"
+   "fetched": "2026-12-22T15:21:49.071101+00:00"
   },
   "9667": {
    "ok": true,
@@ -11650,7 +12429,17 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2022-06",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-01-26",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9667/a935460c0ef5fc0955bc064b7682f869.jpg",
    "images": [
@@ -11662,7 +12451,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9667/5daeb13f22bb585c736193c8f77e5962.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9667/03a77ef6cb787e86227dcb02c4dbdfb0.jpg"
    ],
-   "fetched": "2026-12-21T15:34:17.089651+00:00"
+   "fetched": "2026-12-22T15:21:55.745834+00:00"
   },
   "9571": {
    "ok": false,
@@ -11690,7 +12479,17 @@
    "paint": "",
    "price": 6900,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2022-05",
+     "최초"
+    ],
+    [
+     "2027-06",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2022-05-24",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210826/11712/89223/large/d56c930e4dcc2999e48d9fdd31954419.jpg",
    "images": [
@@ -11701,7 +12500,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210826/11712/89227/large/dbc74bd32c5a502bc01ff265f7d7f68f.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210826/11712/89228/large/b8dd3805289ee9c802053799496f78a0.jpg"
    ],
-   "fetched": "2026-12-21T15:34:36.300811+00:00"
+   "fetched": "2026-12-22T15:22:01.595848+00:00"
   },
   "9245": {
    "ok": false,
@@ -11730,6 +12529,7 @@
    "price": 52000,
    "height": "약 530mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-10-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210719/11509/87357/large/5358884922e5de007717c74fc6d3c0fb.jpg",
    "images": [
@@ -11740,7 +12540,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210719/11509/87361/large/9d7a35e96e126f80334ad80b6bff44db.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210719/11509/87362/large/a002cd150aa6a94e9bbecc964fffe95a.jpg"
    ],
-   "fetched": "2026-12-21T15:34:54.843433+00:00"
+   "fetched": "2026-12-22T15:22:07.728236+00:00"
   },
   "9147": {
    "ok": false,
@@ -11762,6 +12562,7 @@
    "price": 10800,
    "height": "약 170mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-08-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210702/11446/86809/large/a397b6cb8c5c1ee128590f7f6ab597d3.jpg",
    "images": [
@@ -11776,7 +12577,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210702/11446/86817/large/4db1a22b2622f8aee9c6d13d2c24f392.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210702/11446/86818/large/ff7edd8b542fb940a8224e93b871e541.jpg"
    ],
-   "fetched": "2026-12-21T15:35:06.138191+00:00"
+   "fetched": "2026-12-22T15:22:13.891094+00:00"
   },
   "9008": {
    "ok": true,
@@ -11791,6 +12592,7 @@
    "price": 6200,
    "height": "약 100mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-08-18",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210604/11314/85563/large/ef9b64912334e2baa94789ddbf0e675e.jpg",
    "images": [
@@ -11800,7 +12602,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210604/11314/85566/large/8c5dc946d36450c84f126e3213cf47d7.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210604/11314/85567/large/22f866740a79127e175042db3ef47d99.jpg"
    ],
-   "fetched": "2026-12-21T15:35:11.877495+00:00"
+   "fetched": "2026-12-22T15:22:20.104149+00:00"
   },
   "8993": {
    "ok": false,
@@ -11850,6 +12652,7 @@
    "price": 12800,
    "height": "약 150mm",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-05-19",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210318/10941/82327/large/529755a96e905bbc434c56c0ae18d9b3.jpg",
    "images": [
@@ -11863,7 +12666,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210318/10941/82334/large/3ee30fbeb0315a2a47d00f652c944094.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210318/10941/82335/large/72af81393ef03c79122e1bb9f38f4182.jpg"
    ],
-   "fetched": "2026-12-21T15:35:48.411112+00:00"
+   "fetched": "2026-12-22T15:22:26.371463+00:00"
   },
   "8506": {
    "ok": true,
@@ -11878,12 +12681,13 @@
    "price": 660,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-04-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210215/10812/81109/large/334823e4503d04935b4b0a8a6ef6e947.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210215/10812/81109/large/334823e4503d04935b4b0a8a6ef6e947.jpg"
    ],
-   "fetched": "2026-12-21T15:35:54.333885+00:00"
+   "fetched": "2026-12-22T15:22:32.422987+00:00"
   },
   "8505": {
    "ok": true,
@@ -11898,12 +12702,13 @@
    "price": 660,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-04-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210215/10811/81106/large/9bc0dea643e181a7e5a3d0a178d9adb2.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210215/10811/81106/large/9bc0dea643e181a7e5a3d0a178d9adb2.jpg"
    ],
-   "fetched": "2026-12-21T15:36:00.176855+00:00"
+   "fetched": "2026-12-22T15:22:38.493017+00:00"
   },
   "8504": {
    "ok": true,
@@ -11918,12 +12723,13 @@
    "price": 660,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-04-07",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210215/10810/81103/large/54d4c6fc026b1c3ba552b349d82075cd.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210215/10810/81103/large/54d4c6fc026b1c3ba552b349d82075cd.jpg"
    ],
-   "fetched": "2026-12-21T15:36:06.133529+00:00"
+   "fetched": "2026-12-22T15:22:44.792926+00:00"
   },
   "8454": {
    "ok": false,
@@ -11965,7 +12771,17 @@
    "paint": "",
    "price": 6300,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2021-07",
+     "최초"
+    ],
+    [
+     "2026-09",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/8185/a1d275bcabab3d9a6b75a4ab0ee2c5ab.jpg",
    "images": [
@@ -11979,7 +12795,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/8185/d955ba2f6e8328155baa1c4de1bfa7c9.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/8185/b096ed9e1facf0d467e96bbf47423ba2.jpg"
    ],
-   "fetched": "2026-12-21T15:36:36.270223+00:00"
+   "fetched": "2026-12-22T15:22:51.075281+00:00"
   },
   "8107": {
    "ok": true,
@@ -11993,7 +12809,17 @@
    "paint": "",
    "price": 6500,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2021-05",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/8107/b0d4397f32725619336cf68501d2fec1.jpg",
    "images": [
@@ -12006,7 +12832,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/8107/f5a3003be669717e96ca4481b3b1af3b.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/8107/a92a8b569c02b2365efd820d2df96ac7.jpg"
    ],
-   "fetched": "2026-12-21T15:36:42.117589+00:00"
+   "fetched": "2026-12-22T15:22:57.697485+00:00"
   },
   "8065": {
    "ok": false,
@@ -12027,7 +12853,17 @@
    "paint": "",
    "price": 6200,
    "height": "약 100mm",
-   "releases": [],
+   "releases": [
+    [
+     "2021-09",
+     "최초"
+    ],
+    [
+     "2026-07",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-22",
    "deadline": "2021-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/7867/9f58a0dd920686788d45900b46b56530.jpg",
    "images": [
@@ -12039,7 +12875,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/7867/914a256aa7ffa3743d14658f5722ccae.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/7867/d7b4cd7f11fae8ddc911078549e3b564.jpg"
    ],
-   "fetched": "2026-12-21T15:36:54.738138+00:00"
+   "fetched": "2026-12-22T15:23:04.621387+00:00"
   },
   "7843": {
    "ok": true,
@@ -12054,12 +12890,13 @@
    "price": 660,
    "height": "",
    "releases": [],
+   "rel_checked": "2026-12-22",
    "deadline": "2020-11-25",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20200929/10149/75078/large/1288f0f5dceb1fd71f1346ad514fbccb.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20200929/10149/75078/large/1288f0f5dceb1fd71f1346ad514fbccb.jpg"
    ],
-   "fetched": "2026-12-21T15:37:00.448086+00:00"
+   "fetched": "2026-12-22T15:23:10.728902+00:00"
   },
   "7842": {
    "ok": true,
@@ -12376,11 +13213,25 @@
    "fetched": 252,
    "frontier": 156,
    "ok": 263
+  },
+  {
+   "at": "2026-12-22T15:23:14.729258+00:00",
+   "known": 206,
+   "fetched": 260,
+   "frontier": 163,
+   "ok": 261
   }
  ],
  "frontier": [
   "1147075",
   "1146562",
+  "1145278",
+  "1145277",
+  "1145276",
+  "1145275",
+  "1144513",
+  "1143949",
+  "1143943",
   "1143768",
   "1142655",
   "1142654",
