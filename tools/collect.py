@@ -104,8 +104,33 @@ def field(t, label):
     return m.group(1).strip(' -') if m else ''
 
 
-def releases(t):
+def js_release(h):
+    """상품 페이지 스크립트의 releaseDate 값과 구 사이트 사양(legacySpecs)에서 발매월을 읽는다"""
     out = []
+    m = re.search(r'const releaseDate = "([^"]*)"', h)
+    vals = [m.group(1)] if m and m.group(1).strip() else []
+    lm = re.search(r'const legacySpecs = (\[.*?\]);', h, re.S)
+    if lm:
+        try:
+            for sp in json.loads(lm.group(1)):
+                txt = json.dumps(sp, ensure_ascii=False)
+                if re.search(r'release|発売', txt, re.I):
+                    vals.append(txt)
+        except Exception:
+            pass
+    for v in vals:
+        v = v.encode().decode('unicode_escape', 'ignore') if '\\u' in v else v
+        for a, b in re.findall(r'(\d{4})[/.\-年]\s*(\d{1,2})', v):
+            if 1990 < int(a) < 2100 and 1 <= int(b) <= 12:
+                out.append([f'{a}-{int(b):02d}', '최초'])
+        for b, a in re.findall(r'\b(\d{1,2})/(\d{4})\b', v):
+            if 1990 < int(a) < 2100 and 1 <= int(b) <= 12:
+                out.append([f'{a}-{int(b):02d}', '최초'])
+    return out
+
+
+def releases(t, h=''):
+    out = js_release(h) if h else []
     for m in re.finditer(r'(?:(\(Rerelease\))[^\n]*?)?Release Date:\s*(\d{2})/(\d{4})', t):
         out.append([f'{m.group(3)}-{m.group(2)}', '재판' if m.group(1) else '최초'])
     if not out:
@@ -211,7 +236,7 @@ def parse(pid, url, h):
     return {
         'ok': bool(name), 'url': url.split('?')[0], 'name': name, 'type': typ, 'line': line,
         'series': field(t, 'Series'), 'maker': brand, 'sculptor': field(t, 'Sculptor'), 'paint': field(t, 'Paintwork'),
-        'price': price, 'height': f'약 {hm.group(1)}mm' if hm else '', 'releases': releases(t),
+        'price': price, 'height': f'약 {hm.group(1)}mm' if hm else '', 'releases': releases(t, h), 'rel_checked': datetime.now().strftime('%Y-%m-%d'),
         'deadline': dd.group(1) if dd else '', 'image': img, 'images': imgs,
     }
 
@@ -271,6 +296,8 @@ def main():
     need = [f'{SITE}/en/product/{k}' for k, v in st['items'].items() if (v.get('ok') or k in cur_ids) and 'images' not in v]
     need += [f'{SITE}/en/product/{k}' for k in cur_ids if k not in st['items']]
     need = list(dict.fromkeys(need))
+    norel = [f'{SITE}/en/product/{k}' for k, v in sorted(st['items'].items(), key=lambda kv: kv[1].get('fetched', '')) if v.get('ok') and not v.get('releases') and not v.get('rel_checked')]
+    need += [u for u in norel if u not in need]
     todo = [u for u in todo if u not in need]
     plan = need[:MAX_PAGES] + todo[:max(0, MAX_PAGES - len(need))] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
     os.makedirs(PROBE, exist_ok=True)
