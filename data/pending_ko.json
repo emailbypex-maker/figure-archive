@@ -1,1 +1,762 @@
-{}
+{
+ "10118": {
+  "name": "Rerelease [Hatsune Miku with SOLWA]",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "1136141": {
+  "name": "Formidable (μ Equipment)",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "1136272": {
+  "name": "Rixia Mao",
+  "series": "The Legend of Heroes: Trails Beyond the Horizon",
+  "type": "scale"
+ },
+ "1136276": {
+  "name": "Aru (Dress)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1136277": {
+  "name": "Shiroko*Terror",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1136355": {
+  "name": "Chisato Nishikigi: Key Visual Ver.",
+  "series": "Lycoris Recoil",
+  "type": "scale"
+ },
+ "1136356": {
+  "name": "Takina Inoue: Key Visual Ver.",
+  "series": "Lycoris Recoil",
+  "type": "scale"
+ },
+ "1136366": {
+  "name": "Yuuka (Track)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1136606": {
+  "name": "Albedo",
+  "series": "OVERLORD",
+  "type": "scale"
+ },
+ "1136663": {
+  "name": "Junko Enoshima: 15th Anniversary Ver.",
+  "series": "Danganronpa Series",
+  "type": "scale"
+ },
+ "1136664": {
+  "name": "OMGkawaiiAngel: Anniversary Party Ver.",
+  "series": "NEEDY STREAMER OVERLOAD",
+  "type": "scale"
+ },
+ "1136934": {
+  "name": "Shiro: Sailor-Style Swimsuit Ver.",
+  "series": "No Game No Life",
+  "type": "scale"
+ },
+ "1136996": {
+  "name": "Nina Iseri: Truancy Ver.",
+  "series": "GIRLS BAND CRY",
+  "type": "scale"
+ },
+ "1136998": {
+  "name": "Scarlet: Black Shadow",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1137000": {
+  "name": "Racing Miku 2025 Ver.",
+  "series": "Hatsune Miku GT Project",
+  "type": "scale"
+ },
+ "1137048": {
+  "name": "Hatsune Miku JAPAN LIVE TOUR 2025 ~BLOOMING~",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "1137151": {
+  "name": "Saki Ayase",
+  "series": "Days with My Step Sister",
+  "type": "scale"
+ },
+ "1137291": {
+  "name": "Magician's Valkyria / Yu-Gi-Oh! Card Game Monster Figure Collection",
+  "series": "Yu-Gi-Oh! Official Card Game",
+  "type": "scale"
+ },
+ "1137340": {
+  "name": "Hitagi Senjyogahara Remaster Project",
+  "series": "Monogatari Series",
+  "type": "scale"
+ },
+ "1137659": {
+  "name": "Lila Decyrus",
+  "series": "Atelier Ryza: Ever Darkness & the Secret Hideout",
+  "type": "scale"
+ },
+ "1137891": {
+  "name": "Rerelease [Cheval Grand]",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1137909": {
+  "name": "Second Preorder Period [KILL la KILL 1/7 Scale Figure]",
+  "series": "KILL la KILL",
+  "type": "scale"
+ },
+ "1137946": {
+  "name": "Mari (Pop Idol)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1138065": {
+  "name": "Chuya Nakahara: Yukata Ver.",
+  "series": "Bungo Stray Dogs",
+  "type": "scale"
+ },
+ "1138074": {
+  "name": "Sakurako",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1138196": {
+  "name": "Rem: Breather in the Garden Ver.",
+  "series": "Re:ZERO -Starting Life in Another World",
+  "type": "scale"
+ },
+ "1138197": {
+  "name": "Alisa Mikhailovna Kujou",
+  "series": "Alya Sometimes Hides Her Feelings in Russian",
+  "type": "scale"
+ },
+ "1138205": {
+  "name": "P3D Protagonist",
+  "series": "Persona3: Dancing in Moonlight",
+  "type": "scale"
+ },
+ "1138206": {
+  "name": "P5D Protagonist",
+  "series": "Persona5: Dancing in Starlight",
+  "type": "scale"
+ },
+ "1138208": {
+  "name": "Red Hood - Nonsense Red",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1138209": {
+  "name": "D: Killer Wife - Secret Party Cleaner",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1138322": {
+  "name": "Hiro Shinosawa The thing I'm not good at Ver.",
+  "series": "THE IDOLM@STER Gakuen",
+  "type": "scale"
+ },
+ "1138453": {
+  "name": "Echidna Roswaal Manor Maid Outfit Ver.",
+  "series": "Re:ZERO -Starting Life in Another World",
+  "type": "scale"
+ },
+ "1138473": {
+  "name": "Pepe: Nuit of the Nightsky Ver.",
+  "series": "Arknights",
+  "type": "scale"
+ },
+ "1138552": {
+  "name": "Anna Yanami: Swimsuit Ver.",
+  "series": "Makeine: Too Many Losing Heroines!",
+  "type": "scale"
+ },
+ "1138584": {
+  "name": "Hatsune Miku: Han Gong Qiu Yue Ver.",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "1138595": {
+  "name": "Nendoroid OMGkawaiiAngel: Outing Ver.",
+  "series": "NEEDY STREAMER OVERLOAD",
+  "type": "nendo"
+ },
+ "1138632": {
+  "name": "figma OMGkawaiiAngel",
+  "series": "NEEDY STREAMER OVERLOAD",
+  "type": "figma"
+ },
+ "1138732": {
+  "name": "A2",
+  "series": "NieR:Automata Ver1.1a",
+  "type": "scale"
+ },
+ "1138803": {
+  "name": "Fancy",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "1138804": {
+  "name": "Cinderella - Glass Princess",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1138984": {
+  "name": "Helm - Chandelier",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1139128": {
+  "name": "Chisato Nishikigi: Oversized Sweatshirt Ver.",
+  "series": "Lycoris Recoil",
+  "type": "scale"
+ },
+ "1139129": {
+  "name": "Takina Inoue: Oversized Sweatshirt Ver.",
+  "series": "Lycoris Recoil",
+  "type": "scale"
+ },
+ "1139254": {
+  "name": "Bismarck: Unpacked Surprise Ver.",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "1139308": {
+  "name": "Saori",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1139390": {
+  "name": "Snow Miku: Yukiiro Pop Ver.",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "1139462": {
+  "name": "Lancer/Mélusine",
+  "series": "Fate/Grand Order",
+  "type": "scale"
+ },
+ "1139584": {
+  "name": "Saber/Okita Souji: Final Ascension Ver.",
+  "series": "Fate/Grand Order",
+  "type": "scale"
+ },
+ "1139585": {
+  "name": "Hanako (Swimsuit): Memorial Lobby Ver.",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1139586": {
+  "name": "Yuuka (Pajamas)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1139587": {
+  "name": "Hoshino (Armed)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1139588": {
+  "name": "Asuka Shikinami Langley",
+  "series": "Rebuild of Evangelion",
+  "type": "scale"
+ },
+ "1139589": {
+  "name": "Rei Ayanami",
+  "series": "Rebuild of Evangelion",
+  "type": "scale"
+ },
+ "1139625": {
+  "name": "G.S. Collection Hatsune Miku: Cheerleading Ver.",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "1139934": {
+  "name": "DR.",
+  "series": "Flower Imitation",
+  "type": "scale"
+ },
+ "1140103": {
+  "name": "figma Rikka Takarada: GRIDMAN UNIVERSE ver.",
+  "series": "GRIDMAN UNIVERSE",
+  "type": "figma"
+ },
+ "1140104": {
+  "name": "figma Akane Shinjo (New Order)",
+  "series": "GRIDMAN UNIVERSE",
+  "type": "figma"
+ },
+ "1140234": {
+  "name": "Atago: Full Moon's Feral Wolf Ver.",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "1140267": {
+  "name": "Belfast: Blissful Service Ver.",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "1140358": {
+  "name": "Motoko Kusanagi",
+  "series": "Ghost in the Shell (Manga Edition)",
+  "type": "scale"
+ },
+ "1140434": {
+  "name": "Eli Ayase LoveLive!Days 5th Anniversary ver.",
+  "series": "LoveLive!",
+  "type": "scale"
+ },
+ "1140740": {
+  "name": "Nice Nature (2nd Preorder Period)",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1140968": {
+  "name": "Rupee: Winter Shopper",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1140970": {
+  "name": "Kanna (Swimsuit)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1141379": {
+  "name": "Katsuki Bakugo: Metallic Ver.",
+  "series": "My Hero Academia",
+  "type": "scale"
+ },
+ "1141390": {
+  "name": "Tamamo Cross",
+  "series": "Umamusume: Cinderella Gray",
+  "type": "scale"
+ },
+ "1141407": {
+  "name": "Nendoroid Chocola: Nekopara Sekai Connect Ver.",
+  "series": "Nekopara Sekai Connect",
+  "type": "nendo"
+ },
+ "1141408": {
+  "name": "Nendoroid Vanilla: Nekopara Sekai Connect Ver.",
+  "series": "Nekopara Sekai Connect",
+  "type": "nendo"
+ },
+ "1141436": {
+  "name": "Firefly",
+  "series": "Honkai: Star Rail",
+  "type": "scale"
+ },
+ "1141677": {
+  "name": "Makiatto: Ballroom Interlude Ver.",
+  "series": "Girls' Frontline 2: Exilium",
+  "type": "scale"
+ },
+ "1141716": {
+  "name": "Rikka Takarada & Akane Shinjo feat. toridamono",
+  "series": "SSSS.GRIDMAN",
+  "type": "scale"
+ },
+ "1141758": {
+  "name": "Too Many Losing Heroines! Anna Yanami School Swimsuit Ver. 1/7 Scale Figure",
+  "series": "Makeine: Too Many Losing Heroines!",
+  "type": "scale"
+ },
+ "1141787": {
+  "name": "Asuna (School): Memorial Lobby Ver.",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1142119": {
+  "name": "Hiyori (Swimsuit): Memorial Lobby Ver.",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1142186": {
+  "name": "Obey Your Master",
+  "series": "Umamusume: Cinderella Gray",
+  "type": "scale"
+ },
+ "1142197": {
+  "name": "Guam: Stage-Setting Charmer",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "1142281": {
+  "name": "Fate/Grand Order Beast / Ereshkigal 1/7 scale figure (1st Ascension)",
+  "series": "Fate/Grand Order",
+  "type": "scale"
+ },
+ "1142283": {
+  "name": "Sui Usami",
+  "series": "A Misanthrope Teaches a Class for Demi-Humans",
+  "type": "scale"
+ },
+ "1142446": {
+  "name": "Neru (School)",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1142504": {
+  "name": "OMGkawaiiAngel: Switch Ver.",
+  "series": "NEEDY STREAMER OVERLOAD",
+  "type": "scale"
+ },
+ "1142628": {
+  "name": "Mayano Top Gun [Rockin'☆MewMeow] Ver. 1/7 Scale Figure",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1142812": {
+  "name": "3rd Preorder Period [SSR FIGURE THE IDOLM@STER SHINY COLORS × Mahjong Soul Toru Asakura Effortless Work Ver. 1/7 Scale Figure]",
+  "series": "THE IDOLM@STER SHINY COLORS x Mahjong Soul",
+  "type": "scale"
+ },
+ "1142813": {
+  "name": "Dantsu Flame",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1142862": {
+  "name": "Yumia Liessfeldt: Riverside Splash Ver.",
+  "series": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+  "type": "scale"
+ },
+ "1142863": {
+  "name": "Teoritta",
+  "series": "Sentenced to Be a Hero",
+  "type": "scale"
+ },
+ "1142864": {
+  "name": "Yuki",
+  "series": "Playing Death Games to Put Food on the Table",
+  "type": "scale"
+ },
+ "1142865": {
+  "name": "Universal Body Nemophila",
+  "series": "Isekaijoucho",
+  "type": "scale"
+ },
+ "1143674": {
+  "name": "Chisato Nishikigi/Takina Inoue: Key Visual Ver.",
+  "series": "Lycoris Recoil",
+  "type": "scale"
+ },
+ "1143819": {
+  "name": "Rosalinde",
+  "series": "Unicorn Overlord",
+  "type": "scale"
+ },
+ "1143895": {
+  "name": "Gran Alegria",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1143943": {
+  "name": "Nendoroid Velvet",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "nendo"
+ },
+ "1144116": {
+  "name": "Ch'en the Dawnstreak: Elite 2 Ver.",
+  "series": "Arknights",
+  "type": "scale"
+ },
+ "1144133": {
+  "name": "Ame: Candy Ver.",
+  "series": "NEEDY STREAMER OVERLOAD",
+  "type": "scale"
+ },
+ "1144164": {
+  "name": "Haruhi Suzumiya Anime Series 20th Anniversary Ver.",
+  "series": "The Melancholy of Haruhi Suzumiya",
+  "type": "scale"
+ },
+ "1144165": {
+  "name": "Aki Jougamine",
+  "series": "Scum of the Brave",
+  "type": "scale"
+ },
+ "1144349": {
+  "name": "G.S. Collection Racing Miku: 2026 Ver.",
+  "series": "Hatsune Miku GT Project",
+  "type": "scale"
+ },
+ "1144367": {
+  "name": "Lycoris Recoil Chisato Nishikigi & Takina Inoue Spring Ver. Non-Scale Figure",
+  "series": "Lycoris Recoil",
+  "type": "scale"
+ },
+ "1144513": {
+  "name": "G.S. Collection Shiroko: Blue Archive Music ♪ 3D Live Ver.",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1144580": {
+  "name": "Melterna Girl: Metako",
+  "series": "Neko Metal Original Character",
+  "type": "scale"
+ },
+ "1144704": {
+  "name": "Kozue Otomune LoveLive!Days 5th Anniversary Ver.",
+  "series": "LoveLive! Hasunosora Girls' High School Idol Club",
+  "type": "scale"
+ },
+ "1144954": {
+  "name": "Atelier Ryza 3: Alchemist of the End & the Secret Key Ryza (Reisalin Stout)",
+  "series": "Atelier Ryza 3: Alchemist of the End & the Secret Key",
+  "type": "scale"
+ },
+ "1144969": {
+  "name": "Dia Kurosawa LoveLive!Days 5th Anniversary ver.",
+  "series": "LoveLive! Sunshine!",
+  "type": "scale"
+ },
+ "1144971": {
+  "name": "Umi Asanagi",
+  "series": "I Made Friends with the Second Prettiest Girl in My Class",
+  "type": "scale"
+ },
+ "1144975": {
+  "name": "Maki Nishikino Bokutachi wa Hitotsu no Hikari ver.",
+  "series": "LoveLive!",
+  "type": "scale"
+ },
+ "1144977": {
+  "name": "Rin Hoshizora Bokutachi wa Hitotsu no Hikari ver.",
+  "series": "LoveLive!",
+  "type": "scale"
+ },
+ "1144979": {
+  "name": "Hanayo Koizumi Bokutachi wa Hitotsu no Hikari ver.",
+  "series": "LoveLive!",
+  "type": "scale"
+ },
+ "1145037": {
+  "name": "Copano Rickey Signature Racewear Ver. 1/7 Scale Figure",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1145510": {
+  "name": "Omaru Polka 1/7 Scale Figure",
+  "series": "hololive production",
+  "type": "scale"
+ },
+ "1145631": {
+  "name": "Haruhi Suzumiya \"KONOSUBA -God's blessing on this wonderful world!\" Megumin collaboration ver. Illustration by Noizi Ito",
+  "series": "Haruhi Suzumiya Series/KONOSUBA -God's blessing on this wonderful world!",
+  "type": "scale"
+ },
+ "1145636": {
+  "name": "Date A Live Fantasia 30th Anniversary Project: Tohka Yatogami - Astral Dress Ver. (Renewal Package Edition)",
+  "series": "Date A Live",
+  "type": "scale"
+ },
+ "1145757": {
+  "name": "Demon Slayer: Kimetsu no Yaiba Shinobu Kocho & Doma NON Scale Figure",
+  "series": "Demon Slayer: Kimetsu no Yaiba",
+  "type": "scale"
+ },
+ "1145952": {
+  "name": "Bready 1/7 Scale Figure",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "1145953": {
+  "name": "Saori (Dress) 1/7 Scale Figure",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "1145954": {
+  "name": "Mejiro McQueen [Bring 'Em Home, Please!] Ver. 1/7 Scale Figure",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "1146888": {
+  "name": "SSR FIGURE THE IDOLM@STER SHINY COLORS × Mahjong Soul Madoka Higuchi Effortless Work Ver. 1/7 Scale Figure",
+  "series": "THE IDOLM@STER SHINY COLORS x Mahjong Soul",
+  "type": "scale"
+ },
+ "1147662": {
+  "name": "PA-15 Larkspur's Allure: Heavy Damage Ver.",
+  "series": "Girls' Frontline",
+  "type": "scale"
+ },
+ "1147663": {
+  "name": "[My Beloved Scenery] Silence Suzuka",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "11844": {
+  "name": "Rerelease [Racing Miku 2021: Private Ver.]",
+  "series": "Hatsune Miku GT Project",
+  "type": "scale"
+ },
+ "12539": {
+  "name": "Rerelease [Hitori Gotoh]",
+  "series": "Bocchi the Rock!",
+  "type": "scale"
+ },
+ "12708": {
+  "name": "Rerelease [Surtr: Liberté//Échec VER.]",
+  "series": "Arknights",
+  "type": "scale"
+ },
+ "12790": {
+  "name": "Rerelease [Aris (Maid)]",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "2011": {
+  "name": "Rerelease [Kyoko Kirigiri]",
+  "series": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation",
+  "type": "scale"
+ },
+ "36011": {
+  "name": "Foreigner/Yang Gui-fei: Celebration Portrait Ver.",
+  "series": "Fate/Grand Order",
+  "type": "scale"
+ },
+ "36209": {
+  "name": "Rerelease [Hina (Swimsuit)]",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "52705": {
+  "name": "Wu Xie & Zhang Qiling: Xinxue Jiumeng Ver.",
+  "series": "TIME RAIDERS",
+  "type": "scale"
+ },
+ "55843": {
+  "name": "Rerelease [Rei Ayanami [VOYAGE END] 1/7scale figure]",
+  "series": "Rebuild of Evangelion",
+  "type": "scale"
+ },
+ "60291": {
+  "name": "Hatsune Miku: Shooting Star a la Mode Ver.",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "60292": {
+  "name": "Vivlos",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "60708": {
+  "name": "Oguri Cap",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "60709": {
+  "name": "Tamamo Cross",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "60715": {
+  "name": "Ruri Hoshino",
+  "series": "Martian Successor Nadesico: The Motion Picture - Prince of Darkness",
+  "type": "scale"
+ },
+ "60716": {
+  "name": "Akane Shinjo feat. toridamono",
+  "series": "SSSS.GRIDMAN",
+  "type": "scale"
+ },
+ "60717": {
+  "name": "Rikka Takarada feat. toridamono",
+  "series": "SSSS.GRIDMAN",
+  "type": "scale"
+ },
+ "60807": {
+  "name": "Kumano: Fancy Waves Ver.",
+  "series": "Azur Lane",
+  "type": "scale"
+ },
+ "60847": {
+  "name": "Hatsune Miku: 100th Adventure Ver.",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "60848": {
+  "name": "Angela Balzac: 10th Anniversary Ver.",
+  "series": "RAKUEN TSUIHO -Expelled from Paradise",
+  "type": "scale"
+ },
+ "60966": {
+  "name": "Nendoroid Marulk",
+  "series": "Made in Abyss: The Golden City of the Scorching Sun",
+  "type": "nendo"
+ },
+ "61097": {
+  "name": "Nanachi: New Outfit Ver.",
+  "series": "Made in Abyss: The Golden City of the Scorching Sun",
+  "type": "scale"
+ },
+ "61219": {
+  "name": "Rerelease [Iroha Kazama 1/7 Scale Figure]",
+  "series": "hololive production",
+  "type": "scale"
+ },
+ "61313": {
+  "name": "Snow Miku x Kuromi",
+  "series": "Character Vocal Series 01: Hatsune Miku",
+  "type": "scale"
+ },
+ "61333": {
+  "name": "DP-12: Morning Fable Heavy Damage Ver.",
+  "series": "Girls' Frontline",
+  "type": "scale"
+ },
+ "61344": {
+  "name": "Rerelease [Symboli Rudolf: Signature Racewear  Ver. 1/7 scale figure]",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "61539": {
+  "name": "RONIN",
+  "series": "FALSLANDER",
+  "type": "scale"
+ },
+ "61568": {
+  "name": "Ai, Aqua & Ruby - Mother and Children",
+  "series": "【OSHI NO KO】",
+  "type": "scale"
+ },
+ "61838": {
+  "name": "2B (YoRHa No.2 Type B)",
+  "series": "NieR:Automata Ver1.1a",
+  "type": "scale"
+ },
+ "61955": {
+  "name": "Maiden",
+  "series": "GODDESS OF VICTORY: NIKKE",
+  "type": "scale"
+ },
+ "62018": {
+  "name": "Neru: Call Sign Double O",
+  "series": "Blue Archive",
+  "type": "scale"
+ },
+ "62097": {
+  "name": "Wiš'adel",
+  "series": "Arknights",
+  "type": "scale"
+ },
+ "62121": {
+  "name": "Manhattan Cafe ~Willow-Green Evening~",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "62122": {
+  "name": "Rice Shower: The Day I Dreamed Of",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ },
+ "62210": {
+  "name": "Rerelease [Admire Vega]",
+  "series": "Umamusume: Pretty Derby",
+  "type": "scale"
+ }
+}
