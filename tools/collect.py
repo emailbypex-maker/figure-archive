@@ -259,6 +259,7 @@ def main():
     except Exception:
         pass
     scale_ids = set(st.get('scale_hint', []))
+    pick_ids = []
     redo = [k for k, v in st['items'].items() if v.get('why') == 'maker-out-of-scope' and (v.get('maker') or '').lower() in SAFE_MAKERS]
     for k in redo:
         v = st['items'].pop(k)
@@ -269,7 +270,8 @@ def main():
     # 공식 목록에서 고른 스케일 상품(판매 중·예약)을 먼저 받는다
     try:
         pk = json.load(open(os.path.join(ROOT, 'data', 'scale_picks.json')))
-        ids = [i for k in ('in_stock', 'preorder') for i in pk.get(k, [])]
+        ids = [i for k in ('in_stock', 'preorder', 'dated') for i in pk.get(k, [])]
+        pick_ids = ids
         frontier |= set(ids)
         scale_ids |= set(ids)
         log('고른 스케일 상품', len(ids), '중 새것', len([i for i in ids if i not in st['items']]))
@@ -308,6 +310,11 @@ def main():
     norel = [f'{SITE}/en/product/{k}' for k, v in sorted(st['items'].items(), key=lambda kv: kv[1].get('fetched', '')) if v.get('ok') and not v.get('releases') and not v.get('rel_checked')]
     need += [u for u in norel if u not in need]
     todo = [u for u in todo if u not in need]
+    # 고른 스케일 상품을 가장 먼저
+    first = [f'{SITE}/en/product/{i}' for i in dict.fromkeys(pick_ids) if i not in st['items']]
+    need = [u for u in need if u not in first]
+    todo = [u for u in todo if u not in first]
+    need = first + need
     plan = need[:MAX_PAGES] + todo[:max(0, MAX_PAGES - len(need))] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
     os.makedirs(PROBE, exist_ok=True)
     n = 0
