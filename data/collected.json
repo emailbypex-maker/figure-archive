@@ -1387,14 +1387,14 @@
    "why": "out-of-scope",
    "name": "Standard Preorder [Nendoroid Hatsune Miku: Magical Mirai 2024 Ver.]",
    "cat": "nendoroid series",
-   "fetched": "2026-12-22T16:16:20.160716+00:00"
+   "fetched": "2026-12-23T09:19:23.199606+00:00"
   },
   "60342": {
    "ok": false,
    "why": "out-of-scope",
    "name": "Rerelease [figma Yuuka Hayase]",
    "cat": "max factory",
-   "fetched": "2026-12-22T16:16:26.590493+00:00"
+   "fetched": "2026-12-23T09:19:29.585650+00:00"
   },
   "45694": {
    "ok": true,
@@ -18425,6 +18425,509 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60807/qZwir30DgTRj4yLF1vMcCVX8mJ9W7YpQ.jpg"
    ],
    "fetched": "2026-12-22T16:22:06.318878+00:00"
+  },
+  "1147425": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Rindo Kobayashi: Bunny Ver. (1/3 Scale)",
+   "maker": "FREEing",
+   "fetched": "2026-12-23T09:19:35.403904+00:00"
+  },
+  "1147046": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Jibril: Bunny Ver.",
+   "maker": "Phat! Company",
+   "fetched": "2026-12-23T09:19:41.400263+00:00"
+  },
+  "1146769": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Erina Nakiri: Bunny Ver. (1/3 Scale)",
+   "maker": "FREEing",
+   "fetched": "2026-12-23T09:19:47.457171+00:00"
+  },
+  "1144737": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Articulated Base Series UBC-404: Intertwining Tentacle Parts (Long)",
+   "cat": "other figures",
+   "fetched": "2026-12-23T09:19:53.814624+00:00"
+  },
+  "1143800": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Atsushi Nakajima/Osamu Dazai/Chuya Nakahara/Ryunosuke Akutagawa:Huggy Good Smile Atsushi Nakajima",
+   "cat": "other figures",
+   "fetched": "2026-12-23T09:20:00.583942+00:00"
+  },
+  "1143315": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Xylo/Teoritta:Plushie Xylo",
+   "cat": "plushie",
+   "fetched": "2026-12-23T09:20:06.899119+00:00"
+  },
+  "1142551": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Bungo Stray Dogs Plush Pendant  Atsushi Nakajima/Osamu Dazai/Ryunosuke Akutagawa/Chuya Nakahara:Bungo Stray Dogs Plush Pendant  Atsushi Nakajima",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-23T09:20:14.028453+00:00"
+  },
+  "1142549": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Bungo Stray Dogs Quicksand Mahjong  Osamu Dazai&Fyodor D./Osamu Dazai & Chuya Nakahara/Atsushi Nakajima & Ryunosuke Akutagawa:Bungo Stray Dogs Quicksand Mahjong  Osamu Dazai&Fyodor D.",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-23T09:20:20.062912+00:00"
+  },
+  "1142548": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Bungo Stray Dogs Acrylic Shikishi Cardboard  Osamu Dazai&Fyodor D./Osamu Dazai & Chuya Nakahara/Atsushi Nakajima & Ryunosuke Akutagawa:Bungo Stray Dogs Acrylic Shikishi Cardboard  Osamu Dazai&Fyodor D.",
+   "maker": "GoodSmile Moment",
+   "fetched": "2026-12-23T09:20:26.066912+00:00"
+  },
+  "1142525": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Amiya",
+   "cat": "other figures",
+   "fetched": "2026-12-23T09:20:32.264961+00:00"
+  },
+  "1142524": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Kal'tsit",
+   "cat": "other figures",
+   "fetched": "2026-12-23T09:20:38.113543+00:00"
+  },
+  "1142523": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Ch'en",
+   "cat": "other figures",
+   "fetched": "2026-12-23T09:20:43.847217+00:00"
+  },
+  "1142522": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Doctor",
+   "cat": "other figures",
+   "fetched": "2026-12-23T09:20:49.736984+00:00"
+  },
+  "1142448": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Inori Yuzuriha Punipuni Plushie",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-23T09:20:55.700354+00:00"
+  },
+  "1141805": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Kuroneko (Ruri Goko): Shironeko Ver. Punipuni Plushie",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-23T09:21:01.632744+00:00"
+  },
+  "1141725": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Rinami Himesaki: Bunny Ver.",
+   "maker": "FREEing",
+   "fetched": "2026-12-23T09:21:07.743683+00:00"
+  },
+  "1141720": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1141720",
+   "name": "Himiko Toga",
+   "type": "scale",
+   "line": "1/4 scale",
+   "series": "My Hero Academia",
+   "maker": "Good Smile Company",
+   "sculptor": "",
+   "paint": "myu",
+   "price": 39600,
+   "height": "약 370mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2026-02-04",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/CxpgZRvdNjsnX6tDTMYcP1fyaAzB2q8k.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/CxpgZRvdNjsnX6tDTMYcP1fyaAzB2q8k.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/T7etVc0HPunWhsirXykv2Ymawx4AUfJR.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/CBNF1cL0v8skr9gTfyXiVpAqaEW6QjDm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/aXeuhTHcyg4V8SDsm3RW7qkMwYFZC5tn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/TivtudjCkUbM1g958aEmJNXDZcp36VPF.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/9g4AMyctqJe1pmF70B6H83uTXsarvzNC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/esSvnJGFcQbA06UgpjPiNzuRHZWyBVwq.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141720/9H3nxCkfPvYqZLzTUSmFXbM6KGsdrjBw.jpg"
+   ],
+   "fetched": "2026-12-23T09:21:13.602903+00:00"
+  },
+  "1141558": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Ume Hanami: Bunny Ver.",
+   "maker": "FREEing",
+   "fetched": "2026-12-23T09:21:19.578425+00:00"
+  },
+  "1141513": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1141513",
+   "name": "Alisa Mikhailovna Kujou Wedding Dress Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Alya Sometimes Hides Her Feelings in Russian",
+   "maker": "KADOKAWA",
+   "sculptor": "Uniko Enomoto",
+   "paint": "Emiko Imoto (knead)",
+   "price": 27500,
+   "height": "약 240mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2026-02-11",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/dmExMfGyCv2SDp3RWkUctAPg71Ya9FQK.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/dmExMfGyCv2SDp3RWkUctAPg71Ya9FQK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/e459mFRHyqQxr0biPUtfDdNcW2jha76L.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/WS3e8LXMFfAQEdnbgKvyjmz9NUV52CTx.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/KQSZFmncxkRs0HMWb42L5NBiEUfAv79r.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/ANWG8SHhisaju7bEFge01qcpfVL6Ur25.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/f0KSgcVW9hdFt6zm8jknpNvPuDEMUZy7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/tgSR87jm4TFGiVHDedfrc2XnQ6zauBML.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/Rz2mUjxBWCZKTSVsDE0unAcFPdvGkeaN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/S3C75q6wRt2PrfDavuQ9jMmKAc0pWybB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/7BqPSsc4U2fFaRQygrTxkYnZbE0Au5vw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/6T3ietzKdp0qk7G8chEZgLJC1Xx4VPUS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141513/mNriDPGcwWYdF4pTsCBueMjy23qtk1bQ.jpg"
+   ],
+   "fetched": "2026-12-23T09:21:25.174199+00:00"
+  },
+  "1141456": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1141456",
+   "name": "Nendoroid Holy Mami",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Puella Magi Madoka Magica: Magia Exedra",
+   "maker": "Good Smile Company",
+   "sculptor": "toytec D.T.C",
+   "paint": "",
+   "price": 8500,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/WmnKy0x78NJSVBQEpi6P9bdaLq3C5RUT.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/WmnKy0x78NJSVBQEpi6P9bdaLq3C5RUT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/GgwHDtJe3XnhvkBKyR4QLVCmUx1q6bAf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/B4Rm76M1apjVxAhDH8UYCGdtigJ2bQqE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/X2UcPB3Eezbrn5T4ZuFMajYpxACkN7iW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/nPGK9CJrcSdwLTF3Yzk2AtfNZD6ia8bB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/GxsnE0tjequ7WZdiR8TyS6hFzBQkH1Jf.jpg"
+   ],
+   "fetched": "2026-12-23T09:21:31.162032+00:00"
+  },
+  "1141378": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1141378",
+   "name": "Izuku Midoriya: Metallic Ver.",
+   "type": "scale",
+   "line": "1/4 scale",
+   "series": "My Hero Academia",
+   "maker": "Good Smile Company",
+   "sculptor": "",
+   "paint": "Matsuda Model",
+   "price": 33000,
+   "height": "약 348mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2025-12-24",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/p0EXKjLWBrDvPJuag4N5xn37S2HcAq1y.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/p0EXKjLWBrDvPJuag4N5xn37S2HcAq1y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/7B8NDwVv0mAz6rhsLMWGPp1fEeZ4U3Ht.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/nbySKUCgr6zpaufDwM9jTFm8YEcJhvBk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/vJ5crK7ZwMGAHQm3p2XsxT1N94FV8jeB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/8FJg4MbekD7WcGUaTBjY5uzCs3y26ViH.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/HktT48WzuNy9nVX3qiBwjaAhJUSEcbCf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/cyHa6ebd8mfQWERv2PU17VStknAYiqNr.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/9eaQsfB8NzdA5ZtJqjbEM3R4w2Di0LHm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/YLeH8nrbvAwSWRcztpTXEgmN1UKP6a2V.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141378/qFn0gfuTbEeXWAjZM35rGHzJUCBm2Spc.jpg"
+   ],
+   "fetched": "2026-12-23T09:21:36.881230+00:00"
+  },
+  "1141366": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Kanna Kamui: Excited to Wear a Swimsuit at Home Ver. (Purple)",
+   "maker": "Kaitendoh",
+   "fetched": "2026-12-23T09:21:42.903514+00:00"
+  },
+  "1140947": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "KADOKAWA PLASTIC MODEL SERIES 【OSHI NO KO】 Kana Arima DX Ver.",
+   "cat": "plastic models",
+   "fetched": "2026-12-23T09:21:53.694836+00:00"
+  },
+  "1140739": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140739",
+   "name": "Second Preorder Period [Belno Light]",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Umamusume: Cinderella Gray",
+   "maker": "Phat! Company",
+   "sculptor": "Yusuke Masaki",
+   "paint": "Sasakama (Fukufuku)",
+   "price": 17800,
+   "height": "약 250mm",
+   "releases": [
+    [
+     "2026-08",
+     "최초"
+    ]
+   ],
+   "rel_checked": "2026-12-23",
+   "deadline": "2025-11-19",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/8WT0D9zmFpdbKweua4LsrC7ncGSig6yY.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/8WT0D9zmFpdbKweua4LsrC7ncGSig6yY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/jJK2U87wT6xrGR0Cn9eF4WQpmtgShvYk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/9UBMxN8K0AXQHeSGZDtEvui3cTrb46L7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/gU41rs3SJ7jAZR8hNkiBQbtLyK0cmXEz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/EKYUra2ywq7iVM1PN0Fcv4jXuDTQxZz3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/afkKUpuJz1BGhm8swPXdCtVDW0TQc3eL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/TSNtBf9eC8FPhuUGMc0nbgZrR254xywd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/1N72LqQBwbfAHkzJs5Rpy6mUCg8dr0Kv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/G3EcY7NVKXJiM4xgtDd2P6kuwqCr015R.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/akJL6xgVEAzG9eFs2yQnS3TKtpMChXiU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/k17AsCPHJfnL2BrdZUEKQWumcTMgjbXR.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140739/e1hY5VfAxXEMmGQNqiBLDZa40RT2vScH.jpg"
+   ],
+   "fetched": "2026-12-23T09:21:59.582499+00:00"
+  },
+  "1140636": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Plushie Hitagi Senjyogahara/Shinobu Oshino:Plushie Hitagi Senjyogahara",
+   "cat": "plushie",
+   "fetched": "2026-12-23T09:22:05.760794+00:00"
+  },
+  "1140437": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "KADOKAWA PLASTIC MODEL SERIES Emilia DX Ver.",
+   "cat": "plastic models",
+   "fetched": "2026-12-23T09:22:11.837362+00:00"
+  },
+  "1140436": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "KADOKAWA PLASTIC MODEL SERIES Emilia",
+   "cat": "plastic models",
+   "fetched": "2026-12-23T09:22:18.091498+00:00"
+  },
+  "1140432": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140432",
+   "name": "SSR FIGURE Dark Elf Dancer: Summer Ver. 1/7 Scale Completed Figure",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Original",
+   "maker": "SSR FIGURE",
+   "sculptor": "SSR FIGURE",
+   "paint": "",
+   "price": 12900,
+   "height": "약 110mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2025-10-15",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/fQx1UVtFCpvJR3T4HMNDdnLb96AeGZSP.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/fQx1UVtFCpvJR3T4HMNDdnLb96AeGZSP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/9dGCHu7qPfZDRLeA31QraNkg4z0Jhy5T.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/3jHmLZexXdTrq52p17WJRncUMAKGshDS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/AkxDq8zj7HMdb4B9aP0utcyU31i2WYns.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/gANsTuhX0ybCmDU3qPLWJnfk62SYM4Rx.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/VXyJxi07TW9cCnjrukPzaFM8dZSptUhE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140432/JtvMQf1E8wxdGaji2TrFnm3k49WqgRzU.jpg"
+   ],
+   "fetched": "2026-12-23T09:22:23.890633+00:00"
+  },
+  "1140431": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140431",
+   "name": "SSR FIGURE Caffeine-chan: Summer Ver. 1/7 Scale Completed Figure",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Original",
+   "maker": "SSR FIGURE",
+   "sculptor": "SSR FIGURE",
+   "paint": "",
+   "price": 12900,
+   "height": "약 115mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2025-10-15",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/RKG9Szjqcm8geYi1WCMfp7U4QAbs26hr.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/RKG9Szjqcm8geYi1WCMfp7U4QAbs26hr.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/chT04kxizDKq2mGEW96yafQeJXRMFr3d.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/dHEGh4rLZsWaK9jmgbypxBYFSzcuC1fX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/w3H1zd0N7SeLAh5WpJjfvt9rbY8qsCBu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/1vk9HWBsKU4037Z62eQhbpt8VAXSGrCm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/MFbNzg8J3G5fXhsacqBrHk62pVvQ1Dje.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140431/4cW5K8BNAhYVU0DpdT3ywjQzeratfJix.jpg"
+   ],
+   "fetched": "2026-12-23T09:22:29.751056+00:00"
+  },
+  "1140430": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Cheshire Cat Mika: Swimsuit Ver.",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-23T09:22:35.943557+00:00"
+  },
+  "1140361": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "PLAMAX minimum factory MF-96 Motoko Kusanagi with Fuchikoma: Thermoptic Camouflage Ver.",
+   "cat": "max factory",
+   "fetched": "2026-12-23T09:22:42.103465+00:00"
+  },
+  "1140360": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "PLAMAX minimum factory MF-95 Batou with Fuchikoma",
+   "cat": "max factory",
+   "fetched": "2026-12-23T09:22:47.823149+00:00"
+  },
+  "1140359": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "PLAMAX minimum factory MF-94 Motoko Kusanagi with Fuchikoma",
+   "cat": "max factory",
+   "fetched": "2026-12-23T09:22:53.405040+00:00"
+  },
+  "1140320": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140320",
+   "name": "Nendoroid Hei Yanjing",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "TIME RAIDERS",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "hebi",
+   "paint": "",
+   "price": 7500,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2026-05-13",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140320/JAcvhy0QgP4bLKjntCY5DRN1ZWS2Gamw.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140320/JAcvhy0QgP4bLKjntCY5DRN1ZWS2Gamw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140320/sjvtApU5N6y3mHuKkhgFf2MBzVwQ0dac.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140320/Td01eKPLFVBYwZCj3makgNJHDsMAXrWh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140320/GP1pTqUK7mYvW6FgN9dSAcfuerQ2RJkh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140320/UA1rEYaPJjTB9yntf80uD3LbgdHivW5k.jpg"
+   ],
+   "fetched": "2026-12-23T09:22:59.246540+00:00"
+  },
+  "1140319": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140319",
+   "name": "Nendoroid Xie Yuchen",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "TIME RAIDERS",
+   "maker": "Good Smile Arts Shanghai",
+   "sculptor": "goose",
+   "paint": "",
+   "price": 7500,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2026-05-13",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140319/6LRgFq9wsMCAbhaJrWvUpPxSEXiYtNj3.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140319/6LRgFq9wsMCAbhaJrWvUpPxSEXiYtNj3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140319/NamT4HLiS6sBGEtcuRKzgQP21CYFZA5b.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140319/uMcGCQ7LqKxTwRdpXe3FjHUZiSNn89fB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140319/YkWwt2HKPBq35NTgmfCr0JGUnaiQAsyS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140319/YD025d3vraS8RFNWiHshUAKCEc1Zw6gJ.jpg"
+   ],
+   "fetched": "2026-12-23T09:23:04.947761+00:00"
+  },
+  "1140296": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140296",
+   "name": "Second Preorder Period [Oguri Cap]",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Umamusume: Cinderella Gray",
+   "maker": "Phat! Company",
+   "sculptor": "Yusuke Masaki",
+   "paint": "Tori",
+   "price": 27800,
+   "height": "약 270mm",
+   "releases": [
+    [
+     "2026-08",
+     "최초"
+    ]
+   ],
+   "rel_checked": "2026-12-23",
+   "deadline": "2025-10-22",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/dWzikF2CXERvKGygY45xUwq9Mh0cuVSb.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/dWzikF2CXERvKGygY45xUwq9Mh0cuVSb.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/ZBY1crFfxNgyG97j8AuEvVCT02mtHbXi.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/beKWgntc9rXT0iw1VkuySMYF4fmPRCUz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/DNt68TPYW7JM9G3eKB5QHfnFXyridbhu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/37GqrHvjfFEpK6PBQ4ewnAyh9XYxa2C5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/dcuW0x5UD8sMeEvNznawhpCTj3m7tQJV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/HCBkaDj8zg2qnVZehF960PyAmWxvfJYX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/hZKR6UCercidAjbfzxMsBGY89pWJ5Qgy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/Qj5RpkfzcNBsxCvPJ27WDeUqrHSZYA1d.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/B4YHNpy60JQzqcKG329imuAsghv1xdFX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/cAeb7uf52tX1REvFzx68UdsTD0rqgSW4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140296/dHGy2sRizkLPA94mvpVwqJteWU3gSrFM.jpg"
+   ],
+   "fetched": "2026-12-23T09:23:10.992773+00:00"
+  },
+  "1140111": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1140111",
+   "name": "Kurumi Tokisaki: Fantasia 30th Anniversary ver. Renewal package edition",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Date A Live",
+   "maker": "KADOKAWA",
+   "sculptor": "Matsuda Model (Fundoshi)",
+   "paint": "",
+   "price": 21780,
+   "height": "약 250mm",
+   "releases": [],
+   "rel_checked": "2026-12-23",
+   "deadline": "2025-09-10",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/TfWeBiEjzYmZ5xs83JvN6K4tCpUAhwXb.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/TfWeBiEjzYmZ5xs83JvN6K4tCpUAhwXb.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/EtQLuTPapmJ43s6i58WNRMZUc2kz9e1A.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/hszTC57ZPKibMHSNytmAdBE6p0cJGRDL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/3hiz0VjZtTLsu1bqNynW6XmGB9QUAK8P.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/J48zA9y3DTGEejch5ZF1bWUdkCqiLt2X.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/7WxfitKHe9pcJEyrdqCnDg1RGUszPMjS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140111/5xiy0eKm7XCUqhdLujp4vszYVFAMB26W.jpg"
+   ],
+   "fetched": "2026-12-23T09:23:16.786063+00:00"
   }
  },
  "runs": [
@@ -18496,47 +18999,17 @@
    "fetched": 277,
    "frontier": 366,
    "ok": 415
+  },
+  {
+   "at": "2026-12-23T09:23:20.786490+00:00",
+   "known": 624,
+   "fetched": 39,
+   "frontier": 330,
+   "ok": 426
   }
  ],
  "frontier": [
-  "1147425",
-  "1147046",
-  "1146769",
-  "1144737",
-  "1143800",
-  "1143315",
-  "1142551",
-  "1142549",
-  "1142548",
-  "1142525",
-  "1142524",
-  "1142523",
-  "1142522",
-  "1142448",
-  "1141805",
-  "1141725",
-  "1141720",
-  "1141558",
-  "1141513",
-  "1141456",
-  "1141378",
-  "1141366",
   "1141343",
-  "1140947",
-  "1140739",
-  "1140636",
-  "1140437",
-  "1140436",
-  "1140432",
-  "1140431",
-  "1140430",
-  "1140361",
-  "1140360",
-  "1140359",
-  "1140320",
-  "1140319",
-  "1140296",
-  "1140111",
   "1139985",
   "1139933",
   "1139622",
@@ -18577,6 +19050,7 @@
   "1138195",
   "1138076",
   "1138075",
+  "1138064",
   "1138061",
   "1138008",
   "1138007",
