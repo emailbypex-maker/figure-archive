@@ -68,6 +68,12 @@ def tidy(x):
     x['mks']={'굿스마일컴퍼니':'굿스마일','굿스마일 아츠 상하이':'굿스마일 상하이','굿스마일 아츠':'굿스마일 아츠'}.get(x['mk'],x['mk'])
     return x
 D=[tidy(x) for x in D]
+# 권리자 요청 처리: data/hide.json 에 적은 상품·제조사는 사진이나 페이지 전체를 내린다
+HD=json.load(open(P('data','hide.json'))) if os.path.exists(P('data','hide.json')) else {}
+D=[x for x in D if x['id'] not in HD.get('items',[])]
+for x in D:
+    if HD.get('all_photos') or x['id'] in HD.get('photos',[]) or x['mk'] in HD.get('maker_photos',[]):
+        x.pop('img',None); x.pop('g',None)
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 t=t.replace('{BASE}',cfg['base'])
@@ -126,11 +132,11 @@ for x in D:
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
     note='<p class="f">이 상품은 제조사 페이지에서 자동으로 가져온 원문 정보이며 아직 한국어로 검수되지 않았습니다.</p>' if x.get('raw') else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(x['n'])} | 피규어 기록소</title><meta name="description" content="{e(desc)}">
+<title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(x['n'])}"><meta property="og:description" content="{e(desc)}">{f'<meta property="og:image" content="{e(x["img"])}">' if x.get('img') else ''}
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
-<header class="hd"><div class="w"><a href="../index.html">← 피규어 기록소</a></div></header>
+<header class="hd"><div class="w"><a href="../index.html">← 피규어리</a></div></header>
 <main class="w g"><div><div class="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
 <div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
@@ -141,7 +147,7 @@ for x in D:
 <section class="w det" id="det"><h2>상세 사진 <small>제조사 공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div></section>' if simh else ''}
 <div class="w ads"><div class="adb">광고 자리 1 (애드센스 연결 전)</div><div class="adb">광고 자리 2 (애드센스 연결 전)</div></div>
-<footer class="w f" style="padding:24px 16px 40px">피규어 기록소 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
+<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
     open(P('p',f"{x['id']}.html"),'w').write(page)
 urls=[cfg['base']+'/']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')

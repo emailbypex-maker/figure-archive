@@ -1,4 +1,4 @@
-# 피규어 기록소
+# 피규어리
 
 피규어 발매 정보를 한국어로 정리하는 비공식 정보 사이트입니다.
 사이트 주소: https://emailbypex-maker.github.io/figure-archive/
@@ -8,6 +8,7 @@
 - `data/works.json` 원작 목록
 - `data/collected.json` 자동 수집 결과 (원문 정보)
 - `data/site.json` 사이트 주소, 환율, 연락처
+- `data/hide.json` 권리자 요청 시 사진(상품별, 제조사별, 전체)이나 상품 페이지를 내리는 목록
 - `tools/collect.py` 굿스마일컴퍼니 공식 사이트 수집 프로그램 (robots.txt 준수, 요청 간 4초, 1회 120개 상한, 사실 정보만, 이미지 파일 저장 안 함)
 - `tools/build.py` 데이터로 첫 화면, 상품별 페이지, 사이트맵을 만듦
 - `.github/workflows/collect.yml` 매일 짧게(상품 최대 40개) 자동 수집 후 사이트 갱신
