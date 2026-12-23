@@ -2,10 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<link rel="canonical" href="https://emailbypex-maker.github.io/figure-archive/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="피규어 기록소">
+<meta property="og:title" content="피규어 기록소 · 피규어 발매 일정과 국내 구매처">
+<meta property="og:description" content="스케일 피규어·넨도로이드·figma 발매 일정, 원화 예상가, 국내 구매처를 한국어로 정리했습니다.">
+<meta property="og:url" content="https://emailbypex-maker.github.io/figure-archive/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>피규어 기록소</title>
 <meta name="description" content="굿스마일컴퍼니 계열 스케일 피규어, 넨도로이드, figma의 발매 일정과 지난 발매 기록, 원화 예상가, 국내 구매처를 한국어로 정리한 피규어 정보 사이트.">
-<meta name="claude:search" content="피규어 쇼핑몰처럼 대표 이미지, 상품명, 가격을 중심으로 피규어를 둘러보는 한국어 피규어 정보 사이트. 넘겨 보는 주목 배너, 곧 발매 목록, 어두운 진열장 띠, 입고 예정 달력, 제조사 소식, 상태·라인업·원작·제조사·가격대·연도별 상세 필터와 정렬, 상품 상세 창을 갖췄다. 하비 쇼핑몰 목록 화면, 오픈마켓 상세 검색과 비슷한 형태.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -453,7 +458,7 @@ const won=y=>krw(y).toLocaleString('ko-KR')+'원';
 const isUp=x=>{const l=last(x);return !l||ym(l[0])>=cur};
 const mleft=s=>{const[y,m]=s.split('-').map(Number);return (y-now.getFullYear())*12+m-(now.getMonth()+1)};
 const st=x=>{const l=last(x);if(!l)return['unk','일정 미정'];if(ym(l[0])>=cur)return l[1]==='재판'?['re','재판 예약']:['up','예약'];return['done','발매됨']};
-const when=x=>{const l=last(x);if(!l)return '발매월 미확인';return isUp(x)?fm(l[0])+' 발매 예정':fm(x.r[0][0])+' 발매'};
+const when=x=>{const l=last(x);if(!l)return '발매월 미확인';return isUp(x)?fm(l[0])+' 발매 예정':fm(l[0])+(x.r.length>1?' 재발매':' 발매')};
 const hot=x=>false;
 const $=i=>document.getElementById(i);
 const SV={
