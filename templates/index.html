@@ -6,11 +6,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="피규어리">
 <meta property="og:title" content="피규어리 · 피규어 발매 일정과 국내 구매처">
-<meta property="og:description" content="스케일 피규어·넨도로이드·figma 발매 일정, 원화 예상가, 국내 구매처를 한국어로 정리했습니다.">
+<meta property="og:description" content="스케일 피규어·넨도로이드·figma 발매 일정, 국내 예상가, 국내 구매처를 한국어로 정리했습니다.">
 <meta property="og:url" content="{BASE}/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>피규어리</title>
-<meta name="description" content="굿스마일컴퍼니 계열 스케일 피규어, 넨도로이드, figma의 발매 일정과 지난 발매 기록, 원화 예상가, 국내 구매처를 한국어로 정리한 피규어 정보 사이트.">
+<meta name="description" content="굿스마일컴퍼니 계열 스케일 피규어, 넨도로이드, figma의 발매 일정과 지난 발매 기록, 국내 예상가, 국내 구매처를 한국어로 정리한 피규어 정보 사이트.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -31,7 +31,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .pc{background:var(--card,#fff);border:1px solid var(--line);border-radius:12px;padding:6px 6px 8px;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative;grid-template-rows:auto 1.2em 2.6em 1.3em 1.35em 1.25em}
 .pc:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgb(0 0 0/.08);border-color:#d5d7dd}
 .pc::before{content:"";position:absolute;left:10px;right:10px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--stc,transparent)}
-.pc.s-near{--stc:#e0452f}.pc.s-avail{--stc:#1f7a4d}.pc.s-later{--stc:#7a6cf0}.pc.s-past{--stc:#9aa0a8}
+.pc.s-open{--stc:#ffcf1f}.pc.s-near{--stc:#e0452f}.pc.s-avail{--stc:#1f7a4d}.pc.s-later{--stc:#7a6cf0}.pc.s-past{--stc:#9aa0a8}
 .pc .th{border-radius:8px;border:0;background-clip:padding-box}
 .pc .wk,.pc .nm,.pc .ms,.pc .pr,.pc .sub{padding:0 2px}
 .pc .ms{display:flex;gap:4px;align-items:center}
@@ -60,6 +60,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
  <div class="wrap">
   <div class="row">
    <a class="logo" href="#top"><span>피</span>피규어리</a>
+   <button class="dock-t" id="dock-t" aria-controls="dock" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>보관함</button>
    <label class="sb"><input id="q" type="search" placeholder="피규어, 캐릭터, 원작, 원형사 검색" aria-label="검색어"><b>검색</b></label>
   </div>
   <nav class="nav" aria-label="바로가기"><a href="#s-soon">곧 발매</a><a href="#s-all">전체 피규어</a><a href="#s-show">진열장</a><a href="#s-arr">입고 예정</a><a href="#s-news">제조사 소식</a><a href="#s-shop">국내 판매처</a><a href="#cal" id="nav-cal">연·월별 일정</a></nav>
@@ -127,7 +128,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .hot{font-size:11px;font-weight:800;color:#fff;background:#ff6a3d;padding:1px 6px;border-radius:5px;margin-left:4px}
 </style>
 <div class="wrap" id="top">
- <div class="adb top">광고 자리 · 상단 배너 (애드센스 연결 전)</div>
+<!--AD:top-->
 <style>
 .shb{display:flex;align-items:center;gap:8px;margin-top:10px;padding:10px 12px;background:var(--sf);border:1px solid var(--line);border-radius:12px}
 .shb b{font-size:14px;white-space:nowrap;flex:0 0 auto}
@@ -142,7 +143,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
  <section class="hero" aria-label="주목할 피규어">
   <div class="car"><div class="slides" id="slides"></div><div class="cc" id="cc"></div></div>
   <div class="side2">
-   <div class="mini"><h3>재판 소식 <a href="#s-all" data-cat="re">재판 예약만</a></h3><ol id="m-re"></ol></div>
+   <div class="mini"><h3>재판 소식 <a href="#s-all" data-cat="rp">재판 전체</a></h3><ol id="m-re"></ol></div>
    <div class="mini"><h3>부담 없는 예약작 <a href="#s-all" data-cat="up">전체</a></h3><ol id="m-pop"></ol></div>
   </div>
  </section>
@@ -184,6 +185,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .bdg{font-size:11px;font-weight:800;padding:2px 6px;border-radius:6px}
 .bdg.up{background:var(--acc);color:#16171b}
 .bdg.re{background:var(--red);color:#fff}
+.bdg.so{background:#7a6cf0;color:#fff}.bdg.rp{background:#8f3d5c;color:#fff}
 .bdg.done{background:rgb(0 0 0/.55);color:#fff}
 .bdg.unk{background:rgb(255 255 255/.88);color:#16171b}
 .bdg.hot{background:#ff6a3d;color:#fff}
@@ -322,7 +324,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
   <div id="news"></div>
  </div>
 </section>
-<div class="wrap"><div class="adb" style="margin-top:22px;min-height:64px">광고 자리 · 본문 중간 (애드센스 연결 전)</div></div>
+<!--AD:mid-->
 
 
 
@@ -355,7 +357,6 @@ dd{margin:0}
 .btn.pri{background:var(--red);color:#fff}
 .btn.sec{background:var(--bg);border:1px solid var(--line);color:var(--ink)}
 .btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
-.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:rgb(255 255 255/.9);color:#16171b;font-size:22px;cursor:pointer;z-index:2}
 .fine{font-size:12px;color:var(--mut);margin:4px 0 0}
 .bx-l{display:grid;align-content:start;min-width:0}
 .gal{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px}
@@ -368,12 +369,42 @@ dd{margin:0}
 .pd .fg .ph{width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:12px}
 .pd .fg .ph.wide{object-fit:contain}
 
-.shops{display:flex;flex-wrap:wrap;gap:6px}
-.shops a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:99px;background:var(--red);color:#fff;font-size:14px;font-weight:700}
+.pop{background:var(--sf);width:min(920px,100%);max-height:92vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden;outline:0}
+@media(min-width:760px){.pop{border-radius:18px;height:min(680px,90vh)}}
+.pop-h{flex:none;display:flex;align-items:center;gap:6px;padding:8px 10px 0 14px;border-bottom:1px solid var(--line)}
+.pop-t{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.pop-t button{flex:none;border:0;background:none;min-height:44px;padding:0 12px;font-size:15px;font-weight:700;color:var(--mut);cursor:pointer;border-bottom:3px solid transparent}
+.pop-t button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.pop-h .ic{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--bg);font-size:20px;cursor:pointer}
+.pop-b{flex:1;overflow:auto;overscroll-behavior:contain;padding:16px}
+.pop-f{flex:none;display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line)}
+.pop-f .btn{flex:1}
+.pop .two2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:start}
+@media(max-width:759px){.pop .two2{grid-template-columns:minmax(0,1fr)}.pop .bx-i{max-height:44vh;aspect-ratio:auto;height:44vh}}
+.pop .bx-i{border-radius:12px;border:1px solid var(--line)}
+.pop .gal{padding:8px 0}
+.pop h3{font-size:22px;margin:6px 0 2px}
+.pop .o{color:var(--mut);font-size:13px;margin:0}
+.pop .bp{margin:10px 0}
+.pop .bp b{font-size:26px}
+.pop dl{margin-top:4px}
+.shg{display:grid;gap:8px;margin:0 0 16px}
+.shg h4{font-size:15px}
+.shops{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.shops a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:46px;padding:0 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:14px;font-weight:700}
+.shops a small{color:var(--mut);font-weight:600;font-size:12px;white-space:nowrap}
+.shops a:hover{border-color:var(--red)}
+.shops a.pg{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.shops a.pg small{color:#fff}
+.pop .phs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px}
+.pop .phs img{width:100%;height:auto;display:block;border-radius:10px;background:var(--bg)}
+.pop .grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
 </style>
 
 <style>
-.dock-t{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:50;writing-mode:vertical-rl;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-size:13px;padding:14px 8px;border-radius:10px 0 0 10px;cursor:pointer;letter-spacing:.1em}
+.dock-t{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-weight:800;font-size:13px;cursor:pointer}
+.dock-t svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.dock-t[aria-expanded=true]{border-color:var(--red);color:var(--red)}
+@media(max-width:600px){.sb{order:3;flex-basis:100%}.dock-t{margin-left:auto}}
 .dock{position:fixed;top:0;right:0;bottom:0;width:min(340px,92vw);z-index:55;background:var(--bg);border-left:1px solid var(--line);box-shadow:-10px 0 30px rgb(0 0 0/.15);transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
 .dock.on{transform:none}
 .dock-h{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--sf)}
@@ -389,13 +420,13 @@ dd{margin:0}
 .wl img,.wl .no{width:44px;height:44px;border-radius:8px;object-fit:cover;object-position:50% 18%;background:var(--bg)}
 .wl span{font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .wl em{font-style:normal;font-size:12px;font-weight:800;white-space:nowrap}
-.wl .x{border:0;background:none;color:var(--mut);cursor:pointer;font-size:16px}
+.wl li{display:flex;align-items:center}.wl li>a{flex:1}
+.wl .x{flex:none;width:36px;height:44px;border:0;background:none;color:var(--mut);cursor:pointer;font-size:16px}
 .wemp{padding:0 14px 12px;font-size:13px;color:var(--mut)}
 </style>
-<button class="dock-t" id="dock-t" aria-controls="dock" aria-expanded="false">보관함</button>
 <aside class="dock" id="dock" aria-label="보관함"><div class="dock-h"><b>보관함</b><small class="smp">이 브라우저에만 저장</small><button id="dock-x">접기 ›</button></div><div class="dock-b" id="dock-b"></div></aside>
 <div class="calv" id="calv" role="dialog" aria-modal="true" aria-label="연·월별 발매 일정"><div class="calh"><div class="wrap"><h2>연·월별 발매 일정</h2><div class="yrs" id="yrs"></div><button class="x2" id="calx">닫기 ×</button></div></div><div class="wrap" id="calb" style="padding-bottom:40px"></div></div>
-<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="d-t"><div class="box" id="box"></div></div>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="d-t"><div class="pop" id="box" tabindex="-1"></div></div>
 
 
 
@@ -408,7 +439,7 @@ footer b{color:var(--ink)}
  <div class="wrap">
   <p><b>피규어리</b> · 피규어 발매 정보를 한국어로 정리하는 비공식 정보 사이트입니다. 제조사 및 판매처와 관계가 없습니다.</p>
   <p>상품 정보의 출처는 각 제조사 공식 페이지입니다. 상품 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있으며, 이 사이트는 공식 페이지의 이미지를 링크로 표시합니다.</p>
-  <p>원화 가격은 100엔당 /*RATE_TXT*/원으로 단순 환산한 참고값이며 실제 판매가와 다릅니다. 발매일과 사양은 제조사 사정으로 바뀔 수 있으니 구매 전 판매처에서 확인하세요.</p>
+  <p>"약"이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가입니다. 실제 판매가는 판매처마다 다릅니다. 발매일과 사양은 제조사 사정으로 바뀔 수 있으니 구매 전 판매처에서 확인하세요.</p>
   <p>판매처 링크는 대가를 받지 않는 일반 링크입니다. 광고나 제휴 링크가 추가되면 해당 위치에 표시합니다.</p>
   <p>이미지·정보 삭제나 수정 요청: <span id="ct">자바스크립트를 켜면 표시됩니다</span> · <a href="privacy.html">개인정보처리방침</a></p>
  </div>
@@ -416,7 +447,7 @@ footer b{color:var(--ink)}
 
 <script>
 {
-const RATE=/*RATE*/8.22;
+const MUL=/*MUL*/{};
 const W=/*W*/{};
 const D=/*D*/[];
 
@@ -453,12 +484,16 @@ const ym=s=>+s.replace('-','');
 const fm=s=>{const[y,m]=s.split('-');return `${y}.${m}`};
 const fmk=s=>{const[y,m]=s.split('-');return `${y}년 ${+m}월`};
 const last=x=>x.r.length?x.r[x.r.length-1]:null;
-const krw=y=>Math.round(y*RATE/100)*100;
-const won=y=>krw(y).toLocaleString('ko-KR')+'원';
+const krw=x=>Math.round(x.y*MUL[x.t]/1000)*1000;   // 국내 전문점 실판매가 표본으로 구한 배수, 천 원 단위
+const won=x=>'약 '+krw(x).toLocaleString('ko-KR')+'원';
+const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+const isOpen=x=>!!x.dl&&x.dl>=today;   // 제조사 예약 마감 전
+const isRe=x=>x.r.some(r=>r[1]==='재판')||/\(재판\)/.test(x.n);
+const md=s=>`${+s.slice(5,7)}.${+s.slice(8)}`;
 const isUp=x=>{const l=last(x);return !l||ym(l[0])>=cur};
 const mleft=s=>{const[y,m]=s.split('-').map(Number);return (y-now.getFullYear())*12+m-(now.getMonth()+1)};
-const st=x=>{const l=last(x);if(!l)return['unk','일정 미정'];if(ym(l[0])>=cur)return l[1]==='재판'?['re','재판 예약']:['up','예약'];return['done','발매됨']};
-const when=x=>{const l=last(x);if(!l)return '발매월 미확인';return isUp(x)?fm(l[0])+' 발매 예정':fm(l[0])+(x.r.length>1?' 재발매':' 발매')};
+const st=x=>{if(isOpen(x))return isRe(x)?['re','재판 예약 중']:['up','예약 중'];const l=last(x);if(!l)return['unk','일정 미정'];if(ym(l[0])>=cur)return isRe(x)?['rp','재판 예정']:['so','발매 예정'];return['done','발매됨']};
+const when=x=>{const l=last(x);if(!l)return isOpen(x)?`${md(x.dl)} 예약 마감`:'발매월 미확인';return isUp(x)?fm(l[0])+' 발매 예정':fm(l[0])+(x.r.length>1?' 재발매':' 발매')};
 const hot=x=>false;
 const $=i=>document.getElementById(i);
 const SV={
@@ -471,9 +506,9 @@ const art=x=>SV[x.t](W[x.w].c);
 const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
 const NEAR=3,AVAIL=18;   // 곧 발매: 3개월 이내 / 구매 가능: 발매 후 18개월 이내 / 그보다 오래되면 역대 발매
-const STAT=x=>{if(!x.r.length)return'unk';if(!x.y)return'nop';const m=mleft(last(x)[0]);return m>=0?(m<=NEAR?'near':'later'):(-m<=AVAIL?'avail':'past')};
+const STAT=x=>{if(isOpen(x)&&x.y)return'open';if(!x.r.length)return'unk';if(!x.y)return'nop';const m=mleft(last(x)[0]);return m>=0?(m<=NEAR?'near':'later'):(-m<=AVAIL?'avail':'past')};
 const SHL={'scale':x=>x.sl.replace(' 스케일','').replace('비율 미표기','스케일'),'nendo':()=>'넨도','figma':()=>'figma'};
-const pc=x=>{const[c,l]=st(x);const s=STAT(x);const lb=(SHL[x.t]||(()=>'figma'))(x);return `<a class="pc s-${s}" href="p/${x.id}.html" target="_blank" rel="noopener" data-id="${x.id}" title="${esc(x.n)}\n${esc(x.mk)} · ${esc(x.sl)}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span><span class="ms"><b>${esc(lb)}</b>${esc(x.mks||x.mk)}</span>${x.y?`<span class="pr">${won(x.y)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}</span></a>`};
+const pc=x=>{const[c,l]=st(x);const s=STAT(x);const lb=(SHL[x.t]||(()=>'figma'))(x);return `<a class="pc s-${s}" href="p/${x.id}.html" data-id="${x.id}" title="${esc(x.n)}\n${esc(x.mk)} · ${esc(x.sl)}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${ph(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span><span class="ms"><b>${esc(lb)}</b>${esc(x.mks||x.mk)}</span>${x.y?`<span class="pr">${won(x)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}</span></a>`};
 const MAIN=x=>x.t==='nendo'||x.t==='scale';
 const B=D.filter(MAIN);
 const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0]));
@@ -481,7 +516,7 @@ const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b
 /* 배너 슬라이드 */
 const wmk=f=>(f.o||'').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
 const SL=[...ups().filter(x=>x.img).slice(0,3),...B.filter(x=>x.img&&x.t==='scale'&&!isUp(x)).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0]))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
-$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?ph(f):art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?`${won(f.y)}<span>¥${f.y.toLocaleString('ko-KR')}</span>`:'가격 미정'}</span></div></button>`}).join('');
+$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?ph(f):art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?won(f):'가격 미정'}</span></div></button>`}).join('');
 $('cc').innerHTML='<span class="num" id="num"></span>'+SL.map((_,i)=>`<button class="dot" data-s="${i}" aria-label="${i+1}번째 배너"><i></i></button>`).join('')+'<span class="arr"><button id="pv" aria-label="이전 배너">‹</button><button id="nx" aria-label="다음 배너">›</button></span>';
 const sl=$('slides');let si=0;
 const go=i=>{si=(i+SL.length)%SL.length;sl.scrollTo({left:si*sl.clientWidth,behavior:'smooth'})};
@@ -494,13 +529,14 @@ const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting});io.observe(sl)
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!hov&&vis&&!document.hidden)go(si+1)},5000);
 
 /* 오른쪽 순위 */
-const rank=(xs,id)=>{$(id).innerHTML=xs.map((x,i)=>`<li><button data-id="${x.id}"><span class="rk${i<3?' t':''}">${i+1}</span><b>${esc(x.n)}${hot(x)?'<span class="hot">인기</span>':''}</b><span>${x.y?won(x.y):'미정'}</span></button></li>`).join('')||'<li>해당 없음</li>'};
-rank(B.filter(x=>x.r.some(r=>r[1]==='재판')).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0])).slice(0,4),'m-re');
-rank(B.filter(x=>isUp(x)&&x.y).sort((a,b)=>a.y-b.y).slice(0,5),'m-pop');
+const rank=(xs,id)=>{$(id).innerHTML=xs.map((x,i)=>`<li><button data-id="${x.id}"><span class="rk${i<3?' t':''}">${i+1}</span><b>${esc(x.n)}${hot(x)?'<span class="hot">인기</span>':''}</b><span>${x.y?won(x):'미정'}</span></button></li>`).join('')||'<li>해당 없음</li>'};
+rank(B.filter(x=>isRe(x)&&last(x)&&isUp(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0])||(a.t==='scale'?-1:1)).slice(0,4),'m-re');
+/* 마감 전 예약만, 낮은 가격순, 원작마다 하나씩 */
+{const seen=new Set();rank(B.filter(x=>isOpen(x)&&x.y).sort((a,b)=>krw(a)-krw(b)||a.dl.localeCompare(b.dl)).filter(x=>!seen.has(x.w)&&seen.add(x.w)).slice(0,5),'m-pop')}
 
 /* 곧 발매, 진열장, 입고 예정, 소식 */
 {const u=ups(),N=8;$('soon').innerHTML=u.slice(0,N).map(pc).join('')+`<button class="more" id="more"><b>+</b><span>${u.length>N?`${u.length-N}개 더`:'연·월별로'}</span><small>전체 일정 보기</small></button>`}
-$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x.y):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
+$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?ph(x):art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
 $('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{const m=mleft(k);return `<div class="tm"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i style="background:${W[x.w].c}"></i>${esc(x.n)}</button></li>`).join('')}</ul></div>`}).join('');
 $('shop').innerHTML=SHOPS.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener" title="${esc(x[3]||'')}">${esc(x[0])}<i>${esc(x[2])}</i></a>`).join('');$('shc').textContent=SHOPS.length+'곳 · 대가 없는 일반 링크';
@@ -511,7 +547,7 @@ function calOpen(){
  const g={};B.concat(D.filter(x=>!MAIN(x))).forEach(x=>x.r.forEach(r=>{(g[r[0]]=g[r[0]]||[]).push([x,r[1]])}));
  const ks=Object.keys(g).sort((a,b)=>ym(b)-ym(a)),ys=[...new Set(ks.map(k=>k.slice(0,4)))];
  $('yrs').innerHTML=ys.map(y=>`<a href="#cy-${y}">${y}</a>`).join('');
- let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=(py?'</div>':'')+`<h3 class="cy" id="cy-${y}">${y}년</h3><div class="cmg">`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x,kd])=>pc(x).replace(/<span class="sub">[\s\S]*?<\/span>/,`<span class="sub">${esc(kd)} · ${fm(k)}${x.y?' · ¥'+x.y.toLocaleString('ko-KR'):''}</span>`)).join('')}</div></div>`});
+ let h='',py='';ks.forEach(k=>{const y=k.slice(0,4);if(y!==py){h+=(py?'</div>':'')+`<h3 class="cy" id="cy-${y}">${y}년</h3><div class="cmg">`;py=y}const m=mleft(k);h+=`<div class="cm"><div><b>${+k.slice(5)}월</b><small>${m>0?m+'개월 뒤':m===0?'이번 달':'지난 발매'}</small></div><div class="grid">${g[k].map(([x,kd])=>pc(x).replace(/<span class="sub">[\s\S]*?<\/span>/,`<span class="sub">${esc(kd)} · ${fm(k)}</span>`)).join('')}</div></div>`});
  const un=D.filter(x=>!x.r.length).length;
  $('calb').innerHTML=h+(py?'</div>':'')+`<p class="smp" style="margin-top:18px">발매월이 확인되지 않은 ${un}개는 전체 피규어의 "일정 미정" 칸에 있습니다.</p>`;
  $('calv').classList.add('on');document.body.style.overflow='hidden';
@@ -525,22 +561,21 @@ if(location.hash==='#cal')calOpen();
 /* 보관함: 접었다 펴는 옆 칸, 안에 창 여러 개 */
 const LS={get:k=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const byId=id=>D.find(x=>x.id===id);
-const row=(x,rm)=>`<li><a href="p/${x.id}.html" target="_blank" rel="noopener">${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<span class="no"></span>'}<span>${esc(x.n)}</span><em>${x.y?won(x.y):'미정'}</em></a>${rm?`<button class="x" data-unfav="${x.id}" aria-label="찜 해제">×</button>`:''}</li>`;
+const row=(x,rm)=>`<li><a href="p/${x.id}.html" data-id="${x.id}">${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<span class="no"></span>'}<span>${esc(x.n)}</span><em>${x.y?won(x):'미정'}</em></a>${rm?`<button class="x" data-unfav="${x.id}" aria-label="찜 해제">×</button>`:''}</li>`;
 function dock(){
  const fav=LS.get('fa_fav').map(byId).filter(Boolean),rec=LS.get('fa_recent').map(byId).filter(Boolean);
- const today=new Date().toISOString().slice(0,10);
- const dl=D.filter(x=>x.dl&&x.dl>=today).sort((a,b)=>a.dl.localeCompare(b.dl)).slice(0,8);
+ const dl=D.filter(isOpen).sort((a,b)=>a.dl.localeCompare(b.dl)).slice(0,8);
  const W1=(id,t,n,body,open)=>`<details class="win" id="${id}" ${open?'open':''}><summary><span>${t}<small>${n}</small></span></summary>${body}</details>`;
  $('dock-b').innerHTML=
-  W1('w-fav','찜 목록',fav.length,fav.length?`<ul class="wl">${fav.map(x=>row(x,1)).join('')}</ul>`:'<p class="wemp">상품 페이지의 ☆ 찜하기를 누르면 여기에 모입니다.</p>',1)+
-  W1('w-rec','최근 본 상품',rec.length,rec.length?`<ul class="wl">${rec.slice(0,10).map(x=>row(x)).join('')}</ul>`:'<p class="wemp">상품 페이지를 열면 여기에 기록됩니다.</p>',1)+
+  W1('w-fav','찜 목록',fav.length,fav.length?`<ul class="wl">${fav.map(x=>row(x,1)).join('')}</ul>`:'<p class="wemp">상품 창의 ☆ 찜하기를 누르면 여기에 모입니다.</p>',1)+
+  W1('w-rec','최근 본 상품',rec.length,rec.length?`<ul class="wl">${rec.slice(0,10).map(x=>row(x)).join('')}</ul>`:'<p class="wemp">상품을 열면 여기에 기록됩니다.</p>',1)+
   W1('w-dl','예약 마감 임박',dl.length,dl.length?`<ul class="wl">${dl.map(x=>row(x).replace(`<em>`,`<em title="예약 마감">${x.dl.slice(5).replace('-','.')} 마감 · `)).join('')}</ul>`:'<p class="wemp">마감일이 확인된 예약 상품이 없습니다.</p>',0)+
   W1('w-up','곧 발매',ups().length,`<ul class="wl">${ups().slice(0,8).map(x=>row(x)).join('')}</ul>`,0)+
   W1('w-shop','국내 판매처',SHOPS.length,`<ul class="wl">${SHOPS.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(s[0])}</span><em>${esc(s[2])}</em></a></li>`).join('')}</ul>`,0);
 }
 const dk=$('dock'),dt=$('dock-t');
-const dockOpen=o=>{dk.classList.toggle('on',o);dt.setAttribute('aria-expanded',o);dt.hidden=o;if(o)dock()};
-dt.onclick=()=>dockOpen(true);$('dock-x').onclick=()=>dockOpen(false);
+const dockOpen=o=>{dk.classList.toggle('on',o);dt.setAttribute('aria-expanded',o);if(o)dock()};
+dt.onclick=()=>dockOpen(!dk.classList.contains('on'));$('dock-x').onclick=()=>dockOpen(false);
 $('dock-b').addEventListener('click',e=>{const u=e.target.closest('[data-unfav]');if(u){LS.set('fa_fav',LS.get('fa_fav').filter(i=>i!==u.dataset.unfav));dock()}});
 addEventListener('storage',()=>{if(dk.classList.contains('on'))dock()});
 addEventListener('focus',()=>{if(dk.classList.contains('on'))dock()});
@@ -549,20 +584,20 @@ let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>grid(),
 /* 상세 검색 */
 const PR=[['p1','1만원 미만',v=>v<10000],['p2','1만~5만원',v=>v>=10000&&v<50000],['p3','5만~10만원',v=>v>=50000&&v<100000],['p4','10만~20만원',v=>v>=100000&&v<200000],['p5','20만원 이상',v=>v>=200000]];
 const FS=[
- ['st','발매 상태',[['up','예약'],['re','재판 예약'],['done','발매됨'],['unk','일정 미정']],x=>st(x)[0]],
+ ['st','발매 상태',[['up','예약 중'],['re','재판 예약 중'],['so','발매 예정'],['rp','재판 예정'],['done','발매됨'],['unk','일정 미정']],x=>st(x)[0]],
  ['t','라인업',Object.entries(TN),x=>x.t],
  ['w','원작',Object.keys(W).map(k=>[k,W[k].n]),x=>x.w],
  ['sl','스케일',[...new Set(D.map(x=>x.sl))].sort().map(v=>[v,v]),x=>x.sl],
  ['hb','높이 (공식 사양)',[['h1','15cm 미만'],['h2','15~20cm'],['h3','20~25cm'],['h4','25~30cm'],['h5','30cm 이상'],['h0','높이 미확인']],x=>{const m=(x.h||'').match(/(\d{2,4})\s*mm/);if(!m)return'h0';const v=+m[1];return v<150?'h1':v<200?'h2':v<250?'h3':v<300?'h4':'h5'}],
  ['mk','제조사',[...new Set(D.map(x=>x.mk))].map(m=>[m,m]),x=>x.mk],
- ['p','가격대 (원화)',[...PR.map(p=>[p[0],p[1]]),['p0','가격 미정']],x=>x.y?PR.find(p=>p[2](krw(x.y)))[0]:'p0'],
+ ['p','예상 가격대',[...PR.map(p=>[p[0],p[1]]),['p0','가격 미정']],x=>x.y?PR.find(p=>p[2](krw(x)))[0]:'p0'],
  ['yr','첫 발매 연도',[...new Set(D.filter(x=>x.r.length).map(x=>x.r[0][0].slice(0,4)))].sort((a,b)=>b-a).map(y=>[y,y+'년']),x=>x.r.length?x.r[0][0].slice(0,4):'']
 ];
 const SEL={};FS.forEach(f=>SEL[f[0]]=new Set());
 const SORTS=[['soon','발매 임박순'],['new','최근 발매순'],['lo','낮은 가격순'],['hi','높은 가격순'],['nm','이름순']];
 let sort='soon',tab='buy';
-const GL={near:['곧 발매','3개월 이내 발매 예정','#e0452f'],avail:['구매 가능','발매 후 18개월 이내 · 판매처 재고 확인','#1f7a4d'],later:['발매 예정','4개월 이후','#7a6cf0'],past:['역대 발매','발매 후 18개월이 지나 유통이 끝났을 수 있음','#8a8f98'],unk:['일정 미정','발매월이 아직 확인되지 않음','#8a8f98'],nop:['가격 미정','발매월은 나왔지만 가격이 없음','#8a8f98']};
-const TABS=[['buy','구매·예약',x=>['near','avail','later'].includes(STAT(x)),['near','avail','later']],['past','역대 발매 목록',x=>STAT(x)==='past',['past']],['unk','일정·가격 미정',x=>['unk','nop'].includes(STAT(x)),['unk','nop']]];
+const GL={open:['예약 중','제조사 예약 마감 전','#e0a800'],near:['곧 발매','3개월 이내 발매 예정','#e0452f'],avail:['구매 가능','발매 후 18개월 이내 · 판매처 재고 확인','#1f7a4d'],later:['발매 예정','4개월 이후','#7a6cf0'],past:['역대 발매','발매 후 18개월이 지나 유통이 끝났을 수 있음','#8a8f98'],unk:['일정 미정','발매월이 아직 확인되지 않음','#8a8f98'],nop:['가격 미정','발매월은 나왔지만 가격이 없음','#8a8f98']};
+const TABS=[['buy','구매·예약',x=>['open','near','avail','later'].includes(STAT(x)),['open','near','avail','later']],['past','역대 발매 목록',x=>STAT(x)==='past',['past']],['unk','일정·가격 미정',x=>['unk','nop'].includes(STAT(x)),['unk','nop']]];
 const qm=x=>{const qs=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);if(!qs.length)return true;const w=W[x.w];const t=[x.n,x.o,x.c,x.mk,x.ln,x.k,x.sc,x.pt,w.n,w.k,TN[x.t]].join(' ').toLowerCase().replace(/\s+/g,'');return qs.every(q=>t.includes(q))};
 const qv=()=>$('q').value.trim();
 const pool=()=>D;
@@ -596,26 +631,62 @@ $('fbox').addEventListener('change',e=>{const c=e.target;if(!c.dataset.f)return;
 $('rs').onclick=()=>{FS.forEach(f=>SEL[f[0]].clear());$('q').value='';all()};
 
 
-/* 상세 창 */
-function openD(id){
- const x=D.find(d=>d.id===id);if(!x)return;const w=W[x.w],[c,l]=st(x);
- $('box').innerHTML=`<button class="x" id="cl" aria-label="닫기">×</button>
- <div class="bx-l"><div class="bx-i" style="${bgc(w.c)}">${art(x)}${ph(x)}<p>이미지 출처: 제조사 공식 페이지</p></div>${x.g&&x.g.length>1?`<div class="gal" id="gal">${x.g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
- <div class="bx-t"><div style="display:flex;gap:4px"><span class="bdg ${c}">${l}</span>${x.raw?'<span class="bdg unk">자동 수집</span>':''}</div>
- <h3 id="d-t">${esc(x.n)}</h3><p class="o">${esc(x.o)}</p>
- <div class="bp">${x.y?`<b>${won(x.y)}</b><span>예상 원화 · 정가 ¥${x.y.toLocaleString('ko-KR')}${x.tx?' ('+esc(x.tx)+')':''}</span>`:'<b style="font-size:20px">가격 미정</b><span>공식 페이지에 표기 없음</span>'}</div>
- <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>캐릭터</dt><dd>${esc(x.c)}</dd><dt>라인업</dt><dd>${esc(x.ln)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>원형</dt><dd>${esc(x.sc||'미확인')}</dd><dt>채색</dt><dd>${esc(x.pt||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd></dl>
- ${x.f&&x.f.length?`<h4>구성과 특징</h4><ul>${x.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
- <h4>발매 이력</h4><ul class="rel">${x.r.length?x.r.map(r=>`<li><em>${esc(r[1])}</em>${esc(fmk(r[0]))}</li>`).join(''):'<li><em>미확인</em>공식 페이지에 발매월 표기 없음</li>'}</ul>
- <h4>국내 구매처</h4><div class="shops">${SHOPS.filter(x=>x[2]!=='경품 중심').slice(0,8).map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join('')}</div>
- <div class="acts"><a class="btn pri" href="p/${x.id}.html">상품 페이지</a><a class="btn sec" href="#s-shop" id="gs">판매처 전체 보기</a><a class="btn sec" href="${esc(x.u)}" target="_blank" rel="noopener">제조사 공식 정보</a></div>
- <p class="fine">구매처 버튼은 각 판매처 첫 화면으로 가는 일반 링크이며 광고가 아닙니다. 상품별 직접 연결은 준비 중입니다. 재고와 가격은 판매처마다 다릅니다.</p></div>`;
- $('dlg').classList.add('on');$('cl').focus();$('cl').onclick=closeD;
- const gl=$('gal');if(gl)gl.onclick=ev=>{const b=ev.target.closest('[data-g]');if(!b)return;const m=$('box').querySelector('.bx-i .ph');if(m){m.classList.remove('wide','tall');m.src=b.dataset.g}};$('gs').onclick=closeD;
+/* 상세 창: 새 창 대신 지금 화면 위에 탭이 있는 창으로 연다 */
+const SQ=/*SHOPQ*/{};   // 판매처 이름 → 검색 주소
+const NOPE=/*NOPE*/[];  // 이 사이트가 다루는 제조사를 취급하지 않는 판매처
+const shopsOf=x=>{
+ const a=(n,u,c,s)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${c?` class="${c}"`:''}>${esc(n)}<small>${s}</small></a>`;
+ const S=SHOPS.filter(s=>s[2]!=='경품 중심'&&!NOPE.includes(s[0])),L=x.lk||{};
+ const p=S.filter(s=>L[s[0]]),q=S.filter(s=>!L[s[0]]&&SQ[s[0]]),h=S.filter(s=>!L[s[0]]&&!SQ[s[0]]);
+ const g=(t,d,b)=>b?`<div class="shg"><h4>${t}</h4>${d?`<p class="fine" style="margin:0">${d}</p>`:''}<div class="shops">${b}</div></div>`:'';
+ return g('이 상품 페이지로 바로 가기','',p.map(s=>a(s[0],L[s[0]],'pg','상품 페이지')).join(''))
+  +g('판매처에서 찾기',`“${esc(x.q)}” 검색 결과가 새 창으로 열립니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.`,q.map(s=>a(s[0],SQ[s[0]]+encodeURIComponent(x.q),'','검색')).join(''))
+  +g('그 밖의 판매처','첫 화면으로 이동합니다.',h.map(s=>a(s[0],s[1],'','첫 화면')).join(''));
+};
+let cur1=null,ptab='info',stack=[],back0=null,pushed=false;
+function drawD(){
+ const x=cur1,w=W[x.w],[c,l]=st(x),sim=D.filter(y=>y.w===x.w&&y.id!==x.id),g=x.g&&x.g.length?x.g:(x.img?[x.img]:[]);
+ const T=[['info','정보'],['buy','구매처'],...(g.length>1?[['ph','사진 '+g.length]]:[]),...(sim.length?[['sim','같은 원작 '+sim.length]]:[])];
+ if(!T.some(t=>t[0]===ptab))ptab='info';
+ const fav=LS.get('fa_fav').includes(x.id);
+ const B1={
+  info:()=>`<div class="two2"><div><div class="bx-i" style="${bgc(w.c)}">${art(x)}${ph(x)}</div>${g.length>1?`<div class="gal" id="gal">${g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
+   <div><span class="bdg ${c}">${l}</span><h3 id="d-t">${esc(x.n)}</h3><p class="o">${esc(x.o)}</p>
+   <div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b><span>공식 페이지에 표기 없음</span>'}</div>
+   <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/재판|최초/.test(r[1])?' '+r[1]:''))).join('<br>'):'미확인'}</dd>${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd></dl></div></div>`,
+  buy:()=>`<h3 id="d-t">${esc(x.n)}</h3><div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b>'}</div>${shopsOf(x)}<p class="fine">판매처 링크는 대가를 받지 않는 일반 링크입니다. 재고와 가격은 판매처에서 확인하세요.</p>`,
+  ph:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(x.n)}</h3><div class="phs">${g.map((u,i)=>`<img src="${esc(u)}" alt="${esc(x.n)} 사진 ${i+1}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div><p class="fine">사진 출처: 제조사 공식 페이지</p>`,
+  sim:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(w.n)}</h3><div class="grid">${sim.map(pc).join('')}</div>`};
+ $('box').innerHTML=`<div class="pop-h">${stack.length?'<button class="ic" id="bk" aria-label="이전 상품">‹</button>':''}<div class="pop-t" role="tablist">${T.map(t=>`<button role="tab" data-pt="${t[0]}" aria-selected="${ptab===t[0]}">${t[1]}</button>`).join('')}</div><button class="ic" id="cl" aria-label="닫기">×</button></div>
+ <div class="pop-b" id="pb">${B1[ptab]()}</div>
+ <div class="pop-f"><button class="btn sec" id="fv" aria-pressed="${fav}">${fav?'★ 찜함':'☆ 찜하기'}</button><a class="btn pri" href="p/${x.id}.html">자세히 보기</a></div>`;
 }
-function closeD(){$('dlg').classList.remove('on')}
-$('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')closeD()});
-addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+const hset=(id,rep)=>history[rep?'replaceState':'pushState']({p:id},'','#p-'+id);
+function showD(id){const x=D.find(d=>d.id===id);if(!x)return false;cur1=x;LS.set('fa_recent',[id,...LS.get('fa_recent').filter(i=>i!==id)].slice(0,20));$('dlg').classList.add('on');document.body.style.overflow='hidden';drawD();return true}
+function openD(id){
+ const open=$('dlg').classList.contains('on');
+ if(open){if(cur1&&cur1.id!==id)stack.push(cur1.id)}else{stack=[];back0=document.activeElement}
+ ptab='info';if(!showD(id))return;
+ hset(id,open);if(!open)pushed=true;$('box').focus({preventScroll:true});
+ if(dk.classList.contains('on'))dock();
+}
+function hideD(){if(!$('dlg').classList.contains('on'))return;$('dlg').classList.remove('on');stack=[];cur1=null;if(!$('calv').classList.contains('on'))document.body.style.overflow='';if(back0&&back0.isConnected)back0.focus({preventScroll:true});if(dk.classList.contains('on'))dock()}
+function closeD(){if(pushed){pushed=false;history.back()}else{history.replaceState(null,'',location.pathname+location.search);}hideD()}
+function fromHash(){const m=location.hash.match(/^#p-([\w-]+)$/);if(m){if(!(cur1&&cur1.id===m[1])){stack=[];ptab='info';showD(m[1])}}else hideD()}
+addEventListener('popstate',()=>{pushed=false;fromHash()});
+$('dlg').addEventListener('click',e=>{
+ if(e.target.id==='dlg'||e.target.closest('#cl')){closeD();return}
+ if(e.target.closest('#bk')){const id=stack.pop();ptab='info';showD(id);hset(id,true);return}
+ const t=e.target.closest('[data-pt]');if(t){ptab=t.dataset.pt;drawD();$('box').querySelector('[aria-selected=true]').focus();return}
+ if(e.target.closest('#fv')){const v=LS.get('fa_fav'),i=cur1.id;LS.set('fa_fav',v.includes(i)?v.filter(k=>k!==i):[i,...v]);drawD();$('fv').focus();return}
+ const b=e.target.closest('[data-g]');if(b){const m=$('box').querySelector('.bx-i .ph');if(m){m.classList.remove('wide','tall');m.style.objectPosition='';m.src=b.dataset.g}}
+});
+addEventListener('keydown',e=>{
+ if(!$('dlg').classList.contains('on'))return;
+ if(e.key==='Escape')closeD();
+ if(e.key==='Tab'){const f=[...$('box').querySelectorAll('a[href],button')];if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&(document.activeElement===a||document.activeElement===$('box'))){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+
 document.body.addEventListener('click',e=>{
  const s=e.target.closest('[data-sort]');if(s){sort=s.dataset.sort;grid();return}
  const cp=e.target.closest('[data-chip]');if(cp){const s=SEL[cp.dataset.chip],v=cp.dataset.v;s.has(v)?s.delete(v):s.add(v);all();return}
@@ -623,13 +694,14 @@ document.body.addEventListener('click',e=>{
  const lm=e.target.closest('[data-lim]');if(lm){FULL=true;grid();return}
  const tb=e.target.closest('[data-tab]');if(tb){tab=tb.dataset.tab;FULL=false;grid();return}
  const r=e.target.closest('[data-rm]');if(r){SEL[r.dataset.rm].delete(r.dataset.v);all();return}
- const c=e.target.closest('a[data-cat]');if(c){FS.forEach(f=>SEL[f[0]].clear());SEL.st.add(c.dataset.cat);all();return}
- const p=e.target.closest('[data-id]');if(p&&!p.closest('#box')&&p.tagName!=='A'){e.preventDefault();window.open('p/'+p.dataset.id+'.html','_blank','noopener')}
+ const c=e.target.closest('a[data-cat]');if(c){FS.forEach(f=>SEL[f[0]].clear());SEL.st.add(c.dataset.cat);if(c.dataset.cat==='rp')SEL.st.add('re');if(c.dataset.cat==='up')SEL.st.add('re');tab='buy';FULL=false;all();return}
+ const p=e.target.closest('[data-id]');if(p){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();openD(p.dataset.id)}
 });
 $('q').addEventListener('input',all);
 {const u=/*MAIL_U*/'',h=/*MAIL_H*/'';if(u)$('ct').innerHTML=`<a href="mailto:${u}@${h}">${u}@${h}</a>`}
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('s-all').scrollIntoView()});
 all();
+fromHash();
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

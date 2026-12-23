@@ -1,0 +1,32 @@
+name: 링크 검수
+on:
+  schedule:
+    - cron: '27 6 * * 1'   # 매주 월요일 15:27 (한국 시간)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/linkcheck.py', '.github/workflows/linkcheck.yml']
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/linkcheck.py
+      - run: python tools/build.py
+      - name: 바뀐 내용 저장
+        run: |
+          git config user.name "figure-archive-bot"
+          git config user.email "figure-archive-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "링크 검수 반영 $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

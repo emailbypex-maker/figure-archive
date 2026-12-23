@@ -1,6 +1,6 @@
 {
  "base": "https://emailbypex-maker.github.io/figure-archive",
- "rate_per_100yen": 822,
  "contact_user": "email.by.pex",
- "contact_host": "gmail.com"
+ "contact_host": "gmail.com",
+ "ads": false
 }

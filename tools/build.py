@@ -1,13 +1,18 @@
 """data/*.json 으로 사이트 파일(index.html, p/*.html, sitemap.xml, robots.txt, privacy.html)을 만든다.
 curated(검수된 데이터)가 우선이고, collected(자동 수집)는 curated에 없는 상품만 '원문 정보'로 붙는다."""
-import json, html, re, hashlib, os
+import json, html, re, hashlib, os, sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P=lambda *a: os.path.join(ROOT,*a)
 cfg=json.load(open(P('data','site.json')))
 W=json.load(open(P('data','works.json')))
 D=json.load(open(P('data','products.json')))
 COL=json.load(open(P('data','collected.json'))) if os.path.exists(P('data','collected.json')) else {"items":{}}
-RATE=cfg['rate_per_100yen']/100
+import statistics, datetime as _dt
+PM=json.load(open(P('data','price_model.json')))
+MUL={k:round(statistics.median(v),2) for k,v in PM['samples'].items()}
+TODAY=(_dt.datetime.now(_dt.timezone.utc)+_dt.timedelta(hours=9)).date()   # 한국 날짜
+ADS=bool(cfg.get('ads'))
 e=html.escape
 known={x.get('u','').rstrip('/') for x in D}
 KO=json.load(open(P('data','ko.json'))) if os.path.exists(P('data','ko.json')) else {}
@@ -74,49 +79,74 @@ D=[x for x in D if x['id'] not in HD.get('items',[])]
 for x in D:
     if HD.get('all_photos') or x['id'] in HD.get('photos',[]) or x['mk'] in HD.get('maker_photos',[]):
         x.pop('img',None); x.pop('g',None)
+# 예약 마감일 정리: 2100년은 '정해지지 않음' 표시값, 재판 상품에 남은 옛 마감일은 첫 판매 때 것이라 둘 다 뺀다
+for x in D:
+    if x.get('dl') and (x['dl']>='2099' or ('(재판)' in x['n'] and x['dl']<TODAY.isoformat())): x.pop('dl')
+# 같은 이름이 둘 이상이면 제조사를 붙여 구별
+import collections
+_c=collections.Counter(x['n'] for x in D)
+for x in D:
+    if _c[x['n']]>1: x['n']+=f" ({x['mks']})"
+from kq import query
+try: SL=json.load(open(P('data','shoplinks.json')))
+except Exception: SL={}
+try: DEAD=set(json.load(open(P('data','linkcheck.json'))).get('dead',[]))
+except Exception: DEAD=set()
+for x in D:
+    x['q']=query(x,W[x['w']]['n'])
+    lk={n:v for n,v in SL.get(x['id'],{}).items() if not n.startswith('_') and v['u'] not in DEAD}
+    if lk: x['lk']={n:v['u'] for n,v in lk.items()}
+    for n,v in lk.items():   # 판매처 상품명에 적힌 국내 입고 시기
+        m=re.search(r'\[(\d\d)년\s*(\d{1,2})월\s*입하\]',v['n'])
+        if m: x['ar']=f"20{m[1]}년 {int(m[2])}월 ({n} 표기)"; break
+        if re.search('입고완료',v['n']): x.setdefault('ar',f'입고 완료 ({n} 표기)')
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 t=t.replace('{BASE}',cfg['base'])
-t=t.replace('/*RATE*/8.22',str(RATE)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
-t=t.replace('/*RATE_TXT*/',str(cfg['rate_per_100yen'])).replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
-open(P('index.html'),'w').write(t)
+t=t.replace('/*MUL*/{}',j(MUL)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
+t=t.replace('<!--AD:top-->',' <div class="adb top">광고</div>' if ADS else '').replace('<!--AD:mid-->','<div class="wrap"><div class="adb" style="margin-top:22px">광고</div></div>' if ADS else '')
+t=t.replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
 shops=re.findall(r"\['([^']+)','(https?://[^']+)','([^']+)','([^']*)'\]",t)
-def won(y): return f"{round(y*RATE/100)*100:,}원"
+def won(x): return f"약 {round(x['y']*MUL[x['t']]/1000)*1000:,}원"
 def fmk(v): y,m=v.split('-'); return f"{y}년 {int(m)}월"
+def jo(w,a,b_):   # 받침에 맞는 조사
+    ch=re.sub(r'[^0-9A-Za-z가-힣]','',w)[-1:] or '가'
+    if '가'<=ch<='힣': k=(ord(ch)-0xAC00)%28
+    elif ch.isdigit(): k={'0':21,'1':8,'3':16,'6':1,'7':8,'8':8}.get(ch,0)
+    else: k=8 if ch.lower() in 'lr' else (16 if ch.lower() in 'mn' else 0)
+    return w+((a if k and not (a=='으로' and k==8) else b_))
 import urllib.parse as UP
 CAFE24=('comics-art.co.kr','maniahouse.co.kr','herotime.co.kr','figurepresso.com','hobbylandpuch.com','oraora.kr')
-import sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from kq import kq
-try: SL=json.load(open(P('data','shoplinks.json')))
-except Exception: SL={}
-def shop_link(home,x,name=''):
-    v=SL.get(x['id'],{}).get(name)
-    if v: return v['u'],'page'
-    q=UP.quote(kq(x))
+NOPE=('메가하우스 공식몰','반다이남코몰 코리아')   # 자사 상품만 파는 곳: 이 사이트의 상품에는 걸지 않는다
+def sbase(home):
     h=UP.urlparse(home).netloc.replace('www.','')
-    if h in CAFE24: return home.rstrip('/')+'/product/search.html?keyword='+q,'search'
-    if h in ('brand.naver.com','smartstore.naver.com'): return home.rstrip('/')+'/search?q='+q,'search'
-    return home,'home'
+    if h in CAFE24: return home.rstrip('/')+'/product/search.html?keyword='
+    if h in ('brand.naver.com','smartstore.naver.com'): return home.rstrip('/')+'/search?q='
+t=t.replace('/*SHOPQ*/{}',j({n:sbase(u) for n,u,_,_ in shops if sbase(u)})).replace('/*NOPE*/[]',j(NOPE))
+open(P('index.html'),'w').write(t)
+def shop_link(home,x,name=''):
+    if x.get('lk',{}).get(name): return x['lk'][name],'page'
+    s=sbase(home)
+    return (s+UP.quote(x['q']),'search') if s else (home,'home')
 os.makedirs(P('p'),exist_ok=True)
 for f in os.listdir(P('p')): os.remove(P('p',f))
 CSS=open(P('templates','product.css')).read()
 for x in D:
     w=W[x['w']]
-    price=f"{won(x['y'])} <small>(예상 원화 · 정가 ¥{x['y']:,}{' '+x['tx'] if x.get('tx') else ''})</small>" if x.get('y') else '가격 미정'
+    price=f"{won(x)} <small>국내 판매 예측가</small>" if x.get('y') else '가격 미정'
     rel=''.join(f"<li><b>{e(r[1])}</b> {e(fmk(r[0]))}</li>" for r in x['r']) or '<li>발매월 미확인</li>'
     feat=''.join(f"<li>{e(s)}</li>" for s in x.get('f',[]))
-    sl=sorted([(n,)+shop_link(u,x,n) for n,u,c,_ in shops if c!='경품 중심'],key=lambda r:{'page':0,'search':1,'home':2}[r[2]])
+    sl=sorted([(n,)+shop_link(u,x,n) for n,u,c,_ in shops if c!='경품 중심' and n not in NOPE],key=lambda r:{'page':0,'search':1,'home':2}[r[2]])
     LB={'page':('pg','상품 페이지'),'search':('','에서 찾기'),'home':('hm','첫 화면')}
     shop=''.join(f'<a href="{e(u)}" rel="noopener" target="_blank" class="{LB[k][0]}">{e(n)}<small>{LB[k][1]}</small></a>' for n,u,k in sl)
     npg=sum(1 for r in sl if r[2]=='page')
-    kw=kq(x)
-    import datetime as _dt
-    _n=_dt.date.today(); _m=(lambda s:(int(s[:4])-_n.year)*12+int(s[5:7])-_n.month)
+    kw=x['q']
+    _n=TODAY; _m=(lambda s:(int(s[:4])-_n.year)*12+int(s[5:7])-_n.month)
     past=bool(x['r']) and _m(x['r'][-1][0])< -18
-    ss=[f"{w['n']}의 {x.get('c') or '캐릭터'}를 {x['sl'] if x['t']=='scale' else x['ln']}(으)로 만든 {x['mk']} 피규어입니다."]
+    ss=[f"{w['n']}의 {jo(x.get('c') or '캐릭터','을','를')} {jo(x['sl'] if x['t']=='scale' and x['sl']!='비율 미표기' else ('스케일 피규어' if x['t']=='scale' else x['ln']),'으로','로')} 만든 {x['mk']} 피규어입니다."]
     if x.get('h') or x.get('sc') or x.get('pt'):
-        ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}이(가) 맡았습니다." if x.get('pt') else '이(가) 맡았습니다.') if x.get('sc') else ''])))
-    if x.get('y'): ss.append(f"제조사 정가는 ¥{x['y']:,}이며 원화로 약 {won(x['y'])}입니다."+(f" 예약 마감은 {x['dl']}입니다." if x.get('dl') else ''))
+        ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}입니다." if x.get('pt') else '입니다.') if x.get('sc') else ''])))
+    if x.get('y'): ss.append(f"국내 판매가는 {won(x)}으로 예상됩니다."+(f" 제조사 예약은 {x['dl']}에 마감{'됩니다' if x['dl']>=TODAY.isoformat() else '됐습니다'}." if x.get('dl') else ''))
     ss.append(f"발매월: {fmk(x['r'][-1][0])}." if x['r'] else "발매월은 아직 공식 페이지에서 확인되지 않았고, 확인되면 갱신됩니다.")
     nsim=sum(1 for y in D if y['w']==x['w'] and y['id']!=x['id'])
     if nsim: ss.append(f"이 사이트에 같은 원작({w['n']}) 피규어가 {nsim}개 더 기록되어 있습니다.")
@@ -125,29 +155,28 @@ for x in D:
     nimg=len(x.get('g') or ([1] if x.get('img') else []))
     sim=[y for y in D if y['w']==x['w'] and y['id']!=x['id']][:12]
     def cimg(y): return f'<img src="{e(y["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if y.get('img') else ''
-    simh=''.join(f'<a class="cd" href="{e(y["id"])}.html" target="_blank" rel="noopener"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y["y"]) if y.get("y") else "가격 미정"}</span></a>' for y in sim)
-    desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"예상가 {won(x['y'])}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
-    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('예약 마감',x['dl'])] if x.get('dl') else [])
+    simh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in sim)
+    desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"국내 예상가 {won(x)}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
+    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])
     img=f'<img class="ph" id="mainimg" src="{e(x["img"])}" alt="{e(x["n"])}" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?\'wide\':\'tall\')">' if x.get('img') else ''
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
-    note='<p class="f">이 상품은 제조사 페이지에서 자동으로 가져온 원문 정보이며 아직 한국어로 검수되지 않았습니다.</p>' if x.get('raw') else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(x['n'])}"><meta property="og:description" content="{e(desc)}">{f'<meta property="og:image" content="{e(x["img"])}">' if x.get('img') else ''}
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
-<header class="hd"><div class="w"><a href="../index.html">← 피규어리</a></div></header>
+<header class="hd"><div class="w"><a href="../index.html" id="bk">← 피규어리</a></div></header>
 <main class="w g"><div><div class="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
-<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p>{note}<div class="p">{price}</div>
+<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 {'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}{summ}<h2>발매 이력</h2><ul>{rel}</ul>
-<h2 id="buy">{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}나머지는 “{e(kw)}”(으)로 검색한 결과가 새 창으로 열리며, 다른 상품이 함께 나올 수 있습니다.</p><div class="sh">{shop}</div>
-<p class="f">원화는 100엔당 {cfg['rate_per_100yen']}원 단순 환산 참고값이며 실제 판매가와 다릅니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div></main>
+<h2 id="buy">{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div>
+<p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}</nav>
 <section class="w det" id="det"><h2>상세 사진 <small>제조사 공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div></section>' if simh else ''}
-<div class="w ads"><div class="adb">광고 자리 1 (애드센스 연결 전)</div><div class="adb">광고 자리 2 (애드센스 연결 전)</div></div>
-<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
+{'<div class="w ads"><div class="adb">광고</div><div class="adb">광고</div></div>' if ADS else ''}
+<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';document.getElementById('bk').onclick=ev=>{{if(document.referrer.startsWith(location.origin)&&history.length>1&&!document.referrer.includes('/p/')){{ev.preventDefault();history.back()}}}};const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
     open(P('p',f"{x['id']}.html"),'w').write(page)
 urls=[cfg['base']+'/']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')

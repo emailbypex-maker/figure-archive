@@ -11,7 +11,7 @@
 """
 import json, os, re, sys, time, html, datetime, urllib.request, urllib.parse, urllib.robotparser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kq import kq, P
+from kq import kq, query, P
 
 UA = 'FigureArchiveBot/0.1 (+' + json.load(open(P('data', 'site.json')))['base'] + '/)'
 DELAY = float(os.environ.get('SHOP_DELAY', '10'))
@@ -145,12 +145,15 @@ def main():
                 return not t or (today - datetime.date.fromisoformat(t)).days >= 7
             return (today - datetime.date.fromisoformat(v['t'])).days >= RECHECK_DAYS
         todo = [x for x in D if due(x)]
-        todo.sort(key=lambda x: (shop in L.get(x['id'], {}), x['t'] != 'scale'))
+        # 아직 연결 안 된 것 → 예약 중이거나 앞으로 나올 것 → 스케일 순
+        ym = today.isoformat()[:7]
+        live = lambda x: today.isoformat() <= x.get('dl', '') or bool(x['r'] and x['r'][-1][0] >= ym)
+        todo.sort(key=lambda x: (shop in L.get(x['id'], {}), not live(x), x['t'] != 'scale'))
         n = 0
         for x in todo:
             if n >= MAX_Q:
                 break
-            q = kq(x)
+            q = query(x, W.get(x['w'], {}).get('n', ''))
             url = base + '/product/search.html?keyword=' + urllib.parse.quote(q)
             if not rp.can_fetch(UA, url):
                 log('  robots.txt가 검색 페이지를 막음 → 이 판매처 중단')
