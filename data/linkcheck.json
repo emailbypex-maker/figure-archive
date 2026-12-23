@@ -1,0 +1,110 @@
+{
+ "checked": "2026-12-23",
+ "dead": [],
+ "links": {
+  "https://comics-art.co.kr/": {
+   "name": "코믹스아트",
+   "result": "unknown:봇 확인 화면"
+  },
+  "https://www.maniahouse.co.kr/": {
+   "name": "매니아하우스",
+   "result": "ok"
+  },
+  "https://www.herotime.co.kr/": {
+   "name": "히어로타임",
+   "result": "ok"
+  },
+  "https://www.figurepresso.com/": {
+   "name": "피규어프레소",
+   "result": "ok"
+  },
+  "https://www.hobbylandpuch.com/": {
+   "name": "호비랜드푸치",
+   "result": "ok"
+  },
+  "https://oraora.kr/": {
+   "name": "오라오라피규어",
+   "result": "ok"
+  },
+  "https://www.ttabbaemall.com/": {
+   "name": "따빼몰",
+   "result": "unknown:URLError"
+  },
+  "http://www.hobbyfactory.kr/": {
+   "name": "하비팩토리",
+   "result": "ok"
+  },
+  "https://gundamboom.com/": {
+   "name": "건담붐",
+   "result": "unknown:403"
+  },
+  "https://www.joyhobby.co.kr/": {
+   "name": "조이하비",
+   "result": "ok"
+  },
+  "https://aslmall.com/": {
+   "name": "ASL몰",
+   "result": "ok"
+  },
+  "https://www.gamewoori.com/": {
+   "name": "겜우리",
+   "result": "ok"
+  },
+  "https://brand.naver.com/goodsmilekr": {
+   "name": "굿스마일컴퍼니 코리아",
+   "result": "unknown:429"
+  },
+  "https://brand.naver.com/megahousemall": {
+   "name": "메가하우스 공식몰",
+   "result": "unknown:429"
+  },
+  "https://www.bnkrmall.co.kr/": {
+   "name": "반다이남코몰 코리아",
+   "result": "ok"
+  },
+  "https://smartstore.naver.com/playpickstore/": {
+   "name": "플레이픽스토어",
+   "result": "unknown:490"
+  },
+  "https://smartstore.naver.com/pjh_2019": {
+   "name": "페간샵",
+   "result": "unknown:490"
+  },
+  "https://www.maniahouse.co.kr/product/detail.html?product_no=24258": {
+   "name": "매니아하우스 · yuuka",
+   "result": "ok"
+  },
+  "https://www.maniahouse.co.kr/product/detail.html?product_no=22922": {
+   "name": "매니아하우스 · seia",
+   "result": "ok"
+  },
+  "https://www.herotime.co.kr/product/detail.html?product_no=71115": {
+   "name": "히어로타임 · seia",
+   "result": "ok"
+  },
+  "https://www.hobbylandpuch.com/product/detail.html?product_no=20461": {
+   "name": "호비랜드푸치 · seia",
+   "result": "ok"
+  },
+  "https://www.hobbylandpuch.com/product/detail.html?product_no=19698": {
+   "name": "호비랜드푸치 · miyabi",
+   "result": "ok"
+  },
+  "https://www.maniahouse.co.kr/product/detail.html?product_no=26989": {
+   "name": "매니아하우스 · g1143272",
+   "result": "ok"
+  },
+  "https://www.maniahouse.co.kr/product/detail.html?product_no=27068": {
+   "name": "매니아하우스 · g1143907",
+   "result": "ok"
+  },
+  "https://www.herotime.co.kr/product/detail.html?product_no=78624": {
+   "name": "히어로타임 · g1143907",
+   "result": "ok"
+  },
+  "https://www.hobbylandpuch.com/product/detail.html?product_no=22793": {
+   "name": "호비랜드푸치 · g1143907",
+   "result": "ok"
+  }
+ }
+}
