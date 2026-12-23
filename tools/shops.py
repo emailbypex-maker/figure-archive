@@ -1,4 +1,4 @@
-"""국내 판매처 상품 짝짓기 (GitHub Actions에서 주 1회 실행)
+"""국내 판매처 상품 짝짓기 (GitHub Actions에서 하루 1회, 판매처마다 몇 건씩만 실행)
 
 판매처의 공개 상품 검색 페이지만 읽어서, 우리 상품과 확실히 같은 상품 하나를 찾았을 때만
 그 판매처 상품 페이지 주소를 data/shoplinks.json에 저장한다.
@@ -13,7 +13,7 @@ import json, os, re, sys, time, html, datetime, urllib.request, urllib.parse, ur
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kq import kq, P
 
-UA = 'FigureArchiveBot/0.1 (+https://emailbypex-maker.github.io/figure-archive/)'
+UA = 'FigureArchiveBot/0.1 (+' + json.load(open(P('data', 'site.json')))['base'] + '/)'
 DELAY = float(os.environ.get('SHOP_DELAY', '10'))
 MAX_Q = int(os.environ.get('SHOP_MAX_Q', '25'))
 RECHECK_DAYS = 28
@@ -132,7 +132,6 @@ def main():
         L = {}
     D = [x for x in products() if x['t'] in ('nendo', 'scale', 'figma')]
     today = datetime.date.today()
-    probe_saved = set()
     for shop, base in SHOPS.items():
         log('판매처:', shop)
         rp = robots(base)
@@ -167,10 +166,6 @@ def main():
             if 'challenge' in final or 'cafe24.com/challenge' in page[:3000]:
                 log('  봇 확인 화면 → 이 판매처 중단')
                 break
-            if shop not in probe_saved:
-                os.makedirs(P('data', '_probe'), exist_ok=True)
-                open(P('data', '_probe', f'shop_{shop}.html'), 'w', encoding='utf-8').write(page[:400000])
-                probe_saved.add(shop)
             cands = results(base, page)
             m = match(x, cands)
             ent = L.setdefault(x['id'], {})

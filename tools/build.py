@@ -13,10 +13,17 @@ known={x.get('u','').rstrip('/') for x in D}
 KO=json.load(open(P('data','ko.json'))) if os.path.exists(P('data','ko.json')) else {}
 SK=json.load(open(P('data','series_ko.json'))) if os.path.exists(P('data','series_ko.json')) else {}
 RL=json.load(open(P('data','releases.json'))) if os.path.exists(P('data','releases.json')) else {}
+MAXG=6   # 상품당 보여 줄 공식 사진 수: 대표 1장 + 전체 목록에서 고르게 고른 5장(앞·옆·뒤·세부를 구별할 수 있는 최소한)
+def pick_photos(imgs,main=''):
+    a=list(dict.fromkeys(imgs))
+    if len(a)<=MAXG: return a
+    keep=[a[round(i*(len(a)-1)/(MAXG-1))] for i in range(MAXG)]
+    if main in a and main not in keep: keep[0]=main
+    return keep
 byurl={it.get('url','').rstrip('/'):it for it in COL['items'].values() if it.get('url')}
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
-    if it and it.get('images'): x['g']=it['images']
+    if it and it.get('images'): x['g']=pick_photos(it['images'],x.get('img',''))
     if it:
         for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline')):
             if not x.get(f) and it.get(g): x[f]=it[g]
@@ -40,7 +47,7 @@ for pid,it in sorted(COL['items'].items()):
         if it.get(b): x[a]=it[b]
     if it.get('tax'): x['tx']=it['tax']
     if it.get('deadline'): x['dl']=it['deadline']
-    if it.get('images'): x['g']=it['images']
+    if it.get('images'): x['g']=pick_photos(it['images'],it.get('image',''))
     D.append(x)
 
 json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
@@ -63,6 +70,7 @@ def tidy(x):
 D=[tidy(x) for x in D]
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+t=t.replace('{BASE}',cfg['base'])
 t=t.replace('/*RATE*/8.22',str(RATE)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
 t=t.replace('/*RATE_TXT*/',str(cfg['rate_per_100yen'])).replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
 open(P('index.html'),'w').write(t)

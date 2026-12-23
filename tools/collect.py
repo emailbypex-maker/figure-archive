@@ -5,6 +5,7 @@
 - 상품 주소는 sitemap(있을 때)과, 이미 방문한 공식 페이지에 걸린 상품 링크에서만 얻는다.
   번호를 하나씩 대입해 보는 방식은 쓰지 않는다.
 - 요청 사이에 DELAY 초를 쉬고, 한 번 실행에 MAX_PAGES 개까지만 가져온다.
+- 페이지 원본(HTML)은 저장하지 않는다. 읽고 바로 버린다.
 - 이미지 파일은 내려받지 않는다. 공식 이미지 주소만 기록한다.
 - 가져오는 값은 상품명, 시리즈, 제조사, 가격, 발매월, 사양 같은 사실 정보뿐이다. 설명 문구는 저장하지 않는다.
 - 성인 대상 표시가 있는 상품은 건너뛴다.
@@ -16,9 +17,8 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'data', 'collected.json')
-PROBE = os.path.join(ROOT, 'data', '_probe')
 SITE = 'https://www.goodsmile.com'
-UA = 'FigureArchiveBot/0.1 (+https://emailbypex-maker.github.io/figure-archive/)'
+UA = 'FigureArchiveBot/0.1 (+' + json.load(open(os.path.join(ROOT, 'data', 'site.json')))['base'] + '/)'
 DELAY = float(os.environ.get('DELAY', '4'))
 MAX_PAGES = int(os.environ.get('MAX_PAGES', '120'))
 PRODUCT_RE = re.compile(r'^https://www\.goodsmile\.com/en/product/(\d+)')
@@ -284,8 +284,6 @@ def main():
             h = get(sd)
             frontier |= set(LINK_RE.findall(h))
             scale_ids |= set(SCALE_RE.findall(h))
-            os.makedirs(PROBE, exist_ok=True)
-            open(os.path.join(PROBE, 'seed_' + re.sub(r'\W+', '_', sd.rsplit('/', 1)[-1]) + '.html'), 'w').write(h)
             log('seed', sd, '상품 링크', len(set(LINK_RE.findall(h))))
         except Exception as e:
             log('seed 실패', sd, e)
@@ -316,7 +314,6 @@ def main():
     todo = [u for u in todo if u not in first]
     need = first + need
     plan = need[:MAX_PAGES] + todo[:max(0, MAX_PAGES - len(need))] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
-    os.makedirs(PROBE, exist_ok=True)
     n = 0
     for u in plan:
         if not rp.can_fetch(UA, u):
@@ -328,8 +325,6 @@ def main():
             log('실패', u, e)
             time.sleep(DELAY)
             continue
-        if len([f for f in os.listdir(PROBE) if not f.startswith('seed')]) < 2:
-            open(os.path.join(PROBE, f'{pid}.html'), 'w').write(h)   # 파서 점검용 샘플 2개만 보관
         found = set(LINK_RE.findall(h)) - {pid}
         scale_ids |= set(SCALE_RE.findall(h))
         frontier |= found
