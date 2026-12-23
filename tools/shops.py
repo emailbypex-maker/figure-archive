@@ -91,6 +91,30 @@ def nums(t):
     return set(re.findall(r'(?:넨도로이드|nendoroid|피그마|figma)\s*#?\s*(\d{3,4})', t, re.I))
 
 
+MAKERS = {'굿스마일컴퍼니': ('굿스마일', 'goodsmile'), '굿스마일 아츠 상하이': ('굿스마일', 'goodsmile'), '굿스마일 아츠': ('굿스마일', 'goodsmile'), 'GOODSMILE RACING': ('굿스마일', 'goodsmile'),
+          '맥스팩토리': ('맥스팩토리', '맥스펙토리', 'maxfactory'), 'Phat! Company': ('팻컴퍼니', '팟컴퍼니', '팻!', 'phat'), '카도카와': ('카도카와', 'kadokawa'), '애니플렉스': ('애니플렉스', 'aniplex'),
+          '클레이넬': ('클레이넬', 'claynel'), '원더풀 웍스': ('원더풀웍스', 'wonderfulworks')}
+OTHERS = ('코토부키야', '고토부키야', '후류', 'f:nex', 'fnex', '프리잉', 'freeing', '알터', 'alter', '메가하우스', '반다이', '타이토', '세가', '반프레스토', '아마쿠니', '플럼', 'plum', 'apex', '에이펙스', '미토스', 'myethos',
+          '하비사쿠라', '하비재팬', '애니기프트', 'anigift', '골든헤드', 'goldenhead', '미유키', 'miyuki', '미메요이', 'dmm', '유니온', 'wings', '큐즈큐', 'quesq', '스피리테일', 'spiritale', '네온맥스', 'neonmax', '솔라레인', 'solarain', '애니메스터', '레인네코', 'bell', '벨파인')
+
+
+def same_maker(x, n):
+    """상품명에 다른 제조사가 적혀 있으면 False. 제조사가 안 적혀 있으면 통과."""
+    mine = MAKERS.get(x.get('mk'), ())
+    if any(norm(m) in n for m in mine):
+        return True
+    rest = [m for k, v in MAKERS.items() for m in v if m not in mine] + list(OTHERS)
+    return not any(norm(m) in n for m in rest)
+
+
+def version_ok(x, n):
+    """우리 상품명에 버전·의상 표기가 있으면 그중 한 낱말은 판매처 상품명에도 있어야 한다."""
+    t = re.sub(r'\[.*?\]|피규어|스케일|1/\d+|\((?:재판|\d차 예약)\)', ' ', x['n'])
+    v = ' '.join(re.findall(r'\((.*?)\)', t)) + ' ' + re.sub(r'\(.*?\)', ' ', t).partition(':')[2]
+    w = [norm(k) for k in re.split(r'[\s,&/]+', v) if len(norm(k)) >= 2 and not re.match(r'(?i)ver', k)]
+    return not w or any(k in n for k in w)
+
+
 def match(x, cands):
     key = norm(kq(x))
     basic = '[basic]' in x['n'].lower() or 'basic' in (x.get('o') or '').lower()
@@ -117,6 +141,8 @@ def match(x, cands):
             r2 = re.search(r'1/\d+', name)
             if ratio and r2 and r2.group(0) != ratio.group(0):
                 continue
+        if not same_maker(x, n) or not version_ok(x, n):
+            continue
         theirs = nums(name)
         if my_num and theirs and not (my_num & theirs):
             continue
@@ -181,6 +207,13 @@ def main():
                 ent.setdefault('_tried', {})[shop] = today.isoformat()
                 log(f'  보류 {x["id"]} "{q}" 후보 {len(cands)}개')
             time.sleep(DELAY)
+    # 이미 연결된 것도 지금 규칙으로 다시 대조해 어긋나면 푼다
+    BY = {x['id']: x for x in D}
+    for pid, ent in L.items():
+        for k in [k for k in ent if not k.startswith('_')]:
+            if pid in BY and not match(BY[pid], [('0', ent[k]['n'])]):
+                log('  재대조 실패 → 연결 해제', pid, k, ent[k]['n'])
+                ent.pop(k)
     # 판매처끼리 넨도로이드·figma 번호가 엇갈리면 그 상품은 전부 연결하지 않는다
     for pid, ent in L.items():
         got = {k: v for k, v in ent.items() if not k.startswith('_')}
