@@ -127,6 +127,16 @@ except Exception: LK={}
 def mainpic(x):
     g=x.get('g') or []
     return g[0] if g and x['img'] not in g and not x.get('fp') else x['img']
+# 예전 표기로 적힌 값이 들어와도 화면의 말은 하나로 고정한다
+LKOLD={'짧은 머리':'숏컷','어깨 길이':'중단발','긴 머리':'장발','트윈테일':'양갈래','모자·관':'모자','무대·아이돌':'무대의상','동양풍 의상':'전통의상','판타지 의상':'판타지의상','갑옷·전투복':'전투복','스포츠·레이싱':'운동복','서 있음':'서기','앉음':'앉기','누움':'눕기','역동적':'움직이기','SD(넨도로이드)':'SD형','보통 체형':'보통형','아담한 체형':'아담형','장신 체형':'장신형','건장한 체형':'근육형'}
+LKITEM=('안경','모자','무기','총기','악기')
+for o in LK.values():
+    for k in ('len','fit','pose','body'):
+        if o.get(k): o[k]=LKOLD.get(o[k],o[k])
+    if isinstance(o.get('sty'),str): o['sty']=[o['sty']]
+    for k in ('sty','ft'):
+        if o.get(k): o[k]=[LKOLD.get(v,v) for v in o[k]]
+    o['it']=[v for v in o.get('ft',[]) if v in LKITEM]; o['ft']=[v for v in o.get('ft',[]) if v not in LKITEM]
 _hair={}
 for x in D:
     o=LK.get(x['id'])
@@ -135,7 +145,7 @@ NOLOOK=[]
 for x in D:
     o=LK.get(x['id'])
     if o:
-        x['a']={k:o[s] for k,s in (('h','hair'),('l','len'),('s','sty'),('o','fit'),('c','col'),('f','ft'),('p','pose'),('b','body')) if o.get(s)}
+        x['a']={k:o[s] for k,s in (('h','hair'),('m','face'),('l','len'),('s','sty'),('o','fit'),('c','col'),('f','ft'),('i','it'),('p','pose'),('b','body')) if o.get(s)}
         if x.get('img') and mainpic(x).endswith(o['im']) and o.get('f'): x['fc']=o['f']
         if o.get('v')=='전체': x['vf']=1
         if o.get('p') and 'fc' in x:   # 얼굴이 크게 찍힌 사진. 갤러리에서 사라졌으면 쓰지 않는다
@@ -144,7 +154,7 @@ for x in D:
     else:   # 새 상품: 같은 캐릭터의 머리색과 넨도로이드 체형만 채워 두고, 나머지는 판독 전으로 남긴다
         a={}
         if _hair.get(x.get('c')): a['h']=list(collections.Counter(_hair[x['c']]).most_common(1)[0][0])
-        if x['t']=='nendo': a['b']='SD(넨도로이드)'
+        if x['t']=='nendo': a['b']='SD형'
         if a: x['a']=a
     if not o or (x['t']=='scale' and x.get('img') and 'fc' not in x): NOLOOK.append(x['id'])
 if NOLOOK: print('외형·얼굴 위치 미기록:',len(NOLOOK),NOLOOK[:20])
@@ -162,7 +172,7 @@ def face(x,k=2.3,alt='',lazy=True):
     return f'<span class="fcw" style="width:{100/h:.3f}%;height:{100/h:.3f}%;left:{-X/h*100:.3f}%;top:{top}"><img {at} {ex}></span>'
 def looktext(x):
     a=x.get('a') or {}
-    return [v if v=='금발' else v+' 머리' for v in a.get('h',[])]+[a[k] for k in ('l','s','o') if a.get(k)]+[v+' 의상' for v in a.get('c',[])]+a.get('f',[])+[a[k] for k in ('p','b') if a.get(k)]
+    return [v if v=='금발' else v+' 머리' for v in a.get('h',[])]+[a[k] for k in ('m','l') if a.get(k)]+a.get('s',[])+[a[k] for k in ('o',) if a.get(k)]+[v+' 의상' for v in a.get('c',[])]+a.get('f',[])+a.get('i',[])+[a[k] for k in ('p','b') if a.get(k)]
 def alike(x):
     A=x.get('a') or {}
     if not A: return []
@@ -172,7 +182,7 @@ def alike(x):
     for y in D:
         B=y.get('a')
         if not B or y['id']==x['id'] or y['w']==x['w']: continue   # 같은 원작은 따로 보여 주므로 뺀다
-        s=(3 if sh(A,B,'h') else 0)+eq(B,'l',1)+eq(B,'s',2)+eq(B,'o',3)+(2 if sh(A,B,'c') else 0)+min(4,2*sh(A,B,'f'))+eq(B,'p',.5)+eq(B,'b',.5)+(1 if x['t']==y['t'] else 0)
+        s=(3 if sh(A,B,'h') else 0)+eq(B,'l',1)+eq(B,'m',1)+(2 if set(A.get('s',[]))&set(B.get('s',[]))-{'생머리'} else 0)+eq(B,'o',3)+(2 if sh(A,B,'c') else 0)+min(4,2*(sh(A,B,'f')+sh(A,B,'i')))+eq(B,'p',.5)+eq(B,'b',.5)+(1 if x['t']==y['t'] else 0)
         if s>=8: r.append((-s,y['id'],y))
     return [y for _,_,y in sorted(r,key=lambda v:v[:2])[:8]]
 t=open(P('templates','index.html')).read()

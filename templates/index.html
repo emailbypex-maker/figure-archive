@@ -223,22 +223,24 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 </section>
 <style>
 #s-look,#s-all{scroll-margin-top:124px}
-.lkp{display:grid;gap:10px}
-.lkf{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px;align-items:start}
-.lkf h3{font-size:13px;padding-top:9px;color:var(--mut)}
-.lko{display:flex;flex-wrap:wrap;gap:5px}
-.lko button{border:1px solid var(--line);background:var(--bg);border-radius:99px;min-height:34px;padding:0 11px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
-.lko button small{color:var(--mut);font-weight:600;font-size:11px}
-.lko button i{width:15px;height:15px;border-radius:50%;background:var(--s);border:1px solid rgb(128 128 128/.6)}
-.lko button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.lko button[aria-pressed=true] small{color:inherit;opacity:.7}
+.lkp{display:grid;gap:14px;padding-top:4px}
+.lkf{display:grid;gap:6px}
+.lkf h3{font-size:14px;color:var(--ink)}
+.lko{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
+.lko button{position:relative;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;min-height:78px;padding:8px 4px 7px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;line-height:1.2}
+.lko b{font-size:13px;font-weight:700;white-space:nowrap}
+.lko small{color:var(--mut);font-weight:600;font-size:11px}
+.lko svg{width:34px;height:34px;color:#c9cedb}
+.lko svg .k{fill:currentColor}.lko svg .d{fill:#8b93a8}.lko svg .b{fill:#596178}.lko svg .s{fill:#f6dfcf}.lko svg .a{fill:var(--pri)}.lko svg .e{fill:var(--bg)}
+.lko svg .l,.lko svg .la,.lko svg .le{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.lko svg .la{stroke:var(--pri);stroke-width:3}.lko svg .le{stroke:var(--bg);stroke-width:3}
+.lko i{width:26px;height:26px;border-radius:50%;background:var(--s);border:1px solid rgb(160 166 184/.6)}
+.lko.cl{grid-template-columns:repeat(auto-fill,minmax(60px,1fr))}.lko.cl button{min-height:66px}
+.lko button:hover:not(:disabled){border-color:var(--mut)}
+.lko button[aria-pressed=true]{border-color:var(--pri);background:#33291a}
+.lko button[aria-pressed=true] small{color:var(--pri)}.lko button[aria-pressed=true] .e{fill:#33291a}.lko button[aria-pressed=true] .le{stroke:#33291a}
+.lko button[aria-pressed=true]::after{content:"✓";position:absolute;top:4px;right:4px;width:16px;height:16px;border-radius:50%;background:var(--pri);color:var(--onp);font-size:11px;font-weight:900;line-height:16px;text-align:center}
 .lko button:disabled{opacity:.35;cursor:default}
-.lkpre{border-top:1px solid var(--line);padding:10px 0 12px}
-.lkpre div{display:flex;flex-wrap:wrap;gap:6px}
-.lkpre button{border:1px solid var(--line);background:var(--sf2);border-radius:10px;min-height:36px;padding:0 11px;font-size:13px;font-weight:700;cursor:pointer}
-.lkpre button small{color:var(--mut);margin-left:6px}
-.lkpre button:hover{border-color:var(--pri)}
-@media(max-width:480px){.lkf{grid-template-columns:minmax(0,1fr);gap:4px}.lkf h3{padding-top:0}.lko button{min-height:38px}}
+@media(max-width:480px){.lko{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.lko.cl{grid-template-columns:repeat(6,minmax(0,1fr))}.lko button{padding-inline:1px;min-height:74px}.lko b{font-size:12px;letter-spacing:-.03em}}
 </style>
 <style>
 .lay{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
@@ -309,7 +311,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
  <div class="lay">
   <div class="srch2">
    <details class="flt" id="flt"><summary>상세 검색 <span id="fc" class="smp"></span></summary><div id="fbox"></div><button class="rs" id="rs">조건 초기화</button></details>
-   <details class="flt" id="s-look"><summary>외형으로 찾기 <span id="lkn" class="smp"></span></summary><div class="lkpre" id="lkpre"></div><div class="lkp" id="lkp"></div><button class="rs" id="lkx" style="margin-top:12px">외형 선택 초기화</button></details>
+   <details class="flt" id="s-look"><summary>외형으로 찾기 <span id="lkn" class="smp"></span></summary><div class="lkp" id="lkp"></div><button class="rs" id="lkx" style="margin-top:12px">외형 선택 초기화</button></details>
   </div>
   <div>
    <div class="serb" id="serb" aria-label="스케일·제조사로 보기"></div><div class="stab" id="stab" role="tablist" aria-label="목록 보기"></div><div class="tool"><div class="srt" id="srt"></div><span class="cnt" id="cnt" aria-live="polite"></span></div>
@@ -668,40 +670,102 @@ $('dock-b').addEventListener('click',e=>{const u=e.target.closest('[data-unfav]'
 addEventListener('storage',()=>{if(dk.classList.contains('on'))dock()});
 addEventListener('focus',()=>{if(dk.classList.contains('on'))dock()});
 
-/* 외형으로 찾기: x.a = {h 머리색, l 길이, s 모양, o 의상, c 의상 색, f 특징, p 자세, b 체형} */
+/* 외형으로 찾기: x.a = {h 머리색, m 얼굴상, l 길이, s 헤어스타일[], o 의상, c 의상 색, f 특징[], i 소품[], p 자세, b 체형} */
 const SW={'검정':'#26262b','갈색':'#80543a','금발':'#f0cf6a','노랑':'#f2c933','주황':'#ee8233','분홍':'#f39ab8','빨강':'#cf3038','보라':'#7e57b5','파랑':'#4583d8','청록':'#25b5ae','초록':'#4d9a55','은·백':'#dfe3ea','흰색':'#ffffff'};
 const LKF=[
  ['t','종류',['scale','nendo','figma'],x=>[x.t]],
+ ['m','얼굴상',['고양이상','강아지상','여우상','늑대상','토끼상','사슴상'],x=>[x.a.m]],
  ['h','머리색',['검정','갈색','금발','주황','분홍','빨강','보라','파랑','청록','초록','은·백'],x=>x.a.h||[]],
- ['l','머리 길이',['짧은 머리','어깨 길이','긴 머리'],x=>[x.a.l]],
- ['s','머리 모양',['트윈테일','포니테일','땋은 머리'],x=>[x.a.s]],
- ['o','의상',['교복','드레스','메이드복','무대·아이돌','일상복','정장·제복','동양풍 의상','판타지 의상','갑옷·전투복','바디슈트','스포츠·레이싱','수영복'],x=>[x.a.o]],
- ['c','의상 색',['검정','흰색','빨강','분홍','주황','노랑','초록','청록','파랑','보라','갈색'],x=>x.a.c||[]],
- ['f','특징',['동물 귀','뿔','날개','꼬리','헤일로','안경','모자·관','무기','악기'],x=>x.a.f||[]],
- ['p','자세',['서 있음','앉음','역동적','누움'],x=>[x.a.p]],
- ['b','체형',['아담한 체형','보통 체형','장신 체형','건장한 체형','SD(넨도로이드)','마스코트형'],x=>[x.a.b]]
+ ['l','머리 길이',['숏컷','단발','중단발','장발','초장발'],x=>[x.a.l]],
+ ['s','헤어스타일',['생머리','웨이브','레이어드','양갈래','포니테일','사이드테일','땋은 머리','올림머리','반묶음'],x=>x.a.s||[]],
+ ['b','체형',['아담형','보통형','장신형','근육형','SD형','마스코트형'],x=>[x.a.b]],
+ ['p','자세',['서기','앉기','눕기','움직이기'],x=>[x.a.p]],
+ ['f','신체 특징',['동물 귀','꼬리','뿔','날개','헤일로'],x=>x.a.f||[]],
+ ['i','소품',['무기','총기','악기','모자','안경'],x=>x.a.i||[]],
+ ['o','의상',['일상복','교복','정장·제복','드레스','메이드복','무대의상','전통의상','판타지의상','전투복','바디슈트','운동복','수영복'],x=>[x.a.o]],
+ ['c','의상 색',['검정','흰색','빨강','분홍','주황','노랑','초록','청록','파랑','보라','갈색'],x=>x.a.c||[]]
 ];
+/* 선택 버튼 그림. 48칸 격자, k=칠(글자색) l=선 s=피부 a=강조 */
+const IC=(()=>{
+ const P=(d,c='k')=>`<path class="${c}" d="${d}"/>`,C=(x,y,r,c='k',ry)=>`<ellipse class="${c}" cx="${x}" cy="${y}" rx="${r}" ry="${ry||r}"/>`;
+ const bang='M13 22C12 9 18 5 24 5s12 4 11 17c-3-2-5-5-6-8-3 5-9 7-16 8z',face=C(24,22,10,'s',11),cap='M11 24C10 9 16 4 24 4s14 5 13 20z';
+ const head=(back,front='')=>P(cap)+back+face+P(bang)+front;
+ const len=y=>P('M12 48c0-9 4-13 12-13s12 4 12 13z','b')+P(`M13 16C13 7 18 3 24 3s11 4 11 13l1 ${y-16}q0 2-2 2H14q-2 0-2-2z`)+C(24,17,7.5,'s',8.5)+P('M15 18C15 8 19 6 24 6s9 2 9 12c-3-1-4-3-5-6-3 4-7 6-13 6z');
+ const eye=(d=0)=>C(18,29,2,'e',2.6)+C(30,29,2,'e',2.6),ani=(ear,f)=>ear+f+eye()+P('M22.500 33.500h3L24 35.500z','e');
+ const wear=d=>P(d),man=(h,b)=>C(...h)+P(b,'l');
+ const V={
+  't:scale':C(24,10,5)+P('M18 17h12l-2 9 5 11H15l5-11z')+P('M10 39h28l3 5H7z','a'),
+  't:nendo':C(24,16,13)+P('M17 30h14l2 11H15z')+P('M11 43h26','la'),
+  't:figma':C(24,8,5)+P('M24 15v12M24 17l-9 6-2 8M24 17l9-5 3-8M24 27l-7 8 1 9M24 27l8 7 5 8','l')+[[15,23],[33,12],[17,35],[32,34],[24,27]].map(q=>C(q[0],q[1],2.6,'a')).join(''),
+  'm:고양이상':ani(P('M9 24 10 6l12 9zM39 24 38 6l-12 9z'),C(24,27,16,'k',14)),
+  'm:강아지상':ani('',C(24,27,14,'k',15)+P('M14 13C5 10 3 20 6 31c4 3 8-2 9-8zM34 13c9-3 11 7 8 18-4 3-8-2-9-8z','d')),
+  'm:여우상':ani(P('M7 22 9 4l13 11zM41 22 39 4 26 15z'),P('M7 20q17-12 34 0c0 9-9 16-17 24C16 36 7 29 7 20z')),
+  'm:늑대상':ani(P('M11 18 14 3l8 9zM37 18 34 3l-8 9z'),P('M24 10c8 0 12 4 14 10l5 6-5 1 3 6-6 1-4 6-7 5-7-5-4-6-6-1 3-6-5-1 5-6c2-6 6-10 14-10z')),
+  'm:토끼상':ani(C(17,11,4,'k',10)+C(31,11,4,'k',10),C(24,29,14,'k',13)),
+  'm:사슴상':ani(P('M18 16 13 9V3M13 9 7 7M30 16l5-7V3M35 9l6-2','l')+P('M13 21 3 17l6 9zM35 21l10-4-6 9z'),P('M24 14c8 0 12 5 11 13-1 9-6 17-11 17s-10-8-11-17c-1-8 3-13 11-13z')),
+  'l:숏컷':len(19),'l:단발':len(26),'l:중단발':len(33),'l:장발':len(40),'l:초장발':len(46),
+  's:생머리':head(P('M11 20h26v24H11z')),
+  's:웨이브':head(P('M12 16c-6 4 1 8-3 13s2 6-1 11 6 6 9 3 5 2 7 1 5 2 7-1 12 2 9-3 3-6-1-11 3-9-3-13z')),
+  's:레이어드':head(P('M11 16 4 24l5-1-5 10 7-3-2 11 8-6h14l8 6-2-11 7 3-5-10 5 1-7-8z')),
+  's:양갈래':head(P('M12 12C3 10 2 22 4 43c7-3 9-14 9-25zM36 12c9-2 10 10 8 31-7-3-9-14-9-25z')),
+  's:포니테일':head(P('M31 8c10-6 15 3 13 16-1 8-4 14-8 18-1-10 2-20-5-28z')),
+  's:사이드테일':head(P('M34 26c8 1 9 9 5 20-6-2-9-10-8-17z'),C(35,27,2.6,'a')),
+  's:땋은 머리':head([[10,28],[10,35],[10,41],[38,28],[38,35],[38,41]].map(q=>C(q[0],q[1],4.2,'k',3.8)).join('')+P('M8 44h4l1 4H7zM36 44h4l1 4h-6z','a')),
+  's:올림머리':head(C(24,5,7,'k',5)+P('M17 10h14','la')),
+  's:반묶음':head(P('M11 20h26v24H11z'),P('M24 6 16 1v9zM24 6l8-5v9z','a')),
+  'b:아담형':C(24,20,6)+P('M18 28h12l1 9h-2l-1 8h-8l-1-8h-2z'),
+  'b:보통형':C(24,11,5.500)+P('M17 18h14l1 13h-3l-1 14h-8l-1-14h-3z'),
+  'b:장신형':C(24,6,4.500)+P('M17 12h14l1 14h-3l-1 20h-8l-1-20h-3z'),
+  'b:근육형':C(24,8,5)+P('M10 15q14-4 28 0l3 14h-6l-2-7-2 9 1 15h-6l-2-12-2 12h-6l1-15-2-9-2 7H7z'),
+  'b:SD형':C(24,16,14)+P('M18 31h12l2 8h-3l-1 6h-8l-1-6h-3z'),
+  'b:마스코트형':C(24,27,17,'k',15)+C(12,12,5)+C(36,12,5)+C(18,25,2,'e',3)+C(30,25,2,'e',3)+C(16,43,6,'k',3)+C(32,43,6,'k',3),
+  'p:서기':C(24,8,5)+P('M24 16v14M24 18l-7 11M24 18l7 11M24 30l-4 14M24 30l4 14','l'),
+  'p:앉기':C(20,9,5)+P('M20 17v14h13v13M20 20l10 6','l')+P('M13 33h14v11H13z','a'),
+  'p:눕기':C(9,28,5)+P('M17 30h15l12 2M20 30l8-9','l')+P('M4 38h40','la'),
+  'p:움직이기':C(30,8,5)+P('M27 15l-6 13M26 17l-12 1M26 17l8 7 7-4M21 28l10 5-3 11M21 28l-6 8-11 1','l'),
+  'f:동물 귀':P('M7 34 10 7l14 15L38 7l3 27c-9-7-25-7-34 0z')+P('M12 23l1-8 6 7zM36 23l-1-8-6 7z','e'),
+  'f:꼬리':P('M8 42c18 2 26-8 22-18-3-8 0-16 10-18 4 8 2 12-1 17 4 14-10 26-31 19z'),
+  'f:뿔':P('M8 6c-3 14 1 25 13 30l2-9C15 25 11 17 8 6zM40 6c3 14-1 25-13 30l-2-9c8-2 12-10 15-21z'),
+  'f:날개':P('M23 40C6 40 2 24 4 8c6 8 13 9 18 15zM25 40C42 40 46 24 44 8c-6 8-13 9-18 15z'),
+  'f:헤일로':C(24,12,15,'la',5)+C(24,31,9,'k',10),
+  'i:무기':P('M40 5 41 11 21 32l-5-5L35 6z')+P('M11 25 23 37M15 33 7 41','l'),
+  'i:총기':P('M3 15h35v-3h3v3h4v7H29l-2 5h-7l-4 13H7l4-16H3z')+P('M22 23v3h2l1-3z','e'),
+  'i:악기':P('M40 4l4 4-15 17-5-5z')+P('M21 18c4 0 5 3 9 8 1 5-4 5-5 8-1 8-9 12-16 7S4 27 12 24c4-1 4-6 9-6z')+C(18,31,3.500,'e'),
+  'i:모자':P('M14 29C14 12 18 8 24 11c6-3 10 1 10 18z')+C(24,33,21,'k',6)+P('M14 26h20','la'),
+  'i:안경':C(13,25,9,'l',8)+C(35,25,9,'l',8)+P('M22 24q2-2 4 0','l'),
+  'o:일상복':wear('M16 7q8 6 16 0l13 8-5 10-6-3v20H14V22l-6 3-5-10z'),
+  'o:교복':wear('M16 5 5 13l4 9 5-3v8h20v-8l5 3 4-9L32 5z')+P('M13 29h22l5 15H8z','d')+P('M16 5l8 10 8-10M24 15l-4 8 4-3 4 3z','la'),
+  'o:정장·제복':wear('M16 5 6 11 4 40h8l1-20v24h22V20l1 20h8l-2-29L32 5z')+P('M17 5l7 17 7-17z','e')+P('M24 9l-3 4 3 13 3-13z','a'),
+  'o:드레스':wear('M17 4v6l3 11C16 30 8 36 5 44h38c-3-8-11-14-15-23l3-11V4l-7 7z')+P('M19 21h10','la'),
+  'o:메이드복':wear('M17 4 9 11l4 7 5-2 1 6L6 44h36L29 22l1-6 5 2 4-7-8-7z')+P('M19 8h10l-1 13 6 17H14l6-17z','s'),
+  'o:무대의상':wear('M17 5l3 13-1 5h10l-1-5 3-13-7 6z')+P('M19 24 5 33l5 2-1 5 7-1 3 5 5-4 5 4 3-5 7 1-1-5 5-2-14-9z','d')+P('M24 11l1.500 3 3.500.5-2.500 2.500.5 3.500-3-1.500-3 1.500.5-3.500-2.500-2.500 3.500-.5z','a'),
+  'o:전통의상':wear('M17 4h14l14 8-2 18h-8V44H13V30H5L3 12z')+P('M17 4l12 18M31 4 19 20','le')+P('M13 23h22v6H13z','a'),
+  'o:판타지의상':wear('M24 4c-9 0-11 6-10 13L4 44h40L34 17c1-7-1-13-10-13z')+C(24,14,6,'e',7)+C(24,26,2.600,'a'),
+  'o:전투복':wear('M24 3 41 9c1 16-4 29-17 36C11 38 6 25 7 9z')+P('M24 10v27M14 20h20','le'),
+  'o:바디슈트':wear('M18 4h12l8 6 3 20h-5l-3-13-2 9 2 19h-7l-2-15-2 15h-7l2-19-2-9-3 13H7l3-20z')+P('M24 5v22','la'),
+  'o:운동복':wear('M15 6h5q4 7 8 0h5l1 12h4v24H10V18h4z')+P('M21 20h5v16','le'),
+  'o:수영복':wear('M15 4h4c0 6 2 9 5 9s5-3 5-9h4l1 14-3 8 5 8c-6 1-9 4-9 10h-6c0-6-3-9-9-10l5-8-3-8z')
+ };
+ return (k,v)=>V[k+':'+v]?`<svg viewBox="0 0 48 48" aria-hidden="true">${V[k+':'+v]}</svg>`:''})();
 const LKS={};LKF.forEach(f=>LKS[f[0]]=new Set());
 const LA=D.filter(x=>x.a);
 const LKN=(k,v)=>k==='t'?TN[v]:k==='h'?v+(v==='금발'?'':' 머리'):k==='c'?v+' 의상':v;
 const lookOf=x=>x.a?LKF.filter(f=>f[0]!=='t').flatMap(([k,,o,g])=>g(x).filter(v=>v&&o.includes(v)).map(v=>[k,v])):[];
-/* 특징은 고른 것을 모두 갖춘 상품만, 나머지 칸은 고른 것 중 하나라도 맞으면 통과 */
+/* 신체 특징과 소품은 고른 것을 모두 갖춘 상품만, 나머지 칸은 고른 것 중 하나라도 맞으면 통과 */
+const LKA=k=>k==='f'||k==='i';
 const lkAny=()=>LKF.some(f=>LKS[f[0]].size);
-const lkOk=(x,skip)=>!lkAny()||!!x.a&&LKF.every(([k,,,g])=>{const s=LKS[k];if(k===skip||!s.size)return true;const v=g(x);return k==='f'?[...s].every(q=>v.includes(q)):v.some(q=>s.has(q))});
+const lkOk=(x,skip)=>!lkAny()||!!x.a&&LKF.every(([k,,,g])=>{const s=LKS[k];if(k===skip||!s.size)return true;const v=g(x);return LKA(k)?[...s].every(q=>v.includes(q)):v.some(q=>s.has(q))});
 const likeOf=x=>{if(!x.a)return[];const sh=(a,b)=>(a||[]).filter(v=>(b||[]).includes(v)).length,e=(p,q,n)=>p&&p===q?n:0,A=x.a;
- return LA.filter(y=>y.id!==x.id).map(y=>{const B=y.a;return[y,(sh(A.h,B.h)?3:0)+e(A.l,B.l,1)+e(A.s,B.s,2)+e(A.o,B.o,3)+(sh(A.c,B.c)?2:0)+Math.min(4,sh(A.f,B.f)*2)+e(A.p,B.p,.5)+e(A.b,B.b,.5)+(x.t===y.t?1:0)]}).filter(r=>r[1]>=8).sort((a,b)=>b[1]-a[1]).slice(0,18).map(r=>r[0])};
-const LKP=[[['h','은·백'],['f','동물 귀']],[['h','검정'],['l','긴 머리'],['o','교복']],[['f','뿔'],['o','드레스']],[['h','분홍'],['l','긴 머리']],[['s','트윈테일'],['o','무대·아이돌']],[['f','헤일로'],['f','무기']],[['t','scale'],['p','앉음']],[['t','scale'],['o','갑옷·전투복']]];
+ return LA.filter(y=>y.id!==x.id).map(y=>{const B=y.a;return[y,(sh(A.h,B.h)?3:0)+e(A.l,B.l,1)+e(A.m,B.m,1)+((A.s||[]).some(v=>v!=='생머리'&&(B.s||[]).includes(v))?2:0)+e(A.o,B.o,3)+(sh(A.c,B.c)?2:0)+Math.min(4,(sh(A.f,B.f)+sh(A.i,B.i))*2)+e(A.p,B.p,.5)+e(A.b,B.b,.5)+(x.t===y.t?1:0)]}).filter(r=>r[1]>=8).sort((a,b)=>b[1]-a[1]).slice(0,18).map(r=>r[0])};
 function look(){
  const LA=D.filter(x=>x.a&&passF(x));
- $('lkp').innerHTML=LKF.map(([k,l,o,g])=>`<div class="lkf"><h3 id="lh-${k}">${l}</h3><div class="lko" role="group" aria-labelledby="lh-${k}">${o.map(v=>{const on=LKS[k].has(v);
-  const n=k==='f'&&!on?LA.filter(x=>lkOk(x)&&g(x).includes(v)).length:LA.filter(x=>lkOk(x,k==='f'?null:k)&&g(x).includes(v)).length;
-  return `<button data-lk="${k}" data-v="${esc(v)}" aria-pressed="${on}"${!n&&!on?' disabled':''}>${k==='h'||k==='c'?`<i style="--s:${SW[v]}"></i>`:''}${esc(k==='t'?TN[v]:k==='h'||k==='c'?v:v.replace(' 체형','').replace(' 의상',''))}<small>${n}</small></button>`}).join('')}</div></div>`).join('');
+ $('lkp').innerHTML=LKF.map(([k,l,o,g])=>`<div class="lkf"><h3 id="lh-${k}">${l}</h3><div class="lko${k==='h'||k==='c'?' cl':''}" role="group" aria-labelledby="lh-${k}">${o.map(v=>{const on=LKS[k].has(v);
+  const n=LKA(k)&&!on?LA.filter(x=>lkOk(x)&&g(x).includes(v)).length:LA.filter(x=>lkOk(x,LKA(k)?null:k)&&g(x).includes(v)).length;
+  return `<button data-lk="${k}" data-v="${esc(v)}" aria-pressed="${on}"${!n&&!on?' disabled':''}>${k==='h'||k==='c'?`<i style="--s:${SW[v]}"></i>`:IC(k,v)}<b>${esc(k==='t'?TN[v]:v)}</b><small>${n}</small></button>`}).join('')}</div></div>`).join('');
  const n=LKF.reduce((c,f)=>c+LKS[f[0]].size,0);$('lkx').disabled=!n;$('lkn').textContent=n?n+'개 선택':'이름을 몰라도 모습으로 찾기';$('lkn').className='smp '+(n?'n':'hint');
- $('lkpre').innerHTML='<div>'+LKP.map((s,i)=>{const c=LA.filter(x=>s.every(([k,v])=>LKF.find(f=>f[0]===k)[3](x).includes(v))).length;return c?`<button data-lp="${i}">${s.map(([k,v])=>esc(LKN(k,v))).join(' + ')}<small>${c}</small></button>`:''}).join('')+'</div>';
 }
 $('lkx').onclick=()=>{LKF.forEach(f=>LKS[f[0]].clear());all()};
 document.addEventListener('click',e=>{
- const p=e.target.closest('[data-lp]');if(p){LKF.forEach(f=>LKS[f[0]].clear());LKP[p.dataset.lp].forEach(([k,v])=>LKS[k].add(v));all();document.querySelector(`[data-lp="${p.dataset.lp}"]`)?.focus({preventScroll:true});return}
  const b=e.target.closest('[data-lk]');if(!b)return;const k=b.dataset.lk,v=b.dataset.v;
  if(b.closest('#dlg')){LKF.forEach(f=>LKS[f[0]].clear());FS.forEach(f=>SEL[f[0]].clear());$('q').value='';LKS[k].add(v);all();closeD();$('s-look').open=true;setTimeout(()=>$('s-look').scrollIntoView(),60);return}
  LKS[k].has(v)?LKS[k].delete(v):LKS[k].add(v);all();[...$('lkp').querySelectorAll('[data-lk]')].find(n=>n.dataset.lk===k&&n.dataset.v===v)?.focus({preventScroll:true})});
@@ -727,7 +791,8 @@ let sort='soon',tab='buy';
 const GL={open:['예약 중','제조사 예약 마감 전','#ffb657'],near:['곧 발매','3개월 이내 발매 예정','#ff8a6b'],avail:['구매 가능','발매 후 18개월 이내 · 판매처 재고 확인','#5fcf9a'],later:['발매 예정','4개월 이후','#9aa8ff'],past:['역대 발매','발매 후 18개월이 지나 유통이 끝났을 수 있음','#7d8496'],unk:['일정 미정','발매월이 아직 확인되지 않음','#7d8496'],nop:['가격 미정','발매월은 나왔지만 가격이 없음','#7d8496']};
 const TABS=[['buy','구매·예약',x=>['open','near','avail','later'].includes(STAT(x)),['open','near','avail','later']],['past','역대 발매 목록',x=>STAT(x)==='past',['past']],['unk','일정·가격 미정',x=>['unk','nop'].includes(STAT(x)),['unk','nop']]];
 const HW={'검정':'흑발','갈색':'갈발','은·백':'은발 백발','분홍':'핑크머리','빨강':'적발','파랑':'청발'};
-const lkw=x=>x.a?[...(x.a.h||[]).map(v=>v+'머리 '+(HW[v]||'')),x.a.l,x.a.s,x.a.o,...(x.a.c||[]).map(v=>v+'의상'),...(x.a.f||[]),x.a.b].filter(Boolean):[];
+const LW={'숏컷':'짧은머리','단발':'보브컷','중단발':'어깨길이 미디엄','장발':'긴머리','초장발':'긴머리 아주긴머리','양갈래':'트윈테일','레이어드':'삐친머리','올림머리':'당고 만두머리','생머리':'스트레이트','웨이브':'곱슬','고양이상':'고양이얼굴','총기':'화기 총','무기':'칼 검 지팡이','무대의상':'아이돌','전통의상':'동양풍 한복 기모노','전투복':'갑옷','운동복':'스포츠 레이싱','아담형':'아담한체형','장신형':'장신체형','근육형':'건장한체형'};
+const lkw=x=>x.a?[...(x.a.h||[]).map(v=>v+'머리 '+(HW[v]||'')),...[x.a.m,x.a.l,...(x.a.s||[]),x.a.o,...(x.a.i||[]),x.a.b].filter(Boolean).map(v=>v+' '+(LW[v]||'')),...(x.a.c||[]).map(v=>v+'의상'),...(x.a.f||[])].filter(Boolean):[];
 const qm=x=>{const qs=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);if(!qs.length)return true;const w=W[x.w];const t=[x.n,x.o,x.c,x.mk,x.ln,x.k,x.sc,x.pt,w.n,w.k,TN[x.t],...lkw(x)].join(' ').toLowerCase().replace(/\s+/g,'');return qs.every(q=>t.includes(q))};
 const qv=()=>$('q').value.trim();
 const pool=()=>D;
