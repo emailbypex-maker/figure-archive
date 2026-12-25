@@ -222,7 +222,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
  <div class="rowx" id="soon"></div>
 </section>
 <style>
-#s-look{scroll-margin-top:124px}
+#s-look,#s-all{scroll-margin-top:124px}
 .lkp{display:grid;gap:10px}
 .lkf{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px;align-items:start}
 .lkf h3{font-size:13px;padding-top:9px;color:var(--mut)}
@@ -275,7 +275,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .stab small{font-size:12px;margin-left:4px;color:var(--mut);font-weight:600}
 .tool{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
 .cnt{color:var(--mut);font-size:14px}
-.srt{display:flex;gap:4px;flex-wrap:wrap}
+.srt{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.srt button{flex:none}
 .srt button{border:0;background:none;min-height:40px;padding:0 10px;font-size:14px;color:var(--mut);cursor:pointer;border-radius:8px}
 .srt button[aria-pressed=true]{color:var(--ink);font-weight:800;background:var(--sf)}
 .act{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
@@ -486,7 +486,7 @@ dd{margin:0}
 .wl a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px;align-items:center;text-decoration:none;padding:4px;border-radius:8px}
 .wl a:hover{background:var(--bg)}
 .wl img,.wl .no{width:44px;height:44px;border-radius:8px;object-fit:cover;object-position:50% 18%;background:var(--bg)}
-@media(max-width:600px){.ban .tx{max-width:100%}.ban .fig{height:42%}#s-look{scroll-margin-top:178px}}
+@media(max-width:600px){.ban .tx{max-width:100%}.ban .fig{height:42%}#s-look,#s-all{scroll-margin-top:178px}}
 .wl a>span{font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .wl em{font-style:normal;font-size:12px;font-weight:800;white-space:nowrap}
 .wl li{display:flex;align-items:center}.wl li>a{flex:1}
