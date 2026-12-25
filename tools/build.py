@@ -35,11 +35,15 @@ def rel_of(pid,page,name=''):
     """공식 월별 목록의 달을 우선한다. 목록에 있는 상품이면 목록이 다루는 기간의 옛 날짜(연기 전)는 버린다."""
     base=[list(r) for r in (page or RL.get(pid) or [])]
     ms=sorted(MOF.get(pid,[]))
-    if not ms: return [list(r) for r in (RL.get(pid) or page or [])]
+    if not ms:
+        o=[list(r) for r in (RL.get(pid) or page or [])]
+        if len(o)>1 and 'rerelease' in name.lower(): o[-1][1]='재판'
+        return o
     kind={r[0]:r[1] for r in base}
     old=[r for r in base if r[0] not in MO['months']]   # 읽지 못한 달과 그 이전은 상품 페이지 값을 남긴다
     re_=bool(old) or bool(MO['items'].get(pid,{}).get('re')) or 'rerelease' in name.lower()
     out=old+[[m,kind.get(m) or ('재판' if (re_ or i) else '최초')] for i,m in enumerate(ms)]
+    if re_ and len(out)>1: out[-1][1]='재판'   # 재판 상품의 마지막 발매는 '재판'으로 통일
     return out
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
