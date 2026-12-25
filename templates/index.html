@@ -581,7 +581,7 @@ const fcx=(x,k=2.3,a=1)=>{
  /* 넨도로이드·figma와 베이스가 주인공인 상품(looks.json 의 v)은 전신: 사진 전체를 넣고, 남는 양옆은 사진 맨 가장자리의 배경만 늘려 잇는다 */
  if(x.t!=='scale'||x.vf){const s=esc(pick(x));return `<span class="nfw">${['nb','nb r'].map(c=>`<i class="${c}" aria-hidden="true"><img src="${s}" alt="" loading="lazy" referrerpolicy="no-referrer"></i>`).join('')}<img class="nf" src="${s}" alt="${esc(x.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`}
  if(!x.fc)return ph(x);
- const[fx,fy,s]=x.fc,h=Math.min(1/Math.max(a,1),Math.max(.17,s*k)),w=h*a;
+ const[fx,fy,s,z]=x.fc,h=Math.min(1/Math.max(a,1),z||Math.max(.17,s*k)),w=h*a;
  const cl=(v,m)=>Math.min(m,Math.max(0,v)),X=cl(fx-w/2,1-w),Y=Math.min(1-h,fy-h*.45),n=v=>+v.toFixed(3);
  return `<span class="fcw" style="width:${n(100/w)}%;height:${n(100/h)}%;left:${n(-X/w*100)}%;top:${Y>=0?n(-Y/h*100)+'%':`calc(max(${n(Y)},-1*var(--m,0))*${n(-100/h)}%)`}"><img src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:` onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"`} loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`};
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';

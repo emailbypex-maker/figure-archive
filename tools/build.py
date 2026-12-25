@@ -151,7 +151,7 @@ def face(x,k=2.3,alt='',lazy=True):
     if x['t']!='scale' or x.get('vf'):   # 넨도로이드·figma는 전신
         return f'<span class="nfw">'+''.join(f'<i class="{c}" aria-hidden="true"><img src="{e(mainpic(x))}" alt="" referrerpolicy="no-referrer"></i>' for c in ('nb','nb r'))+f'<img class="nf" {at}></span>'
     if 'fc' not in x: return f'<img class="ph" {at}>'
-    fx,fy,s=x['fc']; h=min(1,max(.17,s*k))
+    fx,fy,s,*z=x['fc']; h=min(1,z[0] if z else max(.17,s*k))
     X=min(1-h,max(0,fx-h/2)); Y=min(1-h,fy-h*.45)
     top=f'{-Y/h*100:.3f}%' if Y>=0 else f'calc(max({Y:.3f},-1*var(--m,0))*{-100/h:.3f}%)'
     ex=f'style="object-position:{e(x["fp"])}"' if x.get('fp') else '''onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"'''
