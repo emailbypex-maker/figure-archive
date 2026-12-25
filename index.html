@@ -945,7 +945,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href="#s-look"]'))s
 if(location.hash==='#s-look'){sOpen(true);requestAnimationFrame(()=>$('s-look').scrollIntoView())}
 /* 상세 검색과 외형으로 찾기는 늘 같이 열고 닫는다. 나란히 놓이면 상세 검색을 외형 칸 바닥까지 늘린다 */
 function sOpen(o){$('flt').open=$('s-look').open=o;sFit()}
-function sFit(){const a=$('flt'),b=$('s-look'),f=$('fbox');f.style.height='';f.classList.remove('fit');if(!a.open||!b.open||Math.abs(a.getBoundingClientRect().top-b.getBoundingClientRect().top)>2)return;const d=b.offsetHeight-a.offsetHeight;if(d>0){f.style.height=f.offsetHeight+d+'px';f.classList.add('fit')}}
+function sFit(){const a=$('flt'),b=$('s-look'),f=$('fbox');f.style.height='';b.style.minHeight='';f.classList.remove('fit');if(!a.open||!b.open||Math.abs(a.getBoundingClientRect().top-b.getBoundingClientRect().top)>2)return;b.style.minHeight='';const d=b.offsetHeight-a.offsetHeight;if(d<0){b.style.minHeight=a.offsetHeight+'px';return}if(d>0){f.style.height=f.offsetHeight+d+'px';f.classList.add('fit')}}
 document.querySelectorAll('.srch2 summary').forEach(s=>s.addEventListener('click',e=>{e.preventDefault();const o=!s.parentNode.open;sOpen(o);const w=s.closest('.srch2');if(!o&&w.getBoundingClientRect().top<0)$('s-all').scrollIntoView()}));
 new ResizeObserver(()=>requestAnimationFrame(sFit)).observe($('s-look'));
 
