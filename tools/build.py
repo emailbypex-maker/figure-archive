@@ -145,14 +145,14 @@ for x in D:
         if a: x['a']=a
     if not o or (x['t']=='scale' and x.get('img') and 'fc' not in x): NOLOOK.append(x['id'])
 if NOLOOK: print('외형·얼굴 위치 미기록:',len(NOLOOK),NOLOOK[:20])
-def face(x,k=3.4,alt='',lazy=True):
+def face(x,k=2.3,alt='',lazy=True):
     """얼굴 둘레(상반신)만 보이는 정사각 사진 틀. templates/index.html 의 fcx 와 같은 계산"""
     at=f'src="{e(mainpic(x))}" alt="{e(alt)}" referrerpolicy="no-referrer"'+(' loading="lazy"' if lazy else '')
     if x['t']!='scale' or x.get('vf'):   # 넨도로이드·figma는 전신
         return f'<span class="nfw">'+''.join(f'<i class="{c}" aria-hidden="true"><img src="{e(mainpic(x))}" alt="" referrerpolicy="no-referrer"></i>' for c in ('nb','nb r'))+f'<img class="nf" {at}></span>'
     if 'fc' not in x: return f'<img class="ph" {at}>'
-    fx,fy,s=x['fc']; h=min(1,max(.27,s*k))
-    X=min(1-h,max(0,fx-h/2)); Y=min(1-h,fy-h*.42)
+    fx,fy,s=x['fc']; h=min(1,max(.17,s*k))
+    X=min(1-h,max(0,fx-h/2)); Y=min(1-h,fy-h*.45)
     top=f'{-Y/h*100:.3f}%' if Y>=0 else f'calc(max({Y:.3f},-1*var(--m,0))*{-100/h:.3f}%)'
     ex=f'style="object-position:{e(x["fp"])}"' if x.get('fp') else '''onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"'''
     return f'<span class="fcw" style="width:{100/h:.3f}%;height:{100/h:.3f}%;left:{-X/h*100:.3f}%;top:{top}"><img {at} {ex}></span>'
@@ -230,7 +230,7 @@ for x in D:
     lkh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in alike(x))
     desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"국내 예상가 {won(x)}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
     rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])+([('외형',' · '.join(looktext(x)))] if looktext(x) else [])
-    img=(face(x,4,x['n'],False)+(f'<button class="vw" id="vw" aria-pressed="false" data-u="{e(mainpic(x))}">전체 모습 보기</button>' if 'fc' in x and x['t']=='scale' and not x.get('vf') else '')) if x.get('img') else ''
+    img=(face(x,2.6,x['n'],False)+(f'<button class="vw" id="vw" aria-pressed="false" data-u="{e(mainpic(x))}">전체 모습 보기</button>' if 'fc' in x and x['t']=='scale' and not x.get('vf') else '')) if x.get('img') else ''
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">

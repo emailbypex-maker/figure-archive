@@ -576,13 +576,13 @@ const bgc=c=>`background:radial-gradient(120% 90% at 50% 100%,${c}55,${c}18 60%,
 const art=x=>SV[x.t](W[x.w].c);
 const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
 /* 얼굴 틀: k=얼굴 크기의 몇 배를 보여 줄지, a=칸의 가로/세로 비율. 얼굴 좌표가 없는 새 상품은 기존 방식(ph)으로 */
-const fcx=(x,k=3.4,a=1)=>{
+const fcx=(x,k=2.3,a=1)=>{
  if(!x.img)return'';
  /* 넨도로이드·figma와 베이스가 주인공인 상품(looks.json 의 v)은 전신: 사진 전체를 넣고, 남는 양옆은 사진 맨 가장자리의 배경만 늘려 잇는다 */
  if(x.t!=='scale'||x.vf){const s=esc(pick(x));return `<span class="nfw">${['nb','nb r'].map(c=>`<i class="${c}" aria-hidden="true"><img src="${s}" alt="" loading="lazy" referrerpolicy="no-referrer"></i>`).join('')}<img class="nf" src="${s}" alt="${esc(x.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`}
  if(!x.fc)return ph(x);
- const[fx,fy,s]=x.fc,h=Math.min(1/Math.max(a,1),Math.max(.27,s*k)),w=h*a;
- const cl=(v,m)=>Math.min(m,Math.max(0,v)),X=cl(fx-w/2,1-w),Y=Math.min(1-h,fy-h*.42),n=v=>+v.toFixed(3);
+ const[fx,fy,s]=x.fc,h=Math.min(1/Math.max(a,1),Math.max(.17,s*k)),w=h*a;
+ const cl=(v,m)=>Math.min(m,Math.max(0,v)),X=cl(fx-w/2,1-w),Y=Math.min(1-h,fy-h*.45),n=v=>+v.toFixed(3);
  return `<span class="fcw" style="width:${n(100/w)}%;height:${n(100/h)}%;left:${n(-X/w*100)}%;top:${Y>=0?n(-Y/h*100)+'%':`calc(max(${n(Y)},-1*var(--m,0))*${n(-100/h)}%)`}"><img src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:` onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"`} loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`};
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
 const NEAR=3,AVAIL=18;   // 곧 발매: 3개월 이내 / 구매 가능: 발매 후 18개월 이내 / 그보다 오래되면 역대 발매
@@ -596,7 +596,7 @@ const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b
 /* 배너 슬라이드 */
 const wmk=f=>(f.o||'').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
 const SL=[...ups().filter(x=>x.img).slice(0,3),...B.filter(x=>x.img&&x.t==='scale'&&!isUp(x)).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0]))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
-$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?`<div class="fr">${fcx(f,4)}</div>`:art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?won(f):'가격 미정'}</span></div></button>`}).join('');
+$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,${w.c},${w.c}d0 55%,${w.c}80)"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?`<div class="fr">${fcx(f,2.6)}</div>`:art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?won(f):'가격 미정'}</span></div></button>`}).join('');
 $('cc').innerHTML='<span class="num" id="num"></span>'+SL.map((_,i)=>`<button class="dot" data-s="${i}" aria-label="${i+1}번째 배너"><i></i></button>`).join('')+'<span class="arr"><button id="pv" aria-label="이전 배너">‹</button><button id="nx" aria-label="다음 배너">›</button></span>';
 const sl=$('slides');let si=0;
 const go=i=>{si=(i+SL.length)%SL.length;sl.scrollTo({left:si*sl.clientWidth,behavior:'smooth'})};
@@ -616,9 +616,9 @@ rank(B.filter(x=>isRe(x)&&last(x)&&isUp(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b
 
 /* 곧 발매, 진열장, 입고 예정, 소식 */
 {const u=ups(),N=8;$('soon').innerHTML=u.slice(0,N).map(pc).join('')+`<button class="more" id="more"><b>+</b><span>${u.length>N?`${u.length-N}개 더`:'연·월별로'}</span><small>전체 일정 보기</small></button>`}
-$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?`<div class="fr">${fcx(x,3.8,1.25)}</div>`:art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
+$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?`<div class="fr">${fcx(x,2.6,1.25)}</div>`:art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
-$('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{g[k].sort((a,b)=>(a.t!=='scale')-(b.t!=='scale'));const m=mleft(k);return `<div class="tm" data-m="${k}"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i class="mi" style="${bgc(W[x.w].c)}">${fcx(x,2.8)}</i><span>${esc(x.n)}</span><em>${x.y?won(x):'가격 미정'}</em></button></li>`).join('')}</ul></div>`}).join('');
+$('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{g[k].sort((a,b)=>(a.t!=='scale')-(b.t!=='scale'));const m=mleft(k);return `<div class="tm" data-m="${k}"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i class="mi" style="${bgc(W[x.w].c)}">${fcx(x,2)}</i><span>${esc(x.n)}</span><em>${x.y?won(x):'가격 미정'}</em></button></li>`).join('')}</ul></div>`}).join('');
 {const A=$('arr'),J=$('mjp'),ms=[...A.children];
  J.innerHTML=ms.map(m=>`<button data-j="${m.dataset.m}">${fm(m.dataset.m)}<small>${g[m.dataset.m].length}</small></button>`).join('');
  const top=m=>m.offsetTop-A.firstElementChild.offsetTop;
@@ -647,7 +647,7 @@ if(location.hash==='#cal')calOpen();
 /* 보관함: 접었다 펴는 옆 칸, 안에 창 여러 개 */
 const LS={get:k=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const byId=id=>D.find(x=>x.id===id);
-const row=(x,rm)=>`<li><a href="p/${x.id}.html" data-id="${x.id}"><i class="mi">${fcx(x,2.8)}</i><span>${esc(x.n)}</span><em>${x.y?won(x):'미정'}</em></a>${rm?`<button class="x" data-unfav="${x.id}" aria-label="찜 해제">×</button>`:''}</li>`;
+const row=(x,rm)=>`<li><a href="p/${x.id}.html" data-id="${x.id}"><i class="mi">${fcx(x,2)}</i><span>${esc(x.n)}</span><em>${x.y?won(x):'미정'}</em></a>${rm?`<button class="x" data-unfav="${x.id}" aria-label="찜 해제">×</button>`:''}</li>`;
 function dock(){
  const fav=LS.get('fa_fav').map(byId).filter(Boolean),rec=LS.get('fa_recent').map(byId).filter(Boolean);
  const dl=D.filter(isOpen).sort((a,b)=>a.dl.localeCompare(b.dl)).slice(0,8);
@@ -777,7 +777,7 @@ function drawD(){
  if(!T.some(t=>t[0]===ptab))ptab='info';
  const fav=LS.get('fa_fav').includes(x.id);
  const B1={
-  info:()=>`<div class="two2"><div><div class="bx-i" style="${bgc(w.c)}">${art(x)}${fcx(x,4)}${x.fc&&x.t==='scale'&&!x.vf?'<button class="vw" id="vw" aria-pressed="false">전체 모습 보기</button>':''}</div>${g.length>1?`<div class="gal" id="gal">${g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
+  info:()=>`<div class="two2"><div><div class="bx-i" style="${bgc(w.c)}">${art(x)}${fcx(x,2.6)}${x.fc&&x.t==='scale'&&!x.vf?'<button class="vw" id="vw" aria-pressed="false">전체 모습 보기</button>':''}</div>${g.length>1?`<div class="gal" id="gal">${g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
    <div><span class="bdg ${c}">${l}</span><h3 id="d-t">${esc(x.n)}</h3><p class="o">${esc(x.o)}</p>
    <div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b><span>공식 페이지에 표기 없음</span>'}</div>
    <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/재판|최초/.test(r[1])?' '+r[1]:''))).join('<br>'):'미확인'}</dd>${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd>${lookOf(x).length?`<dt>외형</dt><dd><div class="lkt">${lookOf(x).map(([k,v])=>`<button data-lk="${k}" data-v="${esc(v)}" title="이 외형으로 찾기">${esc(LKN(k,v))}</button>`).join('')}</div></dd>`:''}</dl></div></div>`,
