@@ -214,11 +214,11 @@ for x in D:
     kw=x['q']
     _n=TODAY; _m=(lambda s:(int(s[:4])-_n.year)*12+int(s[5:7])-_n.month)
     past=bool(x['r']) and _m(x['r'][-1][0])< -18
-    ss=[f"{w['n']}의 {jo(x.get('c') or '캐릭터','을','를')} {jo(x['sl'] if x['t']=='scale' and x['sl']!='비율 미표기' else ('스케일 피규어' if x['t']=='scale' else x['ln']),'으로','로')} 만든 {x['mk']} 피규어입니다."]
+    ss=[("" if w['n']==x.get('c') else f"{w['n']}의 ")+f"{jo(x.get('c') or '캐릭터','을','를')} {jo(x['sl'] if x['t']=='scale' and x['sl']!='비율 미표기' else ('스케일 피규어' if x['t']=='scale' else x['ln']),'으로','로')} 만든 {x['mk']} 피규어입니다."]
     if x.get('h') or x.get('sc') or x.get('pt'):
         ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}입니다." if x.get('pt') else '입니다.') if x.get('sc') else ''])))
     if x.get('y'): ss.append(f"국내 판매가는 {won(x)}으로 예상됩니다."+(f" 제조사 예약은 {x['dl']}에 마감{'됩니다' if x['dl']>=TODAY.isoformat() else '됐습니다'}." if x.get('dl') else ''))
-    ss.append(f"발매월: {fmk(x['r'][-1][0])}." if x['r'] else "발매월은 아직 공식 페이지에서 확인되지 않았고, 확인되면 갱신됩니다.")
+    ss.append(f"{'재판 ' if len(x['r'])>1 and '재판' in x['r'][-1][1] else ''}발매월: {fmk(x['r'][-1][0])}." if x['r'] else "발매월은 아직 공식 페이지에서 확인되지 않았고, 확인되면 갱신됩니다.")
     nsim=sum(1 for y in D if y['w']==x['w'] and y['id']!=x['id'])
     if nsim: ss.append(f"이 사이트에 같은 원작({w['n']}) 피규어가 {nsim}개 더 기록되어 있습니다.")
     summ='<div class="sum"><h2>한눈에 보기</h2>'+''.join(f'<p>{e(t)}</p>' for t in ss if t.strip())+'</div>'
