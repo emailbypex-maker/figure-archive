@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="assets/icon-180.png?v=3">
 <meta property="og:image" content="{BASE}/assets/og.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="굿스마일컴퍼니 계열 스케일 피규어, 넨도로이드, figma의 발매 일정과 지난 발매 기록, 국내 예상가, 국내 구매처를 한국어로 정리한 피규어 정보 사이트.">
+<meta name="description" content="여러 제조사의 스케일 피규어와 넨도로이드, figma의 발매 일정과 지난 발매 기록, 국내 예상가, 국내 구매처를 한국어로 정리한 피규어 정보 사이트.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -730,7 +730,7 @@ rank(B.filter(x=>isRe(x)&&last(x)&&isUp(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b
 /* 곧 발매, 진열장, 입고 예정, 소식 */
 /* 넨도로이드는 두 칸만, 항상 맨 뒤에 */
 {const u=ups(),N=8,nd=u.filter(x=>x.t==='nendo').slice(0,2);$('soon').innerHTML=[...u.filter(x=>x.t!=='nendo').slice(0,N-nd.length),...nd].map(pc).join('')+`<button class="more" id="more"><b>+</b><span>${u.length>N?`${u.length-N}개 더`:'연·월별로'}</span><small>전체 일정 보기</small></button>`}
-$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3).map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?`<div class="fr">${fcx(x,2.6,1.25)}</div>`:art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
+$('stage').innerHTML=D.filter(x=>x.t==='scale'&&isUp(x)&&(x.y||0)<=100000).sort((a,b)=>(b.y||0)-(a.y||0)).slice(0,3)/* 수백만 원대 대형 조형물이 자리를 독차지하지 않게 정가 10만 엔까지만 */.map(x=>`<button class="pd" data-id="${x.id}"><div class="fg">${x.img?`<div class="fr">${fcx(x,2.6,1.25)}</div>`:art(x)}</div><div class="cap"><small style="color:var(--acc);font-weight:700">${esc(W[x.w].n)}</small><b>${esc(x.n)}</b><span>${esc(x.mk)} · ${esc(x.sl)} · ${esc(x.h||'크기 미확인')}</span><span>${x.y?won(x):'가격 미정'} · ${esc(when(x))}</span></div></button>`).join('');
 const g={};ups().forEach(x=>{const k=last(x)[0];(g[k]=g[k]||[]).push(x)});
 $('arr').innerHTML=Object.keys(g).sort((a,b)=>ym(a)-ym(b)).map(k=>{g[k].sort((a,b)=>(a.t!=='scale')-(b.t!=='scale'));const m=mleft(k);return `<div class="tm" data-m="${k}"><div class="mo">${esc(fm(k))}<small>${m>0?m+'개월 뒤':'이번 달'}</small></div><ul>${g[k].map(x=>`<li><button data-id="${x.id}"><i class="mi" style="${bgc(W[x.w].c)}">${fcx(x,2)}</i><span>${esc(x.n)}</span><em>${x.y?won(x):'가격 미정'}</em></button></li>`).join('')}</ul></div>`}).join('');
 {const A=$('arr'),J=$('mjp'),ms=[...A.children];

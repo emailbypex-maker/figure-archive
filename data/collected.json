@@ -15147,11 +15147,29 @@
    "fetched": "2026-12-22T16:03:34.838066+00:00"
   },
   "1141205": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1141205",
    "name": "Hyperdimension Neptunia: Purple Heart",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Hyperdimension Neptunia",
    "maker": "KLOCKWORX",
-   "fetched": "2026-12-22T16:03:41.151183+00:00"
+   "sculptor": "ZP1",
+   "paint": "Paintwork Cooperation: MOE",
+   "price": 29480,
+   "height": "약 400mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2025-12-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141205/2Sw7gDfmiWcQsZX8R4B6YvaCN9kx0rFd.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141205/2Sw7gDfmiWcQsZX8R4B6YvaCN9kx0rFd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141205/fCM5Ai8BpaEuStXxqFdN4U32L6hP7wGD.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141205/E79GLYcgHhNVkQZrDsp83TWFUPBtb2xz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141205/gXvY8wb37znfcdq0CZh4xE9LjtAHUapJ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141205/PL9QE5tNp37kJ0VgZGdXWbxBKcHYhTmz.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1141367": {
    "ok": false,
@@ -15369,11 +15387,35 @@
    "fetched": "2026-12-22T16:04:47.827172+00:00"
   },
   "1142143": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1142143",
    "name": "Aru (Dress): Memorial Lobby Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Blue Archive",
    "maker": "MEIFA (Solarain)",
-   "fetched": "2026-12-22T16:04:53.544666+00:00"
+   "sculptor": "Axis Float",
+   "paint": "Rainy",
+   "price": 24200,
+   "height": "약 225mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-02-25",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/5mJZYKvQef3gVun9RqhX6UTMt8GkdyiS.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/5mJZYKvQef3gVun9RqhX6UTMt8GkdyiS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/rpPYNJyKBVUSEhcGgW7tQfxCZdLks03e.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/vCnq69awNP4zKiWtJRf1guSAME7XY2Hh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/Jtw8LQc9VZgX1aATMRC54z3SeyxnE2kG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/keFxLNfHbu3Xms9Z7yTvKSqWwCBQjVAJ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/hj0exHYbnsU6vXF8wrSqMZEkAiBumaDG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/MYnSDrJKZ765QFm9jkpg4WiL8CGABTea.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/8EGbm9raLi2ZVNFvH0nBCJdckSYK6QuT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/NgY8a1GwtBxyjS2pn0mv7zk9VsZbACFh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/gE0K1cWHai9X2xzD6FTswvPtdJmGUrbf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142143/RMJsSAWv4eKUQTF2EBmj9t5ZDG1aVdkL.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1142151": {
    "ok": false,
@@ -15454,11 +15496,33 @@
    "fetched": "2026-12-22T16:05:17.475548+00:00"
   },
   "1142227": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1142227",
    "name": "Resident Evil 4 Ashley Graham 1/2 Scale Figure",
+   "type": "scale",
+   "line": "1/2 scale",
+   "series": "Resident Evil 4",
    "maker": "Infinity Studio",
-   "fetched": "2026-12-22T16:05:23.532759+00:00"
+   "sculptor": "Infinity Studio",
+   "paint": "",
+   "price": 530000,
+   "height": "",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-01-28",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/D8fBKjYqnA1hrvWNmxJVRPaseSCbQLTw.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/D8fBKjYqnA1hrvWNmxJVRPaseSCbQLTw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/pB3HwaeFjk81ZyYh20tCPWMxNgnfQUbi.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/zhv9y6ZQnFHrxX85aRfPMJp4jYU3LAGu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/ezNDt1yXTiJbCc4qjSxFErA89PHZB3md.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/sTepxG7N9w84rjVkzJifyb20ADhECv6c.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/cG2yvqsdSAngrLt6ERfXBuYh1TjNpz7P.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/T8qe9wKW3fjCEuGhAcrQHtxk0B4mpdRv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/hZ83zmn2saSwx5kQqgJdEjPu6UvCHic0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142227/QsreVyzS4x7Wj2kTFALp1hn0wDdRCUm6.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1142280": {
    "ok": false,
@@ -15529,11 +15593,33 @@
    "fetched": "2026-12-22T16:05:40.930069+00:00"
   },
   "1142338": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1142338",
    "name": "Infinity Studio X Arcane Jinx 1/4 Scale",
+   "type": "scale",
+   "line": "1/4 scale",
+   "series": "Arcane Season 2",
    "maker": "Infinity Studio",
-   "fetched": "2026-12-22T16:05:47.112473+00:00"
+   "sculptor": "Infinity Studio",
+   "paint": "",
+   "price": 150000,
+   "height": "",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-02-18",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/Jnd2UbktDVMR3X0C5eyBWN1A7zKGxhjT.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/Jnd2UbktDVMR3X0C5eyBWN1A7zKGxhjT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/ZcKWEasC5Uq8ujnVJpGrR7imPgYdTkt4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/j7w80m13kyLSUNRhgB9Zv2Q4Tt6bAxMz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/6pndXEGtcT5eMDRWrB4JCKqHS3VUfi1w.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/r2BaTzXyfLkWpNwu3Z4sq1Q6n8FVJtmg.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/f1J4QNnb9mXpGF8dK0SZugtrcW3BzT5q.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/CGRBwyzaHxJrZdmpQtgEfu7X3qLW8N96.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/2A1K3EZ8ahFuMpdqTNtCykrs0JeBc6bV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142338/LiDPtK6gWJSj9nG4RT3N8hyzu7sfvcFH.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1142446": {
    "ok": true,
@@ -15582,11 +15668,35 @@
    "fetched": "2026-12-22T16:06:05.277733+00:00"
   },
   "1142450": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1142450",
    "name": "Kayoko (Dress): Memorial Lobby Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Blue Archive",
    "maker": "MEIFA (Solarain)",
-   "fetched": "2026-12-22T16:06:11.394035+00:00"
+   "sculptor": "Axis Float",
+   "paint": "Rainy",
+   "price": 22000,
+   "height": "약 216mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-03-25",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/auG0qJvmFi1sjAwxVRc8PznDhUTYCt69.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/auG0qJvmFi1sjAwxVRc8PznDhUTYCt69.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/2eY1P0vkgxcGhEpSm8ZjNV6UyudJXzD3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/v1trXauLkhFKiQbM4mCHWZPxEASYeVJG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/VZjH28X9RgFSGEq6wxeDpdWtuLNYrvQz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/aVZcD46NjsGMXzSxCyPvAfT5wmu2hL8d.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/2UhGC3Kb6EMNkt5PX7Qm0L4pSnViv9R1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/8MLWcFUQBigqV5vm1AsK6a0xZGE3zrtJ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/agJHiNEKjGeR4pFqDQCSPr3Md5TBcX2k.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/nvwPQD7ra8dHMZtGYhBz5gfXTNR0ksA2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/9FCqbKZB35tPGm4hUdW6ivgNzTnewJXM.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142450/kuVXnBUhyL2fqbWQvHFzEj6rZt5G70A3.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1142504": {
    "ok": true,
@@ -15864,11 +15974,36 @@
    "fetched": "2026-12-22T16:07:23.705778+00:00"
   },
   "1143709": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1143709",
    "name": "Natori Sana (Jiangshi)",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Natori Sana",
    "maker": "WAVE",
-   "fetched": "2026-12-22T16:07:29.720962+00:00"
+   "sculptor": "sai",
+   "paint": "Hajime Akimoto (Hajimeno)",
+   "price": 23800,
+   "height": "약 230mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-04-22",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/cyMrDZUkuG0LzRvgYbNBE8Ja7dpFPCQ9.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/cyMrDZUkuG0LzRvgYbNBE8Ja7dpFPCQ9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/YgkrCwvSGzNAfuEWMeHQX3t54p6a19qF.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/4kuZiFsj2LTEAWMJbUGKv7N1QqetD9nP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/32pHTqZKUnrJhWdGwm9sEX48uSjezitQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/5VTHi3RafsuZ7WkeqL9rJ2DEKgUznmdc.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/BjpfL0eQYb486gFRCraxSuEXNPA2t73v.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/CAxkdV6DhS1JGve27tQ4yWYTPg3RsFEc.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/ms6LEKFJkW8r1RGfevTyD0HNtdqwM2AX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/0GESQdY7iV3DCHW1bzk89BmhXqjUu46F.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/K7wEqYdbiVjSe2HD4n5x8MWUQfyBRmC3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/LWgs1MqzfaxbD8ZA69XHwYcNP7kFE4Vu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143709/EW8C2iLynbfgPMuN7VcSH9mT6Zt3UxJ1.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1143749": {
    "ok": false,
@@ -16139,11 +16274,33 @@
    "fetched": "2026-12-22T16:09:18.147400+00:00"
   },
   "1144625": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144625",
    "name": "Infinity Studio x Blizzard Sally Whitemane 1/3 Scale",
+   "type": "scale",
+   "line": "1/3 scale",
+   "series": "World of Warcraft",
    "maker": "Infinity Studio",
-   "fetched": "2026-12-22T16:09:24.033829+00:00"
+   "sculptor": "Infinity Studio",
+   "paint": "",
+   "price": 455000,
+   "height": "",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-05-20",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/z2xV3aKXYhN89EWCmvqBukT6bnJG7AQP.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/z2xV3aKXYhN89EWCmvqBukT6bnJG7AQP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/2FH16qjPJNVuQvCekM3bry8tXcTsUnSf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/StNvZzFTMqjch2Kkew4Lr1XQGB08Wpx7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/dSaWmeyrExufXDhkpGgvU86P4RsJQVwK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/Qe4T5nUfsH3YFkBg7RdVcjr0M1Lt6Pub.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/KDXb4FiepyUrg1xYf6QRTuEJLSw5Atkh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/JHxThzy7mwg0LGdejEiuc8PDV5Xnf3Qk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/sthS0cbE1DZ4W6fM2LJavP8XeRrgjT3d.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144625/1vr8b4q3xYBXSNKPkQT57fMnzLVgFRap.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1144685": {
    "ok": false,
@@ -16799,11 +16956,36 @@
    "fetched": "2026-12-22T16:13:10.735569+00:00"
   },
   "1146337": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1146337",
    "name": "Neru (School): Memorial Lobby Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Blue Archive",
    "maker": "WING",
-   "fetched": "2026-12-22T16:13:16.695025+00:00"
+   "sculptor": "CKB",
+   "paint": "Hajime Akimoto (Hajimeno)",
+   "price": 25300,
+   "height": "약 220mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-10-21",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/5nG0Bpf2dJ9Tys3LbjQC1x8iPMrFZc6A.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/5nG0Bpf2dJ9Tys3LbjQC1x8iPMrFZc6A.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/0jLixKT1pzdmwPkUYsef8ENVyA6X2GMF.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/UH8W64PtEBA35pq1F2igbxzLJdZmcvQa.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/R3jX4GdpufnAUsQDVMH5mwZyaiKrEcJS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/X9N7Rua2iW4TjfJ1BHLZcmMgQVGbA05k.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/sFVkRhMQ6j43EqtmeH7SZTwDuzanNJcW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/5J9vjMgD8EthTX7wm0rdN3bA1LpYazHu.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/N0db34XmLJVrxH2vsn98yYF7CEwcSRWh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/tPMhDkZLpv9TH2jcyWJzd4FrbB3VenqX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/ya8itUxYw0HdQ2Tk5DS1u3nGVv6Bqpj7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/Sw46uqYix15PWH0bKVp7UzBrQXeRLMAy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146337/2u1QGVxdnsWcgiSjTwth394ZFNqP5keY.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1146355": {
    "ok": false,
@@ -16853,11 +17035,43 @@
    "fetched": "2026-12-25T03:52:59.842300+00:00"
   },
   "12338": {
-   "ok": false,
-   "why": "out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/12338",
    "name": "Rerelease [Yukihana Lamy]",
-   "cat": "figure",
-   "fetched": "2026-12-22T16:13:34.429678+00:00"
+   "type": "scale",
+   "line": "1/6 scale",
+   "series": "hololive production",
+   "maker": "Max Factory",
+   "sculptor": "Nakayaman (Max Factory)",
+   "paint": "Ichiro Ayabe",
+   "price": 35000,
+   "height": "약 220mm",
+   "releases": [
+    [
+     "2024-06",
+     "최초"
+    ],
+    [
+     "2027-01",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-25",
+   "deadline": "2023-09-20",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/9e3b26b1007f3bd458effa82da3970e9.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/9e3b26b1007f3bd458effa82da3970e9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/e47b8ee902375c8c8d4f9a1036a663d6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/1a1dd7b32cb1f005be79714f0dc31479.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/814abdb8b151fb35c32763569aefc0a8.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/a76880256a7cbce432e00fc82867de49.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/c8a467b808321f3ae273e0e1e2e63dc1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/f0890677f1f7b995679a2b6a386baa97.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/09028d39d76974e8fa3be55a9cbaf5f2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/11552cee7b1dd91a7d106b0370477eeb.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12338/806fdfbc4b8390135f8496248521fc2c.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "12508": {
    "ok": false,
@@ -17063,11 +17277,45 @@
    "fetched": "2026-12-25T03:53:31.608789+00:00"
   },
   "57439": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/57439",
    "name": "Rerelease [Mari]",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Blue Archive",
    "maker": "Miyuki",
-   "fetched": "2026-12-22T16:14:25.079648+00:00"
+   "sculptor": "ICREA",
+   "paint": "Matsuda Model (Donguri)",
+   "price": 23900,
+   "height": "약 230mm",
+   "releases": [
+    [
+     "2024-12",
+     "최초"
+    ],
+    [
+     "2027-01",
+     "일반 예약분"
+    ]
+   ],
+   "rel_checked": "2026-12-25",
+   "deadline": "2024-04-17",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/Ney3Vz1Ej4JZikTt2LAMdCWgRrxfUPsG.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/Ney3Vz1Ej4JZikTt2LAMdCWgRrxfUPsG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/mgTFkMVZ8jHWYv4b2EzcKU9LytB1Prd7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/1S0mdHZfMJFUK9aTri7XsWkP3qLDCwNj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/zdRmUCXiVLbHYJQhTjFgZ0tv4ykDupfG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/AZ9qrxEVJPzpv5g6kbRL4NsChFU82B3j.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/kJtKUznHeyGadAB7QE0CjirNRmc6FuD1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/nBZ0sDC6KRx2qQ5FX8dAe7wPaUiSv4Lg.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/TbxwYH7AFefN9XzSnsLPhM1jgKD2Wprv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/x7Uq1kY6pfvArSEZTuVsDaRG23neWJhH.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/L80mMJzPVAvxa1HueByKU6CdfwkpSZFn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/rsGQ7CVEPdXK8zyqtRvgh5AHTFxYnpUm.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/57439/gSE4iuA2ZvMcB5Yd1LqPmpJWK0bCU9sn.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "60708": {
    "ok": true,
@@ -19415,7 +19663,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/EF3LP7dXHBAhubreUGsC9Q5ynZ0KTjVt.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/SQiTN7HZBcy0nKjfWxX5LpzgUkmbw4R9.jpg"
    ],
-   "fetched": "2026-12-25T04:16:55.749907+00:00"
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1148485": {
    "ok": true,
@@ -19488,11 +19736,36 @@
    "fetched": "2026-12-25T03:13:01.250789+00:00"
   },
   "1148152": {
-   "ok": false,
-   "why": "maker-out-of-scope",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1148152",
    "name": "[New Year] Osamu Dazai",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Bungo Stray Dogs: Tales of the Lost / Bungo Stray Dogs",
    "maker": "MEIFA (Solarain)",
-   "fetched": "2026-12-25T03:13:07.205334+00:00"
+   "sculptor": "HUAFEI, SUHE",
+   "paint": "oneamaoo",
+   "price": 27500,
+   "height": "약 226mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-03-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/3GTbKAJ2WkYincZa6VhBxHrQ1vCwDgdN.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/3GTbKAJ2WkYincZa6VhBxHrQ1vCwDgdN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/SNuyW8BMKpCE69taXmbF7YwTLDRHn2je.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/QUFbP86tKRndZ5xT7L2W4EuM1pcVvkAS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/yu6az9KCiJLwRpmUbh4X2nGg1Tfq3Mr8.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/fFZT7iksNVDgurKYqXAPjJ6pwLBG0C1M.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/eg3N9tnRumbrkGwzjvHD0KVZ4Q5AB8LC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/saM94ve6imDYWZjG7gK1FVquR0bXUw3f.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/1sSPp7uiZtG35mhdvAJ2H6e9VgNx4fDT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/KVXc30FwJ9rdtN5em4GxkfMyg8CDnUT2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/k7NbUmTie4BuwhHx1C9Rn58SQtfA0zaV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/yjfixKsAunHvaF1CNEY7wT0PRpBtrm4Z.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148152/Jdxwhak3Wpbm1G9M7ZRCLETSftzUjc0n.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1148093": {
    "ok": true,
@@ -21820,7 +22093,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136598/BqRVAmj2Fft0WaH6PSEvw8XzMh5KZGDk.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1136598/Wsx4HnXRZuDJ0bG7TrNp8fUFt5eCjhcq.jpg"
    ],
-   "fetched": "2026-12-25T03:33:10.462050+00:00"
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "1138765": {
    "ok": true,
@@ -22353,7 +22626,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141830/ZLWsrRyVGJjtugE9CapK8X47DQHexTPb.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141830/iHnp3tsG60ZLv1NgESUqMJRcFeKXd2uP.jpg"
    ],
-   "fetched": "2026-12-25T03:34:53.950792+00:00"
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   },
   "4722": {
    "ok": false,
@@ -29111,6 +29384,307 @@
    "name": "Huggy Secret Good Smile The Legend of Hei II (6 Pieces)",
    "cat": "collectible/trading/capsule toy",
    "fetched": "2026-12-25T11:12:26.305962+00:00"
+  },
+  "1144729": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144729",
+   "name": "Make a Girl No. 0 1/7 Scale Figure",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Make a Girl",
+   "maker": "DMM Factory",
+   "sculptor": "Matsuda Model",
+   "paint": "Matsuda Model",
+   "price": 23100,
+   "height": "약 120mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-06-10",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/GaQ1A3ReMi2PmcCpXjT9btq0N4JkxKuY.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/GaQ1A3ReMi2PmcCpXjT9btq0N4JkxKuY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/T4RWgm8cBxau7dsQphVrnE6XPy3Y9Hvw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/ChWAPQwbixZc8Rgvf72M6LUpzsnFD9at.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/f1xtDV9Wgk0TyKrhZCUd78NwGiuqXQcY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/Bci7msS3RP5jYegAvUDfu6EFTX4HxzMp.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/XHtvVNsM8PCz5SE7Bpe3GArcZUYxRjmy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/Aafu9egbdBctrVHi5JUwZFCphTRmYyLk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/H2vhwKGQDadsZr6WJRLbFj3y1Ci5n8qt.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144729/QcFeBYGpAkyUN9rTwzK86LaS7sudJRif.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1139563": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1139563",
+   "name": "100 Artists Exhibition DSmile Illustration \"Wheel of Time\"",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Eshi 100: Contemporary Japanese Illustration",
+   "maker": "DMM Factory",
+   "sculptor": "BBJ",
+   "paint": "Shinya Suzuki",
+   "price": 25960,
+   "height": "약 269mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2025-08-06",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/x0rBE6YzRVqpNfnv52iHjudwZLtA18WS.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/x0rBE6YzRVqpNfnv52iHjudwZLtA18WS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/RvSPCkJK5HGMZwqa6i4jXTm0ANFxcy1Y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/QBXgvLAEkcR4hpTdzuS1nfC0Y9G5s7tr.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/gYrSKdFnU50wmDAaqzpk6PZiEQxWTu1f.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/JH0YrdUiaWLRtBZqpgjwECuD13kheKP6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/PupzZdt7rjm5XeVbKG1HSAB0YnfwhRv2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/0zjWKgB2yY4pJPxUs3MSdbhveGRTHE7m.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/Twyq8m0ZFaYRBEJKPX3NuGDf2g1VdeCv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139563/rQuJWnt9V4pzvgak0b8ishfcDHGKPFwR.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1144739": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144739",
+   "name": "Infinity Studio \"The Lord of the Rings\" - 1/2 Scale Elf Princess Arwen",
+   "type": "scale",
+   "line": "1/2 scale",
+   "series": "The Lord of the Rings",
+   "maker": "Infinity Studio",
+   "sculptor": "Infinity Studio",
+   "paint": "",
+   "price": 498000,
+   "height": "",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-06-10",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/g6ZMQjbnVAwTWtiPBexzu7FyS4Uh0RJ1.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/g6ZMQjbnVAwTWtiPBexzu7FyS4Uh0RJ1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/iz6S4V3kY8DMN1eJXWUuGhLsy9Fnq52C.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/gsEnHmFb3xNY56y4qJwAGBRU2fMrdcjV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/zFV0GtPqXbe4ngHEDC6KriW71jaRLSvZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/8PjDkUX9hVtLZ1nbR3H4fz2GACp7eWgY.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/e68txDbqGnKA0RCQsicThpkFXJP7UL4d.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/AZFRWHfgGNmhSTsMCnDY73pi5tV4Bjea.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144739/4jJ0YFgRbLwMArxhenGfQNZk89yX3uCU.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1146528": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1146528",
+   "name": "Infinity Studio x League of Legends Mythmaker Irelia 1/4 Scale",
+   "type": "scale",
+   "line": "1/4 scale",
+   "series": "League of Legends",
+   "maker": "Infinity Studio",
+   "sculptor": "Infinity Studio",
+   "paint": "Infinity Studio",
+   "price": 175000,
+   "height": "",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-10-07",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/NEjCWep47bytXxu96DGSFYUBP0qf3LHw.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/NEjCWep47bytXxu96DGSFYUBP0qf3LHw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/Y83jkQLgEr1qCZNPHT46RU0Awd9i2BF7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/m0bLSd5fHegPaDuhZKX2vk9iRxG7WFMs.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/u2JiEDAK3RbUfPnHB7z9xMcdL685N0YS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/CbXkgui0JD7wxSr5GYQKVhfR3EPLFncz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/jRmPfhxE0y9Zg5ASsYa8e1XczFtk6G2Q.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/0Wds7zpLjXmUq9Qtfue4DibEkR2aCFvT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/RNVewWKaJ3DTrSbu60mxQXP2EFfBpjh1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146528/RNLxpMZfAkTydVWJHzsb46hCnv2rBSea.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1144986": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144986",
+   "name": "Cocoa: Dress Ver.",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Is the Order a Rabbit?",
+   "maker": "Luminous Box",
+   "sculptor": "Luminous Box",
+   "paint": "TH",
+   "price": 26100,
+   "height": "약 212mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-09-16",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/vqEDpJbaiM2Vk4jGQSce63K9Aht18rdZ.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/vqEDpJbaiM2Vk4jGQSce63K9Aht18rdZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/JxYv9HCzAurcQ8imSDbBkUp0WGLtVwMZ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/JMvPCkXqFDs1Unuiy43ZazmbBhGfgYRj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/59gJxhLWQ8SRCcpfMynZGdTrHXFVU3KE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/wLEeQqv7WZ8zCKhGcubSR6JADjHtVsNk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/ShL7bfiQNgGHBqeFr8uxEaZ91dXCDm5z.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/dLbDk6cK13XRTjseirmMYaytZuHnvgAz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/UBJF9SGPx0yD17gkLrMEQYVitz2d3ua4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/wgbSp7Yiuhs6ymC5D4nx82AqWzGBdVTk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144986/Kd6wHMjhxgZYkbLefn0QRXvtJ3AmiWTy.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1145055": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145055",
+   "name": "Chinatsu",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Blue Archive",
+   "maker": "Yostar Shop",
+   "sculptor": "ene (Wonderful Works)",
+   "paint": "Kazuhiro (Wonderful Works)",
+   "price": 24800,
+   "height": "",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-09-14",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/UcxTYgfrh6sdptPBiZ1wMD5Jkv7Ez0LX.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/UcxTYgfrh6sdptPBiZ1wMD5Jkv7Ez0LX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/vbjxnNTPaAXscBwJ0tC5KWf1h7g6pqk4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/Fy9Zxtbe0dgcpmAUDTz2shiWfS6r5a4B.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/pyWj3cNfJbZAVEvF54hYk1gCmtxder7D.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/PpA26TQFBvRUaDqinhs8Z5N1Kg0mE9XS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/1p9i83BEzQfurtcsNeUvx5kGbWMYVyRX.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/3FUeS0piQEy12H97JcTDsbmrKdWVRnP4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/7xaqygAv30Nfw8bPLDpTdEXCmhe2Jnru.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/UNgMPmxZkX98Hdh4ESF3v5sBDiQfAbej.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145055/YH4redkNpb0BhQ7cfD5i9gaTRxJGzyML.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1144408": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144408",
+   "name": "Azura (Dark Songstress)",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Fire Emblem",
+   "maker": "INTELLIGENT SYSTEMS",
+   "sculptor": "Akane Jouge (Knead) / chiaki (Knead)",
+   "paint": "Emiko Imoto (knead)",
+   "price": 32780,
+   "height": "약 280mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-06-10",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/68EbZPNTUX9ACrsQMfx52vDLwYdJaqk7.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/68EbZPNTUX9ACrsQMfx52vDLwYdJaqk7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/XEYPjTQzF3fvSChk4aNiLWnwGKytsRVd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/uCvm7e6SfNjy24hwxEPkU8tZrqT1s93a.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/X1bp4cSeuvj6HZFL58wAU9afMmt2iPyq.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/AismtnpeZ8DHS6zX2EFv4da1C9LhbM0G.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/vfGCPVQZB3Y67iyFahwWA95tNxgH0JeL.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/ujMDydaLiZ3VAK7b1c5h9BRSgx4q2sCU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/ePngmT3QGfSu6tY9paK40ELwD7vFNb18.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/F97K10Q2wpPSzX5buYEqCtAecDThv3aW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/Edt8SuXhAgTe4FrfP25NibHLp6QJWqaz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/DyTHm1WP87Uf6g2tzaBXYrL4Ccw9SQvi.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144408/H1GsCwXmL8dWfMYS37B5tT6kgqvxJ2uc.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1144407": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144407",
+   "name": "Azura (White Songstress)",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Fire Emblem",
+   "maker": "INTELLIGENT SYSTEMS",
+   "sculptor": "Akane Jouge (Knead) / chiaki (Knead)",
+   "paint": "Emiko Imoto (knead)",
+   "price": 32780,
+   "height": "약 280mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-06-10",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/xPNWvk8XHphz4VRtbBC0DaZdGuY6QSqn.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/xPNWvk8XHphz4VRtbBC0DaZdGuY6QSqn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/s94LShYE1wm6jCkpTHM7fPXRnedgKQWz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/hpV60vGCL9QbJktX3W2FnMcN7TSadxY1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/NhmTg0UcijKd3zVx59CrtPYJX8fLF2y7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/BG3X256bwPA8HMUcWid4TQyzft1pa0x9.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/ei7X8EtVATvMRd6x5bCsSFa9gPZqrK0U.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/sndZ01eEp9aUg36GNP2tfJVRLhkQj8Sw.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/XmpqGZTkntF6LK8DQ7rb50UiA4e2f1Ev.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/1SZyuR2eNQX9PmbxDFvAwWjsq8pdKCEf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/CBmg4sV9uGXv5iW312qMkwD0xRTapKrP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/AyHRvb4tN9FhWLEwzYDj2MT0p7UZKua3.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144407/zXsYT9G0NnMrJe7qQSDdCHpkfuBh1mab.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1145060": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145060",
+   "name": "Claude",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Fire Emblem",
+   "maker": "INTELLIGENT SYSTEMS",
+   "sculptor": "TERR",
+   "paint": "Ecto-1",
+   "price": 31680,
+   "height": "약 240mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-08-26",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/Sr8hVELUXpCxZ0Ty2RJPmnQHvz1eu6DN.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/Sr8hVELUXpCxZ0Ty2RJPmnQHvz1eu6DN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/nTHAFL7u2CNVd69msEgUpDxRfhk0JtiK.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/thmzgHrw2BS3Q9VR0cUMvbW6euaqTx47.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/Qyst437JV6XueDSv0kMnUKPr8R9G1Lpg.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/Q0L7tPa5d8RhXJBcWfbzkFZYjmCNgvqT.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/hwaVYUArLuG1bqXt4cWvgNFD58sSi6mC.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/d39zViRsZaUYC5hFqvQeNmAyuWPkL6Eb.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/nXFBpJ0W7deYjzhGTLHbDKr56Pt8QVZ1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/bYNtmXkJPTLpud2Kj7WFZyQB9nV0fCiv.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/R1D0dy3T2iVhkX6r9Ltcq8mHYsvbPQG7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/qMGkbiCceNZfdF5jS8HtTpzawghRy14E.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145060/uHSbcq9zemfKRGax23ZF5QWJVPsEpDN4.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
+  },
+  "1137928": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1137928",
+   "name": "Kurisu Makise -Luminous Reflection of a Masterpiece-",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "STEINS;GATE RE:BOOT",
+   "maker": "TRIKT",
+   "sculptor": "Kenzo",
+   "paint": "Iwabitsu",
+   "price": 67800,
+   "height": "약 350mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-04-28",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/UgC3vBjPaAZmKe91WN0TL5Mkp72izEtR.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/UgC3vBjPaAZmKe91WN0TL5Mkp72izEtR.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/e2MA6YjEi7tXfRCZdva5bwgpGhux9SyB.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/yCVxGdr4p5kPcnUK6WTfJSiYuwLbDsFe.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/nu4T5QGCJ1b0SiPEdXFzf8N6hxU2DjAV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/wx4vm7KTHJNGM5nhyc0e3UF9YLjd18Sg.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/WUDhVHPmTpw5jx6EA4M8CnqrZLk9SYFz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/ELwhGBPAy1Wi7e8Cz0xvbgpn6mQtHjV5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/CZfvpXL1R7j5kPFsbSgBYuxdVe84h2GQ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/grNnhvbxfFAJep9XcL7VWZ56HDCym2zs.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137928/9xNSR4vGqsnEMcmCzQZ7TtVfyaK2YuFb.jpg"
+   ],
+   "fetched": "2026-12-25T12:24:09.183443+00:00"
   }
  },
  "runs": [

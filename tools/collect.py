@@ -163,6 +163,11 @@ SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 
 # 굿스마일 공식 페이지에 올라온 다른 제조사 상품도 받되, 성인 지향 라인과 노출 강조 표기는 뺀다
 BLOCK_MAKERS = ('freeing', 'native', 'binding', 'rocket boy', 'skytube', 'hotvenus')
 BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|negligee|restrained|bath ?towel|nude|cast ?off|b-style', re.I)
+# 제조사 범위 밖이지만 사진과 상품명을 확인하고 하나씩 고른 상품 (data/scale_add.json). 위의 제외 규칙은 그대로 적용한다
+try:
+    ADD = set(json.load(open(os.path.join(ROOT, 'data', 'scale_add.json')))['ids'])
+except Exception:
+    ADD = set()
 CATS = {'scale figure': 'scale', 'nendoroid': 'nendo', 'figma': 'figma'}
 
 
@@ -187,7 +192,7 @@ def parse(pid, url, h):
         return {'ok': False, 'why': 'adult', 'name': name}
     if brand.lower() in BLOCK_MAKERS or BLOCK_WORDS.search(name):
         return {'ok': False, 'why': 'excluded', 'name': name, 'maker': brand}
-    if brand.lower() not in SAFE_MAKERS:
+    if brand.lower() not in SAFE_MAKERS and pid not in ADD:
         return {'ok': False, 'why': 'maker-out-of-scope', 'name': name, 'maker': brand}
     cat = (ld.get('category') or '').lower()
     dl = re.search(r'"item_category2":"([^"]+)"', h)
@@ -204,6 +209,8 @@ def parse(pid, url, h):
     spec = field(t, 'Specifications')
     if typ == 'scale' and not re.search(r'painted', spec, re.I):
         typ = None   # 무도색 조립 키트 제외
+    if not typ and pid in ADD and re.search(r'painted', spec, re.I) and re.search(r'1/\d+\s*scale', spec, re.I):
+        typ = 'scale'   # 공식 분류가 그냥 Figure 인 도색 완성품
     if not typ:
         return {'ok': False, 'why': 'out-of-scope', 'name': name, 'cat': cat or cat2}
     line = {'figma': 'figma', 'nendo': 'Nendoroid'}.get(typ, '')
@@ -260,7 +267,7 @@ def main():
         pass
     scale_ids = set(st.get('scale_hint', []))
     pick_ids = []
-    redo = [k for k, v in st['items'].items() if v.get('why') == 'maker-out-of-scope' and (v.get('maker') or '').lower() in SAFE_MAKERS]
+    redo = [k for k, v in st['items'].items() if v.get('why') == 'maker-out-of-scope' and ((v.get('maker') or '').lower() in SAFE_MAKERS or k in ADD)]
     for k in redo:
         v = st['items'].pop(k)
         frontier.add(k)
@@ -271,6 +278,7 @@ def main():
     try:
         pk = json.load(open(os.path.join(ROOT, 'data', 'scale_picks.json')))
         ids = [i for k in ('in_stock', 'preorder', 'dated') for i in pk.get(k, [])]
+        ids += sorted(ADD - set(ids))
         pick_ids = ids
         frontier |= set(ids)
         scale_ids |= set(ids)

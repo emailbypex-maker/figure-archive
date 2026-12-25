@@ -133,7 +133,8 @@ def nums(t):
 
 MAKERS = {'굿스마일컴퍼니': ('굿스마일', 'goodsmile', 'gsc', 'gs컬렉션'), '굿스마일 아츠 상하이': ('굿스마일', 'goodsmile'), '굿스마일 아츠': ('굿스마일', 'goodsmile'), 'GOODSMILE RACING': ('굿스마일', 'goodsmile'),
           '맥스팩토리': ('맥스팩토리', '맥스펙토리', 'maxfactory'), 'Phat! Company': ('팻컴퍼니', '팟컴퍼니', '팻!', 'phat', '펫컴퍼니'), '카도카와': ('카도카와', 'kadokawa'), '애니플렉스': ('애니플렉스', 'aniplex'),
-          '클레이넬': ('클레이넬', '크레넬', 'claynel'), '원더풀 웍스': ('원더풀웍스', '월더플웍스', '원더풀스', 'wonderfulworks'), '브로콜리': ('브로콜리', 'broccoli'), 'SSR FIGURE': ('ssr',), 'BROCCOLI': ('브로콜리', 'broccoli')}
+          '클레이넬': ('클레이넬', '크레넬', 'claynel'), '원더풀 웍스': ('원더풀웍스', '월더플웍스', '원더풀스', 'wonderfulworks'), '브로콜리': ('브로콜리', 'broccoli'), 'SSR FIGURE': ('ssr',), 'BROCCOLI': ('브로콜리', 'broccoli'),
+          'DMM 팩토리': ('dmm',), '솔라레인': ('솔라레인', 'solarain'), '인피니티 스튜디오': ('인피니티스튜디오', 'infinitystudio'), '미유키': ('미유키', 'miyuki'), '클락웍스': ('클락웍스', 'klockworx'), '루미너스 박스': ('루미너스박스', 'luminousbox')}
 OTHERS = ('코토부키야', '고토부키야', '후류', 'f:nex', 'fnex', '프리잉', 'freeing', '알터', 'alter', '메가하우스', '반다이', '타이토', '세가', '반프레스토', '아마쿠니', '플럼', 'plum', 'apex', '에이펙스', '미토스', 'myethos',
           '하비사쿠라', '하비재팬', '애니기프트', 'anigift', '골든헤드', 'goldenhead', '미유키', 'miyuki', '미메요이', 'dmm', '유니온', 'wings', '큐즈큐', 'quesq', '스피리테일', 'spiritale', '네온맥스', 'neonmax', '솔라레인', 'solarain', '애니메스터', '레인네코', 'bell', '벨파인', 'wing', 'lucrea', '루크리아', '캐러애니', '시스템', 'vivit', '미라이미라', 'miraimira', '큐즈q', 'ktmodel', '소요쿠샤', '하비스톡', '디자인코코', '시부야스크램블', 'ssf',
           '스피리테일', '핫제너럴토이', '유니크', '토이즈웍스', '비스타', '브로콜리', 'broccoli', '풀크라', '플크라', 'pulchra', '울트라맨', '스튜디오', '애니메이트', '총판')

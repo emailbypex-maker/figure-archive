@@ -43,7 +43,7 @@ def rel_of(pid,page,name=''):
     old=[r for r in base if r[0] not in MO['months'] and r[0] not in ms]   # 읽지 못한 달과 그 이전은 상품 페이지 값을 남긴다
     re_=bool(old) or bool(MO['items'].get(pid,{}).get('re')) or 'rerelease' in name.lower()
     out=old+[[m,kind.get(m) or ('재판' if (re_ or i) else '최초')] for i,m in enumerate(ms)]
-    if re_ and len(out)>1: out[-1][1]='재판'   # 재판 상품의 마지막 발매는 '재판'으로 통일
+    if re_ and out: out[-1][1]='재판'   # 재판 상품의 마지막 발매는 '재판'으로 통일
     return out
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
@@ -81,7 +81,8 @@ for pid,it in sorted(COL['items'].items()):
 
 json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
 if PENDING: print('번역 대기(사이트 미게시):',len(PENDING))
-MKKO={'KADOKAWA':'카도카와','Aniplex':'애니플렉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬'}
+MKKO={'KADOKAWA':'카도카와','Aniplex':'애니플렉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
+ 'DMM Factory':'DMM 팩토리','MEIFA (Solarain)':'솔라레인','Infinity Studio':'인피니티 스튜디오','Miyuki':'미유키','KLOCKWORX':'클락웍스','Luminous Box':'루미너스 박스','WAVE':'웨이브','WING':'윙','Yostar Shop':'요스타 샵','INTELLIGENT SYSTEMS':'인텔리전트 시스템즈'}
 def tidy(x):
     x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')
     ln=x.get('ln') or ''

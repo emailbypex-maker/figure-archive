@@ -14,6 +14,7 @@
 - `data/linkcheck.json` 링크 검수 결과 (`tools/linkcheck.py`, 매주)
 - `data/hide.json` 권리자 요청 시 사진(상품별, 제조사별, 전체)이나 상품 페이지를 내리는 목록
 - `tools/collect.py` 굿스마일컴퍼니 공식 사이트 수집 프로그램 (robots.txt 준수, 요청 간 4초, 1회 120개 상한, 사실 정보만, 이미지 파일 저장 안 함)
+- `data/scale_add.json` 수집 범위 밖 제조사의 상품 가운데 사진을 보고 하나씩 고른 번호. 여기 있는 번호만 제조사 제한을 넘어 받고, 가격과 예약 마감일도 매일 수집에서 다시 확인한다. 알터는 사이트 정책이 허락 없는 이미지 사용을 금해 넣지 않았다
 - `tools/months.py` 공식 월별 발매 목록을 읽어 `data/months.json`에 발매월 저장 (매주 목요일, `.github/workflows/months.yml`). 상품 페이지에는 발매월이 없어 이 목록이 기준
 - `data/ko.json` 한국어 상품명(`ex`는 제외 이유), `data/series_ko.json` 한국어 원작명, `data/pending_ko.json` 번역 대기 목록
 - `tools/shops.py` 국내 판매처 검색 결과에서 같은 상품을 찾아 `data/shoplinks.json`에 주소 저장 (매일, 판매처마다 10초에 한 번). 제조사·버전·비율·입고 시기가 맞는 하나로 좁혀질 때만 연결한다. 자동 접근을 막는 판매처는 건너뛰고 우회하지 않는다
