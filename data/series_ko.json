@@ -120,7 +120,7 @@
   "n": "그 비스크 돌은 사랑을 한다"
  },
  "Piapro Characters": {
-  "key": "miku"
+  "key": "voca"
  },
  "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising": {
   "n": "마법소녀 마도카☆마기카 극장판: 발푸르기스의 밤"
@@ -204,7 +204,7 @@
   "n": "오리지널"
  },
  "Character Vocal Series 02: Kagamine Rin/Len": {
-  "key": "miku"
+  "key": "voca"
  },
  "Demon Slayer: Kimetsu no Yaiba": {
   "n": "귀멸의 칼날"
@@ -509,16 +509,16 @@
   "n": "4월은 너의 거짓말"
  },
  "Akita Neru": {
-  "key": "miku"
+  "key": "voca"
  },
  "Yowane Haku": {
-  "key": "miku"
+  "key": "voca"
  },
  "KAITO": {
-  "key": "miku"
+  "key": "voca"
  },
  "MEIKO": {
-  "key": "miku"
+  "key": "voca"
  },
  "NEEDY GIRL OVERDOSE": {
   "key": "s-585b11b4",
@@ -547,5 +547,11 @@
  },
  "Ace of the Diamond act II -Second Season": {
   "n": "다이아몬드 에이스 act II"
+ },
+ "Character Vocal Series 03: Megurine Luka": {
+  "key": "voca"
+ },
+ "Megurine Luka": {
+  "key": "voca"
  }
 }

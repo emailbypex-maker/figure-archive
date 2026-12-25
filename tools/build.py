@@ -66,6 +66,7 @@ for pid,it in sorted(COL['items'].items()):
     ser=it.get('series') or ''
     sk=SK.get(ser,{})
     k=sk.get('key') or slug(ser)
+    if k=='voca' and '미쿠' in ko.get('c',''): k='miku'   # 여러 캐릭터 시리즈로 나온 미쿠 상품
     W.setdefault(k,{'n':sk.get('n',ser),'s':'원작','c':color(ser),'k':ser})
     x={'id':'g'+pid,'w':k,'n':ko.get('n',it['name']),'o':it['name'],'c':ko.get('c',it.get('character','')),'mk':it.get('maker') or 'Good Smile Company',
        't':it['type'],'ln':it.get('line',''),'y':it.get('price') or 0,'r':rel_of(pid,it.get('releases'),it['name']),'u':it['url'],'k':'','raw':True}

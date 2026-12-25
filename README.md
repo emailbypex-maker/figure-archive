@@ -23,4 +23,7 @@
     python tools/collect.py
     python tools/build.py
 - 다이어리(`#diary`)는 서버 없이 브라우저 `localStorage`의 `fa_diary`에만 저장한다. 형식은 `templates/index.html`의 '다이어리' 주석 참고. 형식을 바꿀 때는 `dyOk`가 예전 기록도 읽을 수 있어야 한다. `#diary-상품id`로 열면 그 상품이 채워진다. 공개 리뷰는 관리 수단과 서버가 없어 넣지 않았다
+- 상단 바로가기에는 따로 열리는 화면만 둔다: 다이어리 `#diary`, 일정 `#cal`, 원작별 보기 `#works`(`#works-원작키`), 취향 추천 `#recommend`, 비교 `#compare`
+- 미쿠가 아닌 보컬 캐릭터(MEIKO·KAITO·린·렌 등)는 원작 `voca`(보컬로이드), 미쿠 상품은 `miku`
+- 배너에는 넨도로이드를 넣지 않고, 곧 발매에서는 맨 뒤 두 칸에만 둔다
 - 내 취향 추천은 `taste()`(찜·구매·별점과 외형 기록), 나란히 비교는 `#compare`와 `fa_cmp`(최대 4개). 둘 다 브라우저 안에서만 계산한다
