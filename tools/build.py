@@ -36,8 +36,8 @@ def rel_of(pid,page,name=''):
     base=[list(r) for r in (page or RL.get(pid) or [])]
     ms=sorted(MOF.get(pid,[]))
     if not ms: return [list(r) for r in (RL.get(pid) or page or [])]
-    lo=min(MO['months']); kind={r[0]:r[1] for r in base}
-    old=[r for r in base if r[0]<lo]
+    kind={r[0]:r[1] for r in base}
+    old=[r for r in base if r[0] not in MO['months']]   # 읽지 못한 달과 그 이전은 상품 페이지 값을 남긴다
     re_=bool(old) or bool(MO['items'].get(pid,{}).get('re')) or 'rerelease' in name.lower()
     out=old+[[m,kind.get(m) or ('재판' if (re_ or i) else '최초')] for i,m in enumerate(ms)]
     return out

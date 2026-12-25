@@ -37,9 +37,10 @@ def read_month(page, m, extra):
         if len(rows) >= total:
             break
         btn = page.get_by_role('button', name='See more')
-        if not btn.count() or not btn.first.is_enabled():
+        if not btn.count():
             break
-        btn.first.click()
+        if btn.first.is_enabled():   # 불러오는 동안에는 잠겨 있으니 다음 차례에 다시 본다
+            btn.first.click()
         time.sleep(DELAY)
     log(m, extra or '전체', f'{len(rows)}/{total}')
     return rows if len(rows) >= total else None
@@ -59,16 +60,20 @@ def main():
         b = p.chromium.launch()
         page = b.new_context(user_agent=UA, locale='en-US').new_page()
         page.route('**/*', lambda r: r.abort() if r.request.resource_type in ('image', 'media', 'font') else r.continue_())
-        for n in range(-BACK, AHEAD + 1):
-            m = shift(today, n)
+        # 두 달보다 오래된 달은 바뀌지 않으므로 아직 못 읽은 달만 읽는다
+        plan = [m for n in range(-BACK, AHEAD + 1) for m in [shift(today, n)] if n >= -2 or m not in S['months']]
+        for m in plan:
             got = {}
             for k, extra in KINDS.items():
-                try:
-                    got[k] = read_month(page, m, extra)
-                except Exception as ex:
-                    log('실패', m, k, str(ex)[:120])
-                    got[k] = None
-                time.sleep(DELAY)
+                for _ in range(3):   # 중간에 멈춘 달은 두 번까지 다시 연다
+                    try:
+                        got[k] = read_month(page, m, extra)
+                    except Exception as ex:
+                        log('실패', m, k, str(ex)[:120])
+                        got[k] = None
+                    time.sleep(DELAY)
+                    if got[k] is not None:
+                        break
             if got['all'] is None or got['scale'] is None:
                 continue
             S['months'][m] = sorted(got['all'], key=int)
