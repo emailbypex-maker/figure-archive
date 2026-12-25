@@ -121,6 +121,56 @@ for x in D:
         m=re.search(r'\[(\d\d)년\s*(\d{1,2})월\s*입하\]',v['n'])
         if m: x['ar']=f"20{m[1]}년 {int(m[2])}월 ({n} 표기)"; break
         if re.search('입고완료',v['n']): x.setdefault('ar',f'입고 완료 ({n} 표기)')
+# 얼굴 위치와 외형 태그 (data/looks.json). 대표 사진이 바뀌면 좌표가 맞지 않으므로 사진 주소 끝자리가 같을 때만 쓴다
+try: LK=json.load(open(P('data','looks.json')))
+except Exception: LK={}
+def mainpic(x):
+    g=x.get('g') or []
+    return g[0] if g and x['img'] not in g and not x.get('fp') else x['img']
+_hair={}
+for x in D:
+    o=LK.get(x['id'])
+    if o and o.get('hair') and x.get('c') and not o.get('n'): _hair.setdefault(x['c'],[]).append(tuple(o['hair']))
+NOLOOK=[]
+for x in D:
+    o=LK.get(x['id'])
+    if o:
+        x['a']={k:o[s] for k,s in (('h','hair'),('l','len'),('s','sty'),('o','fit'),('c','col'),('f','ft'),('p','pose'),('b','body')) if o.get(s)}
+        if x.get('img') and mainpic(x).endswith(o['im']) and o.get('f'): x['fc']=o['f']
+        if o.get('v')=='전체': x['vf']=1
+    else:   # 새 상품: 같은 캐릭터의 머리색과 넨도로이드 체형만 채워 두고, 나머지는 판독 전으로 남긴다
+        a={}
+        if _hair.get(x.get('c')): a['h']=list(collections.Counter(_hair[x['c']]).most_common(1)[0][0])
+        if x['t']=='nendo': a['b']='SD(넨도로이드)'
+        if a: x['a']=a
+    if not o or (x['t']=='scale' and x.get('img') and 'fc' not in x): NOLOOK.append(x['id'])
+if NOLOOK: print('외형·얼굴 위치 미기록:',len(NOLOOK),NOLOOK[:20])
+def face(x,k=3.4,alt='',lazy=True):
+    """얼굴 둘레(상반신)만 보이는 정사각 사진 틀. templates/index.html 의 fcx 와 같은 계산"""
+    at=f'src="{e(mainpic(x))}" alt="{e(alt)}" referrerpolicy="no-referrer"'+(' loading="lazy"' if lazy else '')
+    if x['t']!='scale' or x.get('vf'):   # 넨도로이드·figma는 전신
+        return f'<span class="nfw">'+''.join(f'<i class="{c}" aria-hidden="true"><img src="{e(mainpic(x))}" alt="" referrerpolicy="no-referrer"></i>' for c in ('nb','nb r'))+f'<img class="nf" {at}></span>'
+    if 'fc' not in x: return f'<img class="ph" {at}>'
+    fx,fy,s=x['fc']; h=min(1,max(.27,s*k))
+    X=min(1-h,max(0,fx-h/2)); Y=min(1-h,fy-h*.42)
+    top=f'{-Y/h*100:.3f}%' if Y>=0 else f'calc(max({Y:.3f},-1*var(--m,0))*{-100/h:.3f}%)'
+    ex=f'style="object-position:{e(x["fp"])}"' if x.get('fp') else '''onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"'''
+    return f'<span class="fcw" style="width:{100/h:.3f}%;height:{100/h:.3f}%;left:{-X/h*100:.3f}%;top:{top}"><img {at} {ex}></span>'
+def looktext(x):
+    a=x.get('a') or {}
+    return [v if v=='금발' else v+' 머리' for v in a.get('h',[])]+[a[k] for k in ('l','s','o') if a.get(k)]+[v+' 의상' for v in a.get('c',[])]+a.get('f',[])+[a[k] for k in ('p','b') if a.get(k)]
+def alike(x):
+    A=x.get('a') or {}
+    if not A: return []
+    sh=lambda p,q,k: len(set(p.get(k,[]))&set(q.get(k,[])))
+    eq=lambda q,k,n: n if A.get(k) and A.get(k)==q.get(k) else 0
+    r=[]
+    for y in D:
+        B=y.get('a')
+        if not B or y['id']==x['id'] or y['w']==x['w']: continue   # 같은 원작은 따로 보여 주므로 뺀다
+        s=(3 if sh(A,B,'h') else 0)+eq(B,'l',1)+eq(B,'s',2)+eq(B,'o',3)+(2 if sh(A,B,'c') else 0)+min(4,2*sh(A,B,'f'))+eq(B,'p',.5)+eq(B,'b',.5)+(1 if x['t']==y['t'] else 0)
+        if s>=8: r.append((-s,y['id'],y))
+    return [y for _,_,y in sorted(r,key=lambda v:v[:2])[:8]]
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 t=t.replace('{BASE}',cfg['base'])
@@ -175,11 +225,12 @@ for x in D:
     det=''.join(f'<img src="{e(u)}" alt="{e(x["n"])} 상세 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer">' for i,u in enumerate(x.get('g') or ([x['img']] if x.get('img') else [])))
     nimg=len(x.get('g') or ([1] if x.get('img') else []))
     sim=[y for y in D if y['w']==x['w'] and y['id']!=x['id']][:12]
-    def cimg(y): return f'<img src="{e(y["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if y.get('img') else ''
+    def cimg(y): return face(y) if y.get('img') else ''
     simh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in sim)
+    lkh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in alike(x))
     desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"국내 예상가 {won(x)}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
-    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])
-    img=f'<img class="ph" id="mainimg" src="{e(x["img"])}" alt="{e(x["n"])}" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?\'wide\':\'tall\')">' if x.get('img') else ''
+    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])+([('외형',' · '.join(looktext(x)))] if looktext(x) else [])
+    img=(face(x,4,x['n'],False)+(f'<button class="vw" id="vw" aria-pressed="false" data-u="{e(mainpic(x))}">전체 모습 보기</button>' if 'fc' in x and x['t']=='scale' and not x.get('vf') else '')) if x.get('img') else ''
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
@@ -187,17 +238,21 @@ for x in D:
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk">← 피규어리</a></div></header>
-<main class="w g"><div><div class="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
+<main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
 <div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 {'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}{summ}<h2>발매 이력</h2><ul>{rel}</ul>
 <h2 id="buy">{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div>
 <p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div></main>
-<nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}</nav>
+<nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}{'<a href="#alike">비슷한 외형</a>' if lkh else ''}</nav>
 <section class="w det" id="det"><h2>상세 사진 <small>제조사 공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div></section>' if simh else ''}
+{f'<section class="w" id="alike"><h2>비슷한 외형의 피규어 <small>머리색·의상·특징 기준</small></h2><div class="cds">{lkh}</div></section>' if lkh else ''}
 {'<div class="w ads"><div class="adb">광고</div><div class="adb">광고</div></div>' if ADS else ''}
-<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';document.getElementById('bk').onclick=ev=>{{if(document.referrer.startsWith(location.origin)&&history.length>1&&!document.referrer.includes('/p/')){{ev.preventDefault();history.back()}}}};const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),m=document.getElementById('mainimg');if(g&&m)g.onclick=ev=>{{const b=ev.target.closest('[data-g]');if(b){{m.classList.remove('wide','tall');m.src=b.dataset.g}}}}}}</script></body></html>'''
+<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';document.getElementById('bk').onclick=ev=>{{if(document.referrer.startsWith(location.origin)&&history.length>1&&!document.referrer.includes('/p/')){{ev.preventDefault();history.back()}}}};const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),b=document.getElementById('im'),v=document.getElementById('vw'),f=b&&b.querySelector('.fcw,.nfw,.ph');
+const full=u=>{{b.querySelectorAll('.full').forEach(n=>n.remove());if(f)f.hidden=true;const m=new Image();m.className='ph full';m.referrerPolicy='no-referrer';m.alt=document.querySelector('h1').textContent;m.src=u;b.prepend(m);if(v){{v.setAttribute('aria-pressed','true');v.textContent='얼굴 크게 보기'}}}};
+if(v)v.onclick=()=>{{if(v.getAttribute('aria-pressed')==='true'){{b.querySelectorAll('.full').forEach(n=>n.remove());f.hidden=false;v.setAttribute('aria-pressed','false');v.textContent='전체 모습 보기'}}else full(v.dataset.u)}};
+if(g)g.onclick=ev=>{{const q=ev.target.closest('[data-g]');if(q)full(q.dataset.g)}}}}</script></body></html>'''
     open(P('p',f"{x['id']}.html"),'w').write(page)
 urls=[cfg['base']+'/']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
