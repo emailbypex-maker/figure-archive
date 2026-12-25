@@ -29,7 +29,7 @@ jobs:
         env:
           MAX_PAGES: ${{ inputs.pages || '40' }}
           DELAY: '4'
-      - name: 공식 출하 일정표 읽기 (하루 한 쪽)
+      - name: 공식 출하 일정표와 출하 공지 읽기
         run: python tools/ship.py
         continue-on-error: true
       - name: 사이트 다시 만들기

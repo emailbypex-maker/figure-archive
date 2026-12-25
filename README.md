@@ -23,7 +23,7 @@
     python tools/collect.py
     python tools/build.py
 - 다이어리(`#diary`)는 상품 데이터로 만드는 공용 일정 달력이다(일요일 시작, 월·주·연도 보기). 종류는 발매 예정 `rl`(출하일 `sd`, 없으면 발매월), 예약 마감 `dl`, 국내 입고 `ar`(판매처 상품명의 입고월 `am`). 달까지만 공개된 일정은 그달 1일 칸에 "월 중"으로 모은다. `#diary-상품id`로 열면 그 상품의 일정이 나온다. 직접 기록은 서버가 없어 기기끼리 맞출 수 없으므로 뺐다. 예전 기록 `fa_diary`는 내려받기·지우기만 남겨 두었다
-- `data/ship.json` 공식 출하 일정표의 상품별 출하일 (`tools/ship.py`, 매일 한 쪽)
+- `data/ship.json` 공식 출하 일정표와 출하 공지의 상품별 출하일 (`tools/ship.py`, 매일)
 - 저장 항목이나 외부 요청(글꼴·사진·광고 등)을 바꾸면 `templates/privacy.html`의 표와 변경 이력도 함께 고친다
 - 상단 바로가기에는 따로 열리는 화면만 둔다: 다이어리 `#diary`, 일정 `#cal`, 원작별 보기 `#works`(`#works-원작키`), 취향 추천 `#recommend`, 비교 `#compare`
 - 미쿠가 아닌 보컬 캐릭터(MEIKO·KAITO·린·렌 등)는 원작 `voca`(보컬로이드), 미쿠 상품은 `miku`
