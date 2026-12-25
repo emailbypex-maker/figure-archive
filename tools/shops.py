@@ -119,7 +119,7 @@ def timing_ok(x, name):
     if not x['r']:
         return True
     rel = x['r'][-1][0]
-    m = re.search(r'\[(\d\d)년\s*(\d{1,2})월\s*입하', name)
+    m = re.search(r'(\d\d)년\s*(\d{1,2})월\s*입하', name)
     if m:
         return -8 <= months(f'20{m[1]}-{int(m[2]):02d}', rel) <= 10
     if '입고완료' in name:   # 아직 나오지 않은 상품이 이미 들어와 있을 수 없다
