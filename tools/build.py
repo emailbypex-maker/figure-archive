@@ -40,7 +40,7 @@ def rel_of(pid,page,name=''):
         if len(o)>1 and 'rerelease' in name.lower(): o[-1][1]='재판'
         return o
     kind={r[0]:r[1] for r in base}
-    old=[r for r in base if r[0] not in MO['months']]   # 읽지 못한 달과 그 이전은 상품 페이지 값을 남긴다
+    old=[r for r in base if r[0] not in MO['months'] and r[0] not in ms]   # 읽지 못한 달과 그 이전은 상품 페이지 값을 남긴다
     re_=bool(old) or bool(MO['items'].get(pid,{}).get('re')) or 'rerelease' in name.lower()
     out=old+[[m,kind.get(m) or ('재판' if (re_ or i) else '최초')] for i,m in enumerate(ms)]
     if re_ and len(out)>1: out[-1][1]='재판'   # 재판 상품의 마지막 발매는 '재판'으로 통일
