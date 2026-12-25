@@ -163,7 +163,7 @@ SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 
 # 굿스마일 공식 페이지에 올라온 다른 제조사 상품도 받되, 성인 지향 라인과 노출 강조 표기는 뺀다
 BLOCK_MAKERS = ('freeing', 'native', 'binding', 'rocket boy', 'skytube', 'hotvenus')
 BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|negligee|restrained|bath ?towel|nude|cast ?off|b-style', re.I)
-# 제조사 범위 밖이지만 사진과 상품명을 확인하고 하나씩 고른 상품 (data/scale_add.json). 위의 제외 규칙은 그대로 적용한다
+# 제조사 범위 밖이지만 사진과 상품명을 확인하고 하나씩 고른 상품 (data/scale_add.json). 제외 제조사는 그대로 막고, 제외 낱말(바니 등)은 여기 적힌 번호만 넘긴다
 try:
     ADD = set(json.load(open(os.path.join(ROOT, 'data', 'scale_add.json')))['ids'])
 except Exception:
@@ -190,7 +190,7 @@ def parse(pid, url, h):
         brand = ld['brand'].get('name', '')
     if re.search(r'\b(18\+|R-?18|adults only|Adult Product|age verification)\b', t, re.I):
         return {'ok': False, 'why': 'adult', 'name': name}
-    if brand.lower() in BLOCK_MAKERS or BLOCK_WORDS.search(name):
+    if brand.lower() in BLOCK_MAKERS or (BLOCK_WORDS.search(name) and pid not in ADD):
         return {'ok': False, 'why': 'excluded', 'name': name, 'maker': brand}
     if brand.lower() not in SAFE_MAKERS and pid not in ADD:
         return {'ok': False, 'why': 'maker-out-of-scope', 'name': name, 'maker': brand}

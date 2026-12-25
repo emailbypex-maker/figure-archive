@@ -18682,11 +18682,36 @@
    "fetched": "2026-12-23T09:19:35.403904+00:00"
   },
   "1147046": {
-   "ok": false,
-   "why": "excluded",
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1147046",
    "name": "Jibril: Bunny Ver.",
+   "type": "scale",
+   "line": "1/6 scale",
+   "series": "No Game No Life",
    "maker": "Phat! Company",
-   "fetched": "2026-12-23T09:19:41.400263+00:00"
+   "sculptor": "Koudai Abe (Fenrir)",
+   "paint": "Ekoshi",
+   "price": 34800,
+   "height": "약 300mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2026-12-23",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/zyFkAdpPNL23gq1HCfcR87SaEDuK4rmn.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/zyFkAdpPNL23gq1HCfcR87SaEDuK4rmn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/xEZqHUJKefkNrpQXjs52aMbYgCGvtdm7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/8vsCaFj3EA2ZnqzgxYeWHuLJKG0bNhc6.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/VnMDsmZCE2HWG5p9Aw06PULutS3kxfB4.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/jMAfnEuTeYHCiK9qrQ3a2JN4RhzZgPpF.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/N56SMPWZ04qp91aBrvsyDdAHzxFUYCX2.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/r9fJMua31GDtdHyxm6EweTigSpkRsz27.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/fpAHX5Miv1wYkaKL8jCWZ7rngzxJ6UeV.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/CRuES4xKkcDUjgymQ6Z08BJGtbqY9hFd.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/JCEfSF4VawDhs1yYzQ0Ne58rAHMj2i73.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/5RmzAYB3ujVwstXKTPkHFG1pqLDZNWh8.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147046/puyKmxjkiH2sPzdw4ZUXEgf0FGvBh9W3.jpg"
+   ],
+   "fetched": "2026-12-25T13:20:02.641521+00:00"
   },
   "1146769": {
    "ok": false,
