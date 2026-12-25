@@ -23,7 +23,7 @@ jobs:
       - name: 판매처 검색 결과 읽기 (robots.txt 준수, 요청 간 10초)
         run: python tools/shops.py
         env:
-          SHOP_MAX_Q: '12'
+          SHOP_MAX_Q: '120'   # 판매처별로 10초에 한 번, 약 25분
           SHOP_DELAY: '10'
       - name: 사이트 다시 만들기
         run: python tools/build.py
@@ -33,5 +33,6 @@ jobs:
           git config user.email "figure-archive-bot@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "판매처 상품 연결 갱신 $(date -u +%Y-%m-%d)"
-          git pull --rebase
+          git pull --rebase -X theirs || (git rebase --abort; git pull --no-rebase -X ours)
+          python tools/build.py && git add -A && (git diff --cached --quiet || git commit -m "사이트 다시 만들기")
           git push
