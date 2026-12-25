@@ -53,6 +53,8 @@ for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     if it:
         for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline')):
             if not x.get(f) and it.get(g): x[f]=it[g]
+try: SHIP=json.load(open(P('data','ship.json')))['items']   # 공식 출하 일정표의 날짜
+except Exception: SHIP={}
 def slug(t): return 's-'+hashlib.md5(t.encode()).hexdigest()[:8]
 def color(t): h=int(hashlib.md5(t.encode()).hexdigest()[:6],16); return '#%02x%02x%02x'%(60+h%120,60+(h>>8)%120,60+(h>>16)%120)
 PENDING={}
@@ -118,10 +120,17 @@ for x in D:
     x['q']=query(x,W[x['w']]['n'])
     lk={n:v for n,v in SL.get(x['id'],{}).items() if not n.startswith('_') and v['u'] not in DEAD}
     if lk: x['lk']={n:v['u'] for n,v in lk.items()}
+    am=[]
     for n,v in lk.items():   # 판매처 상품명에 적힌 국내 입고 시기
-        m=re.search(r'\[(\d\d)년\s*(\d{1,2})월\s*입하\]',v['n'])
-        if m: x['ar']=f"20{m[1]}년 {int(m[2])}월 ({n} 표기)"; break
-        if re.search('입고완료',v['n']): x.setdefault('ar',f'입고 완료 ({n} 표기)')
+        m=re.search(r'\[(\d\d)년\s*(\d{1,2})월\s*입하\]',v['n']); m2=re.search(r'\((\d{1,2})월\s*입고\s*예정\)',v['n'])
+        if m: am.append((f"20{m[1]}-{int(m[2]):02d}",n))
+        elif m2 and v.get('t'):   # 연도 없이 달만 적은 곳: 확인한 날에서 가장 가까운 해
+            y0,m0=int(v['t'][:4]),int(v['t'][5:7]); g=int(m2[1])-m0
+            am.append((f"{y0+(1 if g<-6 else -1 if g>6 else 0)}-{int(m2[1]):02d}",n))
+        elif re.search('입고완료',v['n']): x.setdefault('ar',f'입고 완료 ({n} 표기)')
+    if am: x['am']=list(min(am)); x['ar']=f"{x['am'][0][:4]}년 {int(x['am'][0][5:])}월 ({x['am'][1]} 표기)"
+    pn=re.search(r'/product/(\d+)',x.get('u',''))
+    if pn and SHIP.get(pn[1]): x['sd']=SHIP[pn[1]]
 # 얼굴 위치와 외형 태그 (data/looks.json). 대표 사진이 바뀌면 좌표가 맞지 않으므로 사진 주소 끝자리가 같을 때만 쓴다
 try: LK=json.load(open(P('data','looks.json')))
 except Exception: LK={}
@@ -246,7 +255,7 @@ for x in D:
     simh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in sim)
     lkh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in alike(x))
     desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"국내 예상가 {won(x)}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
-    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])+([('외형',' · '.join(looktext(x)))] if looktext(x) else [])
+    rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('출하일',x['sd'][-1]+' (제조사 기준)')] if x.get('sd') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])+([('외형',' · '.join(looktext(x)))] if looktext(x) else [])
     img=(face(x,2.6,x['n'],False)+(f'<button class="vw" id="vw" aria-pressed="false" data-u="{e(mainpic(x))}">전체 모습 보기</button>' if 'fc' in x and x['t']=='scale' and not x.get('vf') else '')) if x.get('img') else ''
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -257,7 +266,7 @@ for x in D:
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a></div></header>
 <main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
-<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에 기록</a><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
+<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에서 일정 보기</a><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 <section class="sum" id="buy"><h2>{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div></section>
 <p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>

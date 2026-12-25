@@ -9,7 +9,7 @@ on:
         default: '40'
   push:
     branches: [main]
-    paths: ['tools/collect.py', '.github/workflows/collect.yml']
+    paths: ['tools/collect.py', 'tools/ship.py', '.github/workflows/collect.yml']
 permissions:
   contents: write
 concurrency:
@@ -29,6 +29,9 @@ jobs:
         env:
           MAX_PAGES: ${{ inputs.pages || '40' }}
           DELAY: '4'
+      - name: 공식 출하 일정표 읽기 (하루 한 쪽)
+        run: python tools/ship.py
+        continue-on-error: true
       - name: 사이트 다시 만들기
         run: python tools/build.py
       - name: 바뀐 내용 저장
