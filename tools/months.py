@@ -18,7 +18,8 @@ KINDS = {'all': '', 'scale': '&search_category=1-1'}   # 전체 목록 한 번, 
 READ = '''() => [...document.querySelectorAll('main a[href*="/en/product/"]')].map(a => [
   a.getAttribute('href').match(/product\\/(\\d+)/)[1],
   (a.querySelector('h2')?.textContent || '').trim(),
-  /Rerelease/.test([...a.querySelectorAll('li')].map(l => l.textContent).join(' '))])'''
+  /Rerelease/.test([...a.querySelectorAll('li')].map(l => l.textContent).join(' ')),
+  [...a.querySelectorAll('img[alt]')].map(i => i.alt.trim()).filter(Boolean).join('|')])'''
 
 
 def shift(d, n):
@@ -77,10 +78,10 @@ def main():
             if got['all'] is None or got['scale'] is None:
                 continue
             S['months'][m] = sorted(got['all'], key=int)
-            for i, name, re_ in got['all'].values():
+            for i, name, re_, mk in got['all'].values():
                 t = 'scale' if i in got['scale'] else 'nendo' if name.lower().startswith('nendoroid ') else 'figma' if name.lower().startswith('figma ') else ''
                 if t:
-                    S['items'][i] = {'n': name, 't': t, **({'re': 1} if re_ else {})}
+                    S['items'][i] = {'n': name, 't': t, **({'re': 1} if re_ else {}), **({'mk': mk} if mk else {})}
         b.close()
     S['checked'] = today.isoformat()
     json.dump(S, open(OUT, 'w'), ensure_ascii=False, indent=0, sort_keys=True)

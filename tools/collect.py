@@ -316,8 +316,9 @@ def main():
         for m in sorted(mo['months']):
             if m >= now:
                 fresh += [i for i in mo['months'][m] if i in mo['items'] and i not in st['items'] and not BLOCK_WORDS.search(mo['items'][i]['n'])
-                          and not re.search(r'nendoroid (doll|more|surprise|plus)|figmaplus', mo['items'][i]['n'], re.I)]
-        fresh = list(dict.fromkeys(fresh))
+                          and (mo['items'][i].get('mk') or SAFE_MAKERS[0]).lower() in SAFE_MAKERS
+                          and not re.search(r'nendoroid (doll|more|surprise|plus)|figmaplus|face ?plate|parts (set|case)', mo['items'][i]['n'], re.I)]
+        fresh = sorted(dict.fromkeys(fresh), key=lambda i: mo['items'][i]['t'] != 'scale')   # 스케일 먼저, 그 안에서는 가까운 달부터
         log('발매월 목록의 새 상품', len(fresh))
     except Exception as e:
         log('발매월 목록 없음', e)
