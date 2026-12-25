@@ -214,7 +214,7 @@ def jo(w,a,b_):   # 받침에 맞는 조사
     return w+((a if k and not (a=='으로' and k==8) else b_))
 import urllib.parse as UP
 CAFE24=('comics-art.co.kr','maniahouse.co.kr','herotime.co.kr','figurepresso.com','hobbylandpuch.com','oraora.kr')
-NOPE=('메가하우스 공식몰','반다이남코몰 코리아')   # 자사 상품만 파는 곳: 이 사이트의 상품에는 걸지 않는다
+NOPE=('메가하우스 공식몰','반다이남코몰 코리아','오라오라피규어')   # 자사 상품만 팔거나 검색해도 이 사이트의 상품이 나오지 않는 곳: 상품에는 걸지 않는다
 def sbase(home):
     h=UP.urlparse(home).netloc.replace('www.','')
     if h in CAFE24: return home.rstrip('/')+'/product/search.html?keyword='

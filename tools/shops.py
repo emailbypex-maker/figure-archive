@@ -1,4 +1,4 @@
-"""국내 판매처 상품 짝짓기 (GitHub Actions에서 하루 1회, 판매처마다 몇 건씩만 실행)
+"""국내 판매처 상품 짝짓기 (GitHub Actions에서 하루 1회, 판매처마다 정해진 횟수만 실행)
 
 판매처의 공개 상품 검색 페이지만 읽어서, 우리 상품과 확실히 같은 상품 하나를 찾았을 때만
 그 판매처 상품 페이지 주소를 data/shoplinks.json에 저장한다.
@@ -17,12 +17,12 @@ UA = 'FigureArchiveBot/0.1 (+' + json.load(open(P('data', 'site.json')))['base']
 DELAY = float(os.environ.get('SHOP_DELAY', '10'))
 MAX_Q = int(os.environ.get('SHOP_MAX_Q', '25'))
 RECHECK_DAYS = 28   # 연결된 것, 그리고 이미 발매돼 새로 올라올 일이 적은 것을 다시 찾는 간격
+# 오라오라피규어는 뺐다: 검색에 넨도로이드·미쿠가 하나도 나오지 않아 이 사이트의 상품을 취급하지 않는 것으로 보인다 (2026-12-25 확인)
 SHOPS = {
     '매니아하우스': 'https://www.maniahouse.co.kr',
     '히어로타임': 'https://www.herotime.co.kr',
     '피규어프레소': 'https://www.figurepresso.com',
     '호비랜드푸치': 'https://www.hobbylandpuch.com',
-    '오라오라피규어': 'https://oraora.kr',
 }
 SKIP_WORDS = ('넨도로이드돌', '넨도로이드 돌', '인형', '굿즈', '봉제', '중고', '랜덤', '러버', '마스코트', '아크릴', '키링', '쿠션', '플러스', '파츠', '교환', '특전만', '단품 특전',
               '허기', '허깅', 'Huggy', '치비피규어', '쵸코푸니', '누들스토퍼', '룩업', '캔뱃지', '스탠드', '태피스트리', '머그', '리퍼', '파손')

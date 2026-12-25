@@ -1083,7 +1083,7 @@ $('rs').onclick=()=>{FS.forEach(f=>SEL[f[0]].clear());$('q').value='';all()};
 
 /* 상세 창: 새 창 대신 지금 화면 위에 탭이 있는 창으로 연다 */
 const SQ={"코믹스아트":"https://comics-art.co.kr/product/search.html?keyword=","매니아하우스":"https://www.maniahouse.co.kr/product/search.html?keyword=","히어로타임":"https://www.herotime.co.kr/product/search.html?keyword=","피규어프레소":"https://www.figurepresso.com/product/search.html?keyword=","호비랜드푸치":"https://www.hobbylandpuch.com/product/search.html?keyword=","오라오라피규어":"https://oraora.kr/product/search.html?keyword=","굿스마일컴퍼니 코리아":"https://brand.naver.com/goodsmilekr/search?q=","메가하우스 공식몰":"https://brand.naver.com/megahousemall/search?q=","플레이픽스토어":"https://smartstore.naver.com/playpickstore/search?q=","페간샵":"https://smartstore.naver.com/pjh_2019/search?q="};   // 판매처 이름 → 검색 주소
-const NOPE=["메가하우스 공식몰","반다이남코몰 코리아"];  // 이 사이트가 다루는 제조사를 취급하지 않는 판매처
+const NOPE=["메가하우스 공식몰","반다이남코몰 코리아","오라오라피규어"];  // 이 사이트가 다루는 제조사를 취급하지 않는 판매처
 const shopsOf=x=>{
  const a=(n,u,c,s)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${c?` class="${c}"`:''}>${esc(n)}<small>${s}</small></a>`;
  const S=SHOPS.filter(s=>s[2]!=='경품 중심'&&!NOPE.includes(s[0])),L=x.lk||{};
