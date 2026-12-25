@@ -9,10 +9,45 @@
   "series": "Shinobumonogatari",
   "type": "scale"
  },
+ "1137488": {
+  "name": "figma Bridget",
+  "series": "GUILTY GEAR -STRIVE",
+  "type": "figma"
+ },
+ "1139107": {
+  "name": "Nendoroid Komaro Michinoku",
+  "series": "There is Also a Hole in the Student Organization!",
+  "type": "nendo"
+ },
+ "1139825": {
+  "name": "Nendoroid My Melody",
+  "series": "My Melody",
+  "type": "nendo"
+ },
+ "1139827": {
+  "name": "Nendoroid Kuromi",
+  "series": "Kuromi",
+  "type": "nendo"
+ },
+ "1141458": {
+  "name": "Nendoroid Femto",
+  "series": "Berserk: The Golden Age Arc - Memorial Edition",
+  "type": "nendo"
+ },
+ "1141653": {
+  "name": "Nendoroid Blue-Eyes White Dragon",
+  "series": "Yu-Gi-Oh!",
+  "type": "nendo"
+ },
  "1141830": {
   "name": "Shalle",
   "series": "Azur Promilia",
   "type": "scale"
+ },
+ "1141915": {
+  "name": "figma Yuriko Okada: Electro-Wave Human Tackle Ver.",
+  "series": "Tojima Wants to Be a Kamen Rider",
+  "type": "figma"
  },
  "1142163": {
   "name": "Nendoroid Ichi",
@@ -29,6 +64,21 @@
   "series": "Love and Deepspace",
   "type": "nendo"
  },
+ "1142693": {
+  "name": "figma Ruka",
+  "series": "Fukashin Ryouiki",
+  "type": "figma"
+ },
+ "1143250": {
+  "name": "Nendoroid Maka Albarn",
+  "series": "Soul Eater",
+  "type": "nendo"
+ },
+ "1143256": {
+  "name": "Nendoroid Mayuri Shiina 2.0",
+  "series": "STEINS;GATE",
+  "type": "nendo"
+ },
  "1143264": {
   "name": "Nendoroid Uidagaaa",
   "series": "Shigure Ui",
@@ -39,14 +89,99 @@
   "series": "Zenless Zone Zero",
   "type": "nendo"
  },
+ "1144465": {
+  "name": "Nendoroid Fox Hinako",
+  "series": "SILENT HILL f",
+  "type": "nendo"
+ },
+ "1144552": {
+  "name": "figma Valby",
+  "series": "The First Descendant",
+  "type": "figma"
+ },
+ "1144554": {
+  "name": "figma Seia Yurizono",
+  "series": "Blue Archive",
+  "type": "figma"
+ },
+ "1144801": {
+  "name": "Nendoroid Ema Sakuraba",
+  "series": "Magical Girl Witch Trials",
+  "type": "nendo"
+ },
  "1148404": {
   "name": "Azusa Honami 1/7 Scale Figure",
   "series": "Specialite",
   "type": "scale"
  },
+ "11861": {
+  "name": "Rerelease [Nendoroid Lucy]",
+  "series": "Cyberpunk: Edgerunners",
+  "type": "nendo"
+ },
+ "11949": {
+  "name": "Rerelease [Nendoroid David]",
+  "series": "Cyberpunk: Edgerunners",
+  "type": "nendo"
+ },
+ "12203": {
+  "name": "Rerelease [Nendoroid Rebecca]",
+  "series": "Cyberpunk: Edgerunners",
+  "type": "nendo"
+ },
+ "12937": {
+  "name": "Rerelease [Nendoroid Leon S. Kennedy]",
+  "series": "Resident Evil",
+  "type": "nendo"
+ },
+ "34621": {
+  "name": "Rerelease [Nendoroid Gintoki Sakata]",
+  "series": "Gintama",
+  "type": "nendo"
+ },
+ "34622": {
+  "name": "Rerelease [Nendoroid Kagura]",
+  "series": "Gintama",
+  "type": "nendo"
+ },
+ "34623": {
+  "name": "Rerelease [Nendoroid Shinpachi Shimura]",
+  "series": "Gintama",
+  "type": "nendo"
+ },
+ "36226": {
+  "name": "Rerelease [Nendoroid Nanachi: New Outfit Ver.]",
+  "series": "Made in Abyss: The Golden City of the Scorching Sun",
+  "type": "nendo"
+ },
+ "5612": {
+  "name": "Rerelease [Nendoroid Reg]",
+  "series": "Made in Abyss",
+  "type": "nendo"
+ },
+ "56810": {
+  "name": "Rerelease [Nendoroid Nanami Arihara]",
+  "series": "RIDDLE JOKER",
+  "type": "nendo"
+ },
  "59940": {
   "name": "G.S. Collection Vell",
   "series": "",
   "type": "scale"
+ },
+ "6185": {
+  "name": "Rerelease [Nendoroid Light Yagami 2.0]",
+  "series": "DEATH NOTE",
+  "type": "nendo"
+ },
+ "6450": {
+  "name": "Rerelease [Nendoroid L 2.0]",
+  "series": "DEATH NOTE",
+  "type": "nendo"
+ },
+ "8725": {
+  "name": "Rerelease [Nendoroid Lappland]",
+  "series": "Arknights",
+  "type": "nendo"
  }
 }
