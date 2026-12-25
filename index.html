@@ -188,7 +188,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .calh{position:sticky;top:0;z-index:2;background:var(--sf);border-bottom:1px solid var(--line)}
 .calh .wrap{display:flex;align-items:center;gap:12px;min-height:58px;flex-wrap:wrap}
 .calh h2{font-size:20px;margin:0}
-.calh .x2{margin-left:auto;border:0;background:var(--bg);border-radius:99px;min-height:40px;padding:0 16px;font-weight:800;cursor:pointer}
+.calh .x2{flex:none;border:0;background:var(--bg);border-radius:99px;min-height:40px;padding:0 16px;font-weight:800;cursor:pointer}
 .yrs{display:flex;gap:4px;flex-wrap:wrap}
 .yrs a{font-size:13px;font-weight:700;padding:5px 10px;border-radius:99px;background:var(--bg)}
 .cy{margin:18px 0 6px;font-size:24px}
@@ -578,7 +578,7 @@ dd{margin:0}
 @media(max-width:600px){.dyv .calh .wrap{gap:8px;flex-wrap:nowrap}.dyv .calh h2{font-size:17px;white-space:nowrap}.dyt button{padding:0 9px;font-size:13px;white-space:nowrap}.dyv .x2{padding:0 12px;white-space:nowrap}.dyy{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dyy>button{padding:10px}}
 .dyx{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--mut)}.dyx button{min-height:40px;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:10px;padding:0 14px;font-weight:700;cursor:pointer}
 </style>
-<div class="calv dyv" id="dyv" role="dialog" aria-modal="true" aria-labelledby="dyh2"><div class="calh"><div class="wrap" style="padding-bottom:0"><h2 id="dyh2" tabindex="-1" style="outline:0">다이어리</h2><div class="dyt" id="dyt"></div><button class="x2" id="dyc">닫기 ×</button></div></div>
+<div class="calv dyv" id="dyv" role="dialog" aria-modal="true" aria-labelledby="dyh2"><div class="calh"><div class="wrap" style="padding-bottom:0"><button class="x2" id="dyc">× 닫기</button><h2 id="dyh2" tabindex="-1" style="outline:0">다이어리</h2><div class="dyt" id="dyt"></div></div></div>
 <div class="wrap"><div class="dyh" id="dyh"></div>
 <div id="dyo"></div>
 <div class="dyg" id="dym"><div><div class="dyw" aria-hidden="true"><span class="sun">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span class="sat">토</span></div><div class="dyd" id="dyd"></div>
@@ -602,11 +602,11 @@ dd{margin:0}
 .wkl .mi{width:56px;height:56px;border-radius:9px}.wkl b{font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.wkl em{font-style:normal;color:var(--mut);font-weight:700;font-size:13px}
 #wkd h3{font-size:16px;margin:20px 0 10px}#wkd h3 small{color:var(--mut);font-size:13px;margin-left:4px}
 </style>
-<div class="calv" id="tsv" role="dialog" aria-modal="true" aria-labelledby="h-taste"><div class="calh"><div class="wrap"><h2 id="h-taste" tabindex="-1" style="outline:0">취향 추천</h2><small id="tsn" style="color:var(--mut)"></small><button class="x2" data-scx>닫기 ×</button></div></div><div class="wrap sct"><div id="tsw" class="tsw"></div><div id="taste"></div></div></div>
-<div class="calv" id="wkv" role="dialog" aria-modal="true" aria-labelledby="h-works"><div class="calh"><div class="wrap"><h2 id="h-works" tabindex="-1" style="outline:0">원작별 보기</h2><small id="wkn" style="color:var(--mut)"></small><button class="x2" data-scx>닫기 ×</button></div></div><div class="wrap sct"><div id="wka"><div class="wkt"><input id="wkq" type="search" placeholder="원작 이름 찾기" aria-label="원작 이름 찾기"><button data-wks="n" aria-pressed="true">많은 순</button><button data-wks="k" aria-pressed="false">가나다순</button></div><div class="wkl" id="wkl"></div><p class="tse" id="wke" hidden>찾는 원작이 없습니다.</p></div><div id="wkd" hidden></div></div></div>
-<div class="calv" id="cmv" role="dialog" aria-modal="true" aria-labelledby="cmh"><div class="calh"><div class="wrap"><h2 id="cmh" tabindex="-1" style="outline:0">나란히 비교</h2><button class="x2" id="cmc">닫기 ×</button></div></div><div class="wrap" id="cmo" style="padding-bottom:40px"></div></div>
+<div class="calv" id="tsv" role="dialog" aria-modal="true" aria-labelledby="h-taste"><div class="calh"><div class="wrap"><button class="x2" data-scx>× 닫기</button><h2 id="h-taste" tabindex="-1" style="outline:0">취향 추천</h2><small id="tsn" style="color:var(--mut)"></small></div></div><div class="wrap sct"><div id="tsw" class="tsw"></div><div id="taste"></div></div></div>
+<div class="calv" id="wkv" role="dialog" aria-modal="true" aria-labelledby="h-works"><div class="calh"><div class="wrap"><button class="x2" data-scx>× 닫기</button><h2 id="h-works" tabindex="-1" style="outline:0">원작별 보기</h2><small id="wkn" style="color:var(--mut)"></small></div></div><div class="wrap sct"><div id="wka"><div class="wkt"><input id="wkq" type="search" placeholder="원작 이름 찾기" aria-label="원작 이름 찾기"><button data-wks="n" aria-pressed="true">많은 순</button><button data-wks="k" aria-pressed="false">가나다순</button></div><div class="wkl" id="wkl"></div><p class="tse" id="wke" hidden>찾는 원작이 없습니다.</p></div><div id="wkd" hidden></div></div></div>
+<div class="calv" id="cmv" role="dialog" aria-modal="true" aria-labelledby="cmh"><div class="calh"><div class="wrap"><button class="x2" id="cmc">× 닫기</button><h2 id="cmh" tabindex="-1" style="outline:0">나란히 비교</h2></div></div><div class="wrap" id="cmo" style="padding-bottom:40px"></div></div>
 <div class="cmt" id="cmt" role="region" aria-label="비교함"></div>
-<div class="calv" id="calv" role="dialog" aria-modal="true" aria-label="연·월별 발매 일정"><div class="calh"><div class="wrap"><h2>연·월별 발매 일정</h2><div class="yrs" id="yrs"></div><button class="x2" id="calx">닫기 ×</button></div></div><div class="wrap" id="calb" style="padding-bottom:40px"></div></div>
+<div class="calv" id="calv" role="dialog" aria-modal="true" aria-label="연·월별 발매 일정"><div class="calh"><div class="wrap"><button class="x2" id="calx">× 닫기</button><h2>연·월별 발매 일정</h2><div class="yrs" id="yrs"></div></div></div><div class="wrap" id="calb" style="padding-bottom:40px"></div></div>
 <div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="d-t"><div class="pop" id="box" tabindex="-1"></div></div>
 
 
