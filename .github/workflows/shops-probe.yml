@@ -7,14 +7,18 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python tools/shops.py
-        env:
-          SHOP_MAX_Q: '70'
-          SHOP_DELAY: '10'
-      - run: python -c "import json;print('RESULT '+json.dumps(json.load(open('data/shoplinks.json')),ensure_ascii=False))"
+      - run: |
+          cat > /tmp/o.py <<'P'
+          import sys,re,urllib.parse,time
+          sys.path.insert(0,'tools')
+          import shops as S
+          b='https://oraora.kr'; rp=S.robots(b)
+          for q in ('넨도로이드','피규어','미쿠'):
+              u=b+'/product/search.html?keyword='+urllib.parse.quote(q)
+              print(q,rp.can_fetch(S.UA,u)); p,f=S.get(u); print(len(p),f,S.results(b,p)[:3])
+              t=re.sub(r'<script.*?</script>|<style.*?</style>','',p,flags=re.S); t=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',t)); i=t.find('검색'); print(t[:200],'...',[t[m.start()-80:m.start()+120] for m in re.finditer('검색',t)][:6]); time.sleep(10)
+          P
+          python3 /tmp/o.py

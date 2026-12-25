@@ -34,7 +34,7 @@ def query(x,wn=''):
     n=x.get('n0') or x['n']
     n=re.sub(r'\[.*?\]|\(.*?\)|G\.S\. Collection|SSR FIGURE|1/\d+|스케일|피규어',' ',n)
     head,_,tail=n.partition(':')
-    skip=GEN|{'Collection','프라모','대형','&','x'}
+    skip=GEN|{'Collection','프라모','대형','&','x','the','The','feat.','feat','of'}
     tok=lambda s:[t.strip('~!"*,') for t in re.split(r'[\s/&*]+',s) if t.strip('~!"*,') and t not in skip and not t.lower().startswith('ver')]
     h,tl=tok(head),tok(tail)
     if h[:1]==['하츠네'] or '미쿠' in h:
