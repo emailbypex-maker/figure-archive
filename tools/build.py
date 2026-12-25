@@ -262,7 +262,7 @@ for x in D:
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(x['n'])}"><meta property="og:description" content="{e(desc)}">{f'<meta property="og:image" content="{e(x["img"])}">' if x.get('img') else ''}
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0f1118"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg?v=3"><link rel="apple-touch-icon" href="../assets/icon-180.png?v=3">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#191a1f"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg?v=3"><link rel="apple-touch-icon" href="../assets/icon-180.png?v=3">
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a></div></header>
@@ -309,7 +309,7 @@ def facts(rows): return '<div class="sum facts"><dl>'+''.join(f'<dt>{e(a)}</dt><
 def shell(path,title,desc,h1,body,index=True):
     open(P(path),'w').write(f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} | 피규어리</title><meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">{'' if index else '<meta name="robots" content="noindex,follow">'}
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0f1118"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg?v=3"><link rel="apple-touch-icon" href="../assets/icon-180.png?v=3">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#191a1f"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg?v=3"><link rel="apple-touch-icon" href="../assets/icon-180.png?v=3">
 <link rel="canonical" href="{cfg['base']}/{path}">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리 첫 화면">{LOGO}</a><nav class="hn" aria-label="바로가기"><a href="../w/index.html">원작별</a><a href="../m/index.html">월별 발매</a></nav></div></header>
