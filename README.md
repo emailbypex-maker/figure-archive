@@ -22,3 +22,4 @@
 ## 직접 실행
     python tools/collect.py
     python tools/build.py
+- 다이어리(`#diary`)는 서버 없이 브라우저 `localStorage`의 `fa_diary`에만 저장한다. 형식은 `templates/index.html`의 '다이어리' 주석 참고. 형식을 바꿀 때는 `dyOk`가 예전 기록도 읽을 수 있어야 한다. `#diary-상품id`로 열면 그 상품이 채워진다. 공개 리뷰는 관리 수단과 서버가 없어 넣지 않았다

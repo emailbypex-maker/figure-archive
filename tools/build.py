@@ -256,7 +256,7 @@ for x in D:
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a></div></header>
 <main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
-<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
+<div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에 기록</a><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 {'<h2>구성과 특징</h2><ul>'+feat+'</ul>' if feat else ''}{summ}<h2>발매 이력</h2><ul>{rel}</ul>
 <h2 id="buy">{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div>

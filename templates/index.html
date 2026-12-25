@@ -72,7 +72,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .sb b{flex:none;background:var(--pri);color:var(--onp);border-radius:99px;padding:6px 14px;font-size:14px}
 .nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
 .nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-weight:700;color:var(--mut)}
-.nav a:hover{color:var(--ink)}
+.nav a:hover{color:var(--ink)}.nav .nd{color:var(--pri)}
 </style>
 <header class="hd">
  <div class="wrap">
@@ -81,7 +81,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
    <button class="dock-t" id="dock-t" aria-controls="dock" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>보관함</button>
    <label class="sb"><input id="q" type="search" placeholder="이름, 원작, 원형사, 외형 검색 (예: 은발 교복)" aria-label="검색어"><b>검색</b></label>
   </div>
-  <nav class="nav" aria-label="바로가기"><a href="#s-soon">곧 발매</a><a href="#s-look">외형으로 찾기</a><a href="#s-all">전체 피규어</a><a href="#s-show">진열장</a><a href="#s-arr">입고 예정</a><a href="#s-news">제조사 소식</a><a href="#s-shop">국내 판매처</a><a href="#cal" id="nav-cal">연·월별 일정</a></nav>
+  <nav class="nav" aria-label="바로가기"><a href="#diary" class="nd">다이어리</a><a href="#s-soon">곧 발매</a><a href="#s-look">외형으로 찾기</a><a href="#s-all">전체 피규어</a><a href="#s-show">진열장</a><a href="#s-arr">입고 예정</a><a href="#s-news">제조사 소식</a><a href="#s-shop">국내 판매처</a><a href="#cal" id="nav-cal">연·월별 일정</a></nav>
  </div>
 </header>
 
@@ -224,6 +224,12 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 <style>
 #s-look,#s-all{scroll-margin-top:124px}
 .lkp{display:grid;gap:14px;padding-top:4px}
+.lkp:not(.all) .lkf.x{display:none}
+.lkm{width:100%;min-height:44px;margin-top:12px;border:1px dashed var(--line);border-radius:10px;background:none;color:var(--mut);font-weight:700;font-size:14px;cursor:pointer}.lkm:hover{color:var(--ink);border-color:var(--mut)}
+.lkb{position:sticky;bottom:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;margin:10px -4px -6px;padding:10px 4px;background:var(--sf);z-index:1}
+.lkb .rs{margin:0}.lkb #lkx{padding:0 16px}.lkb #lkx:disabled{opacity:.45;cursor:default}
+.lkb .go{background:var(--pri);border-color:var(--pri);color:var(--onp);font-weight:800}
+#stab{scroll-margin-top:124px}@media(max-width:600px){#stab{scroll-margin-top:178px}}
 .lkf{display:grid;gap:6px}
 .lkf h3{font-size:14px;color:var(--ink)}
 .lko{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
@@ -311,7 +317,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
  <div class="lay">
   <div class="srch2">
    <details class="flt" id="flt"><summary>상세 검색 <span id="fc" class="smp"></span></summary><div id="fbox"></div><button class="rs" id="rs">조건 초기화</button></details>
-   <details class="flt" id="s-look"><summary>외형으로 찾기 <span id="lkn" class="smp"></span></summary><div class="lkp" id="lkp"></div><button class="rs" id="lkx" style="margin-top:12px">외형 선택 초기화</button></details>
+   <details class="flt" id="s-look"><summary>외형으로 찾기 <span id="lkn" class="smp"></span></summary><div class="lkp" id="lkp"></div><button class="lkm" id="lkm" aria-expanded="false" aria-controls="lkp"></button><div class="lkb"><button class="rs" id="lkx">초기화</button><button class="rs go" id="lkgo"></button></div></details>
   </div>
   <div>
    <div class="serb" id="serb" aria-label="스케일·제조사로 보기"></div><div class="stab" id="stab" role="tablist" aria-label="목록 보기"></div><div class="tool"><div class="srt" id="srt"></div><span class="cnt" id="cnt" aria-live="polite"></span></div>
@@ -497,6 +503,79 @@ dd{margin:0}
 .wemp{padding:0 14px 12px;font-size:13px;color:var(--mut)}
 </style>
 <aside class="dock" id="dock" aria-label="보관함"><div class="dock-h"><b>보관함</b><small class="smp">이 브라우저에만 저장</small><button id="dock-x">접기 ›</button></div><div class="dock-b" id="dock-b"></div></aside>
+<style>
+.dyv .wrap{padding-bottom:40px}
+.dyh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 10px}
+.dyh h3{font-size:24px;min-width:7.2em;text-align:center}
+.dyh .ar{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--sf);font-size:20px;cursor:pointer}
+.dyh .td{min-height:44px;border-radius:99px;border:1px solid var(--line);background:var(--sf);padding:0 16px;font-weight:700;cursor:pointer}
+.dyt{display:flex;gap:2px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px}
+.dyt button{border:0;background:none;border-radius:99px;min-height:38px;padding:0 14px;font-weight:700;font-size:14px;color:var(--mut);cursor:pointer}
+.dyt button[aria-pressed=true]{background:var(--pri);color:var(--onp)}
+.dys{margin-left:auto;display:flex;gap:14px;font-size:14px;color:var(--mut)}.dys b{color:var(--ink);font-size:16px}
+.dyg{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:14px;align-items:start}
+@media(max-width:960px){.dyg{grid-template-columns:minmax(0,1fr)}}
+.dyw,.dyd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dyw span{text-align:center;font-size:13px;font-weight:800;color:var(--mut);padding:4px 0 6px}.sat{color:var(--later)!important}.sun{color:var(--near)!important}
+.dyd button{border:1.5px solid var(--line);background:var(--sf);color:var(--ink);border-radius:10px;min-height:96px;padding:6px;cursor:pointer;display:flex;flex-direction:column;gap:3px;text-align:left;overflow:hidden}
+.dyd button:hover{border-color:var(--mut)}
+.dyd .o{opacity:.4}
+.dyd button>b{font-size:14px;line-height:22px}.dyd .t>b{background:var(--pri);color:var(--onp);border-radius:50%;width:24px;line-height:24px;text-align:center}
+.dyd button[aria-pressed=true]{border-color:var(--pri);background:#33291a}
+.dyd span{font-size:11px;font-weight:700;line-height:18px;border-radius:5px;padding:0 5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none;color:#10131b}
+.rv{background:var(--pri)}.pl{background:var(--later)}.by{background:var(--ok)}.dl{background:var(--near)}
+.dyd .m{background:none;color:var(--mut)}
+@media(max-width:700px){.dyd button{min-height:58px;padding:4px;align-items:center}.dyd button>div{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}.dyd span{width:8px;height:8px;padding:0;border-radius:50%;font-size:0}.dyd .m{display:none}.dys{margin-left:0;width:100%}.dyh h3{font-size:20px;min-width:0;flex:1}}
+.dyd button>div{display:grid;gap:3px;min-width:0;width:100%}
+@media(max-width:700px){.dyd button>div{display:flex}}
+.dyk{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%}
+.dyl{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:10px 0}.dyl i{margin-right:5px}
+.dyp{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:14px}
+.dyp h4{font-size:18px;margin-bottom:8px}
+.dye{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px;margin-bottom:8px;display:grid;gap:4px;font-size:14px;overflow-wrap:anywhere}
+.dye .h{display:flex;gap:6px;align-items:center;font-size:12px;font-weight:700;color:var(--mut)}.dye .h em{margin-left:auto;font-style:normal;color:var(--ink)}
+.dye .n{all:unset;font-weight:800;font-size:15px;line-height:1.35}.dye button.n{cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.dye button.n:focus-visible{outline:3px solid var(--acc)}
+.dye p{margin:0;white-space:pre-wrap;line-height:1.55}.st{color:var(--pri);letter-spacing:1px}
+.dye .ac{display:flex;gap:4px;justify-content:flex-end}.dye .ac button{border:0;background:none;color:var(--mut);font-size:13px;font-weight:700;min-height:36px;padding:0 8px;cursor:pointer}.dye .ac button:hover{color:var(--ink)}
+.dyf{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.dyf label,.dyf .lb{display:grid;gap:4px;font-size:13px;font-weight:700;color:var(--mut)}
+.dyf input,.dyf textarea{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;min-height:44px;padding:9px 12px;font:inherit;font-size:16px;font-weight:500}
+.dyf textarea{min-height:96px;resize:vertical}
+.dyf .kd{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.dyf .kd button{min-height:44px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}.dyf .kd button[aria-pressed=true]{border-color:var(--pri);background:#33291a}
+.dyf .sr2{display:flex}.dyf .sr2 button{border:0;background:none;width:44px;height:44px;font-size:28px;line-height:1;color:#4a5166;cursor:pointer}.dyf .sr2 button.on{color:var(--pri)}
+.dyf .sg{display:grid;gap:2px;max-height:230px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}.dyf .sg:empty{display:none}
+.dyf .sg button{border:0;background:none;color:var(--ink);text-align:left;min-height:44px;padding:6px 12px;font-size:14px;cursor:pointer}.dyf .sg button:hover,.dyf .sg button:focus{background:var(--sf2)}
+.dyf .sv{display:flex;gap:8px}.dyf .sv button{flex:1;margin:0}.dyf .sv .go{background:var(--pri);border-color:var(--pri);color:var(--onp);font-weight:800}
+.dym{font-size:13px;color:var(--ok);margin:0;min-height:1.4em}.dym.er{color:var(--near)}
+.dyy{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.dyy>button{border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:14px;padding:12px;text-align:left;cursor:pointer;display:grid;gap:8px;align-content:start}.dyy>button:hover{border-color:var(--pri)}
+.dyy b{font-size:17px}.dyy small{color:var(--mut)}
+.dyy .g{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.dyy .g i{aspect-ratio:1;border-radius:4px;background:var(--bg)}.dyy .g i.z{background:none}
+.dyy .g i.rv{background:var(--pri)}.dyy .g i.pl{background:var(--later)}.dyy .g i.by{background:var(--ok)}
+.dyk7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:start}
+.dyk7>div{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:10px 8px;min-width:0}.dyk7 h4{font-size:16px;text-align:center;margin-bottom:8px}.dyk7 h4 small{color:var(--mut);margin-left:4px}
+@media(max-width:960px){.dyk7{grid-template-columns:minmax(0,1fr)}.dyk7 h4{text-align:left}.dyk7 .em{display:none}.dyk7>div:has(.em){padding-block:6px}.dyk7>div:has(.em) h4{margin:0;opacity:.6}}
+@media(max-width:600px){.dyv .calh .wrap{gap:8px;flex-wrap:nowrap}.dyv .calh h2{font-size:17px;white-space:nowrap}.dyt button{padding:0 9px;font-size:13px;white-space:nowrap}.dyv .x2{padding:0 12px;white-space:nowrap}.dyy{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dyy>button{padding:10px}}
+.dyx{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--mut)}.dyx button{min-height:40px;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:10px;padding:0 14px;font-weight:700;cursor:pointer}
+.dyu{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px}.dyu summary{cursor:pointer;font-weight:700;min-height:30px}
+.dyu button{border:0;background:none;color:var(--ink);text-align:left;min-height:40px;cursor:pointer;width:100%}
+</style>
+<div class="calv dyv" id="dyv" role="dialog" aria-modal="true" aria-labelledby="dyh2"><div class="calh"><div class="wrap" style="padding-bottom:0"><h2 id="dyh2" tabindex="-1" style="outline:0">다이어리</h2><div class="dyt" id="dyt"></div><button class="x2" id="dyc">닫기 ×</button></div></div>
+<div class="wrap"><div class="dyh" id="dyh"></div>
+<div id="dyo"></div>
+<div class="dyg" id="dym"><div><div class="dyw" aria-hidden="true"><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span class="sat">토</span><span class="sun">일</span></div><div class="dyd" id="dyd"></div>
+<div class="dyl"><span><i class="dyk rv"></i>리뷰</span><span><i class="dyk pl"></i>예정</span><span><i class="dyk by"></i>구매</span><span><i class="dyk dl"></i>찜한 상품 예약 마감</span></div><div id="dyup"></div></div>
+<div class="dyp"><h4 id="dyn"></h4><div id="dye"></div><form class="dyf" id="dyf" autocomplete="off">
+<div class="kd" id="dkd" role="group" aria-label="기록 종류"></div>
+<label>날짜<input type="date" id="dfd" required min="1990-01-01" max="2099-12-31"></label>
+<label>피규어 이름 또는 제목<input id="dft" maxlength="120" placeholder="이름을 치면 목록에서 고를 수 있습니다"></label><div class="sg" id="dfs"></div>
+<div class="lb" id="dfr"><span>별점</span><div class="sr2" id="dst" role="group" aria-label="별점"></div></div>
+<label id="dfw">금액 (원)<input id="dfm" inputmode="numeric" maxlength="13" placeholder="예: 228,000"></label>
+<label>내용<textarea id="dfn" maxlength="3000"></textarea></label>
+<p class="dym" id="dfx" role="status"></p>
+<div class="sv"><button type="button" class="rs" id="dfc" hidden>수정 취소</button><button class="rs go" id="dfg">저장</button></div></form></div></div>
+<div class="dyx"><button id="dyex">백업 파일 저장</button><button id="dyim">백업 불러오기</button><input type="file" id="dyif" accept=".json,application/json" hidden><span>기록은 이 브라우저에만 저장되고 다른 사람에게 보이지 않습니다. 방문 기록이나 사이트 데이터를 지우면 함께 사라지니 가끔 백업해 두세요.</span></div>
+</div></div>
 <div class="calv" id="calv" role="dialog" aria-modal="true" aria-label="연·월별 발매 일정"><div class="calh"><div class="wrap"><h2>연·월별 발매 일정</h2><div class="yrs" id="yrs"></div><button class="x2" id="calx">닫기 ×</button></div></div><div class="wrap" id="calb" style="padding-bottom:40px"></div></div>
 <div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="d-t"><div class="pop" id="box" tabindex="-1"></div></div>
 
@@ -658,11 +737,93 @@ function dock(){
  const W1=(id,t,n,body,open)=>`<details class="win" id="${id}" ${open?'open':''}><summary><span>${t}<small>${n}</small></span></summary>${body}</details>`;
  $('dock-b').innerHTML=
   W1('w-fav','찜 목록',fav.length,fav.length?`<ul class="wl">${fav.map(x=>row(x,1)).join('')}</ul>`:'<p class="wemp">상품 창의 ☆ 찜하기를 누르면 여기에 모입니다.</p>',1)+
+  (()=>{const a=dyAll().sort((a,b)=>b.d.localeCompare(a.d)||b.u-a.u);return W1('w-dy','내 기록',a.length,`<ul class="wl">${a.slice(0,5).map(r=>`<li><a href="#diary" data-dy="${r.d}"><i class="dyk ${r.k}"></i><span>${esc(r.t||r.n)}</span><em>${r.d.slice(5).replace('-','.')}</em></a></li>`).join('')}</ul><p class="wemp"><a href="#diary" style="color:var(--pri);font-weight:700">다이어리 열기 ›</a></p>`,1)})()+
   W1('w-rec','최근 본 상품',rec.length,rec.length?`<ul class="wl">${rec.slice(0,10).map(x=>row(x)).join('')}</ul>`:'<p class="wemp">상품을 열면 여기에 기록됩니다.</p>',1)+
   W1('w-dl','예약 마감 임박',dl.length,dl.length?`<ul class="wl">${dl.map(x=>row(x).replace(`<em>`,`<em title="예약 마감">${x.dl.slice(5).replace('-','.')} 마감 · `)).join('')}</ul>`:'<p class="wemp">마감일이 확인된 예약 상품이 없습니다.</p>',0)+
   W1('w-up','곧 발매',ups().length,`<ul class="wl">${ups().slice(0,8).map(x=>row(x)).join('')}</ul>`,0)+
   W1('w-shop','국내 판매처',SHOPS.length,`<ul class="wl">${SHOPS.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener" style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(s[0])}</span><em>${esc(s[2])}</em></a></li>`).join('')}</ul>`,0);
 }
+/* 다이어리: fa_diary = [{id, d 날짜, k 종류(rv 리뷰·pl 예정·by 구매), f 상품 id, t 이름/제목, s 별점, w 금액, n 내용, u 고친 시각}] */
+const DK={rv:'리뷰',pl:'예정',by:'구매'},DW=['월','화','수','목','금','토','일'],p2=n=>String(n).padStart(2,'0');
+const dstr=d=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`,dpar=v=>{const[a,b,c]=v.split('-').map(Number);return new Date(a,b-1,c)},dow=v=>(dpar(v).getDay()+6)%7;
+const dyOk=r=>{if(!r||typeof r!=='object'||!DK[r.k]||!/^\d{4}-\d\d-\d\d$/.test(r.d)||dstr(dpar(r.d))!==r.d)return null;const S=(v,n)=>typeof v==='string'?v.slice(0,n):'',N=(v,m)=>Number.isFinite(+v)?Math.min(m,Math.max(0,Math.round(+v))):0;return{id:/^[\w-]{1,40}$/.test(r.id)?r.id:'d'+Date.now().toString(36)+Math.random().toString(36).slice(2,7),d:r.d,k:r.k,f:/^[\w-]{1,40}$/.test(r.f)?r.f:'',t:S(r.t,120),s:N(r.s,5),w:N(r.w,1e9),n:S(r.n,3000),u:N(r.u,9e15)}};
+const dyAll=()=>{const a=LS.get('fa_diary');return Array.isArray(a)?a.map(dyOk).filter(Boolean):[]};
+const dySave=a=>{try{localStorage.setItem('fa_diary',JSON.stringify(a));return true}catch(e){return false}};
+let dyPush=false,dyView='m',dyY=0,dyM=0,dyS='',dyE=null,dyF={k:'rv',s:0,f:''},dyB=null;
+const wonN=n=>n.toLocaleString('ko-KR')+'원',star=n=>n?`<span class="st" aria-label="별점 ${n}점">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span>`:'';
+const dyCard=(r,day)=>`<div class="dye"><div class="h"><i class="dyk ${r.k}"></i>${DK[r.k]}${day?` · ${r.d.replace(/-/g,'.')}`:''}${r.w?`<em>${wonN(r.w)}</em>`:''}</div>${r.t?(byId(r.f)?`<button class="n" data-id="${r.f}">${esc(r.t)}</button>`:`<span class="n">${esc(r.t)}</span>`):''}${star(r.s)}${r.n?`<p>${esc(r.n)}</p>`:''}<div class="ac"><button data-de="${r.id}">수정</button><button data-dx="${r.id}">삭제</button></div></div>`;
+function dyDraw(){
+ const A=dyAll(),ms=`${dyY}-${p2(dyM+1)}`,T=dstr(new Date()),yv=dyView==='y';
+ const P=A.filter(r=>r.d.startsWith(yv?dyY+'-':ms)),sum=P.filter(r=>r.k==='by').reduce((c,r)=>c+r.w,0),c=k=>P.filter(r=>r.k===k).length;
+ $('dyt').innerHTML=[['m','월'],['y','연도'],['w','요일별 리뷰']].map(([v,t])=>`<button data-dv="${v}" aria-pressed="${dyView===v}">${t}</button>`).join('');
+ $('dyh').innerHTML=`<button class="ar" data-dn="-1" aria-label="이전 ${yv?'해':'달'}">‹</button><h3 aria-live="polite">${dyY}년${yv?'':` ${dyM+1}월`}</h3><button class="ar" data-dn="1" aria-label="다음 ${yv?'해':'달'}">›</button><button class="td" data-dn="0">오늘</button><div class="dys"><span>리뷰 <b>${c('rv')}</b></span><span>예정 <b>${c('pl')}</b></span><span>구매 <b>${c('by')}</b></span><span>지출 <b>${wonN(sum)}</b></span></div>`;
+ $('dym').hidden=dyView!=='m';$('dym').style.display=dyView==='m'?'':'none';$('dyo').innerHTML='';
+ if(yv){$('dyo').innerHTML='<div class="dyy">'+[...Array(12)].map((_,m)=>{const q=`${dyY}-${p2(m+1)}`,R=A.filter(r=>r.d.startsWith(q)),z=dow(q+'-01'),n=new Date(dyY,m+1,0).getDate(),w=R.filter(r=>r.k==='by').reduce((c,r)=>c+r.w,0);
+   return `<button data-dm="${m}"><b>${m+1}월</b><span class="g" aria-hidden="true">${'<i class="z"></i>'.repeat(z)}${[...Array(n)].map((_,i)=>{const r=R.find(r=>r.d===`${q}-${p2(i+1)}`);return `<i class="${r?r.k:''}"></i>`}).join('')}</span><small>${R.length?`기록 ${R.length}개${w?' · '+wonN(w):''}`:'기록 없음'}</small></button>`}).join('')+'</div>';return}
+ if(dyView==='w'){const R=P.filter(r=>r.k==='rv').sort((a,b)=>b.d.localeCompare(a.d)||b.u-a.u);
+  $('dyo').innerHTML='<div class="dyk7">'+DW.map((w,i)=>{const q=R.filter(r=>dow(r.d)===i);return `<div><h4 class="${i===5?'sat':i===6?'sun':''}">${w}<small>${q.length}</small></h4>${q.map(r=>dyCard(r,1)).join('')||'<p class="smp em" style="text-align:center;margin:10px 0">리뷰 없음</p>'}</div>`}).join('')+'</div>';return}
+ const fav=LS.get('fa_fav').map(byId).filter(Boolean),z=dow(ms+'-01'),n=Math.ceil((z+new Date(dyY,dyM+1,0).getDate())/7)*7;
+ $('dyd').innerHTML=[...Array(n)].map((_,i)=>{const d=new Date(dyY,dyM,1-z+i),v=dstr(d),L=[...fav.filter(x=>x.dl===v).map(x=>['dl','마감 '+x.n]),...A.filter(r=>r.d===v).map(r=>[r.k,r.t||r.n||DK[r.k]])],w=i%7;
+  return `<button data-dd="${v}" class="${d.getMonth()!==dyM?'o ':''}${v===T?'t':''}" aria-pressed="${v===dyS}" aria-label="${d.getMonth()+1}월 ${d.getDate()}일 ${DW[w]}요일, ${L.length?'기록 '+L.length+'개':'기록 없음'}"><b class="${v===T?'':w===5?'sat':w===6?'sun':''}">${d.getDate()}</b><div>${L.slice(0,3).map(([k,t])=>`<span class="${k}">${esc(t)}</span>`).join('')}${L.length>3?`<span class="m">+${L.length-3}개</span>`:''}</div></button>`}).join('');
+ const up=fav.filter(x=>x.r.some(r=>r[0].slice(0,7)===ms));
+ $('dyup').innerHTML=up.length?`<details class="dyu" open><summary>이달 발매하는 찜 상품 ${up.length}개</summary>${up.map(x=>`<button data-id="${x.id}">${esc(x.n)}</button>`).join('')}</details>`:'';
+ const sd=dpar(dyS),dl=fav.filter(x=>x.dl===dyS);
+ $('dyn').textContent=`${sd.getMonth()+1}월 ${sd.getDate()}일 ${DW[dow(dyS)]}요일`;
+ $('dye').innerHTML=dl.map(x=>`<div class="dye"><div class="h"><i class="dyk dl"></i>예약 마감</div><button class="n" data-id="${x.id}">${esc(x.n)}</button></div>`).join('')+A.filter(r=>r.d===dyS).sort((a,b)=>a.u-b.u).map(r=>dyCard(r)).join('')||'<p class="smp" style="margin:0 0 10px">아직 기록이 없습니다.</p>';
+}
+function dyForm(){
+ $('dkd').innerHTML=Object.entries(DK).map(([k,t])=>`<button type="button" data-dk="${k}" aria-pressed="${dyF.k===k}"><i class="dyk ${k}"></i>${t}</button>`).join('');
+ $('dst').innerHTML=[1,2,3,4,5].map(i=>`<button type="button" data-ds="${i}" class="${i<=dyF.s?'on':''}" aria-pressed="${i===dyF.s}" aria-label="${i}점">★</button>`).join('');
+ $('dfr').style.display=dyF.k==='rv'?'':'none';$('dfw').style.display=dyF.k==='rv'?'none':'';
+ $('dfn').placeholder={rv:'조형, 도색, 받침대, 아쉬운 점 등',pl:'예약할 곳, 받을 날, 살지 말지 고민되는 이유 등',by:'구매처, 배송 상태 등'}[dyF.k];
+ $('dfc').hidden=!dyE;$('dfg').textContent=dyE?'수정 저장':DK[dyF.k]+' 저장';
+}
+const dyMsg=(t,er)=>{$('dfx').textContent=t;$('dfx').className='dym'+(er?' er':'')};
+function dyNew(){dyE=null;dyF={k:dyF.k,s:0,f:''};['dft','dfm','dfn'].forEach(i=>$(i).value='');$('dfs').innerHTML='';$('dfd').value=dyS;dyForm()}
+function dyPick(v){dyS=v;const d=dpar(v);dyY=d.getFullYear();dyM=d.getMonth()}
+function dyOpen(fig,day){
+ if(!$('dyv').classList.contains('on')){dyB=document.activeElement;dyPick(day||dstr(new Date()));dyView='m';$('dyv').classList.add('on');document.body.style.overflow='hidden';dyNew();dyMsg('');$('dyh2').focus({preventScroll:true})}
+ else if(day){dyPick(day);dyView='m'}
+ const x=fig&&byId(fig);if(x){dyView='m';dyNew();dyF.f=x.id;$('dft').value=x.n;dyForm();setTimeout(()=>{$('dyf').scrollIntoView({block:'nearest'});$('dfn').focus()},60)}
+ dyDraw();
+}
+function dyHide(){if(!$('dyv').classList.contains('on'))return;$('dyv').classList.remove('on');document.body.style.overflow='';dyPush=false;if(dyB&&dyB.isConnected)dyB.focus({preventScroll:true});if(dk.classList.contains('on'))dock()}
+const dyClose=()=>{if(dyPush)history.back();else{history.replaceState(null,'',location.pathname+location.search);dyHide()}};
+function dyHash(){const m=location.hash.match(/^#diary(?:-([\w-]+))?$/);if(m)dyOpen(m[1]);else if(!location.hash.startsWith('#p-'))dyHide()}
+$('dyc').onclick=dyClose;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('dyv').classList.contains('on')&&!$('dlg').classList.contains('on')){if($('dfs').innerHTML){$('dfs').innerHTML='';return}dyClose()}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#diary"]');if(!a)return;e.preventDefault();if(!$('dyv').classList.contains('on')){history.pushState(null,'','#diary');dyPush=true}dyOpen(null,a.dataset.dy)});
+$('dyv').addEventListener('click',e=>{
+ const q=n=>{const b=e.target.closest(`[data-${n}]`);return b&&b.dataset[n]};let v;
+ if(v=q('dv')){dyView=v;dyDraw();$('dyv').scrollTop=0;return}
+ if((v=q('dn'))!=null){if(v==='0')dyPick(dstr(new Date()));else{const d=dyView==='y'?new Date(dyY+ +v,dyM,1):new Date(dyY,dyM+ +v,1);const t=new Date();dyPick(d.getFullYear()===t.getFullYear()&&d.getMonth()===t.getMonth()?dstr(t):dstr(d))}if(!dyE)$('dfd').value=dyS;dyDraw();$('dyh').querySelector(`[data-dn="${v}"]`).focus();return}
+ if((v=q('dm'))!=null){dyPick(`${dyY}-${p2(+v+1)}-01`);dyView='m';if(!dyE)$('dfd').value=dyS;dyDraw();$('dyv').scrollTop=0;return}
+ if(v=q('dd')){dyPick(v);if(!dyE)$('dfd').value=v;dyMsg('');dyDraw();$('dyd').querySelector(`[data-dd="${v}"]`).focus({preventScroll:true});if(innerWidth<=960)$('dyn').scrollIntoView({block:'nearest',behavior:'smooth'});return}
+ if(v=q('dk')){dyF.k=v;dyForm();return}
+ if(v=q('ds')){dyF.s=dyF.s===+v?0:+v;dyForm();return}
+ if(v=q('df')){const x=byId(v);dyF.f=v;$('dft').value=x.n;$('dfs').innerHTML='';$('dfn').focus();return}
+ if(v=q('de')){const r=dyAll().find(r=>r.id===v);if(!r)return;dyPick(r.d);dyView='m';dyE=r.id;dyF={k:r.k,s:r.s,f:r.f};$('dfd').value=r.d;$('dft').value=r.t;$('dfm').value=r.w?r.w.toLocaleString('ko-KR'):'';$('dfn').value=r.n;dyMsg('');dyForm();dyDraw();$('dyf').scrollIntoView({block:'nearest'});$('dfn').focus();return}
+ if(v=q('dx')){if(!confirm('이 기록을 지울까요? 되돌릴 수 없습니다.'))return;if(!dySave(dyAll().filter(r=>r.id!==v)))return dyMsg('지우지 못했습니다. 브라우저 저장 설정을 확인해 주세요.',1);if(dyE===v)dyNew();dyDraw()}
+});
+$('dfc').onclick=()=>{dyNew();dyMsg('')};
+$('dft').addEventListener('input',()=>{dyF.f='';const w=$('dft').value.toLowerCase().split(/\s+/).filter(Boolean);$('dfs').innerHTML=w.length?D.filter(x=>{const t=(x.n+' '+W[x.w].n+' '+(x.c||'')).toLowerCase();return w.every(q=>t.includes(q))}).slice(0,8).map(x=>`<button type="button" data-df="${x.id}">${esc(x.n)}</button>`).join(''):''});
+$('dfm').addEventListener('input',()=>{const n=$('dfm').value.replace(/\D/g,'').slice(0,9);$('dfm').value=n?(+n).toLocaleString('ko-KR'):''});
+$('dyf').onsubmit=e=>{e.preventDefault();
+ const t=$('dft').value.trim(),n=$('dfn').value.trim(),rv=dyF.k==='rv';if(!t&&!n)return dyMsg('제목이나 내용을 적어 주세요.',1);
+ const r=dyOk({id:dyE||'',d:$('dfd').value,k:dyF.k,f:dyF.f,t,s:rv?dyF.s:0,w:rv?0:+$('dfm').value.replace(/\D/g,''),n,u:Date.now()});if(!r)return dyMsg('날짜를 확인해 주세요.',1);
+ const a=dyAll(),i=a.findIndex(q=>q.id===r.id);i<0?a.push(r):a[i]=r;
+ if(!dySave(a))return dyMsg('저장하지 못했습니다. 시크릿 창이거나 저장 공간이 막혀 있을 수 있습니다.',1);
+ dyPick(r.d);dyNew();dyMsg('저장했습니다.');dyDraw()};
+$('dyex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({site:'피규어리',v:1,diary:dyAll(),fav:LS.get('fa_fav')},null,1)],{type:'application/json'}));a.download=`figureary-diary-${dstr(new Date())}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+$('dyim').onclick=()=>$('dyif').click();
+$('dyif').onchange=async()=>{const f=$('dyif').files[0];$('dyif').value='';if(!f)return;let j;try{j=JSON.parse(await f.text())}catch(e){j=null}
+ if(!j||!Array.isArray(j.diary)){alert('피규어리 백업 파일이 아닙니다.');return}
+ /* 같은 기록은 더 나중에 고친 쪽을 남긴다 */
+ const m=new Map(dyAll().map(r=>[r.id,r]));let c=0;j.diary.map(dyOk).filter(Boolean).forEach(r=>{const o=m.get(r.id);if(!o||r.u>o.u){m.set(r.id,r);c++}});
+ if(!dySave([...m.values()])){alert('저장하지 못했습니다.');return}
+ if(Array.isArray(j.fav))LS.set('fa_fav',[...new Set([...LS.get('fa_fav'),...j.fav.filter(i=>byId(i))])]);
+ dyDraw();alert(`기록 ${c}개를 불러왔습니다.`)};
+addEventListener('storage',()=>{if($('dyv').classList.contains('on'))dyDraw()});
 const dk=$('dock'),dt=$('dock-t');
 const dockOpen=o=>{dk.classList.toggle('on',o);dt.setAttribute('aria-expanded',o);if(o)dock()};
 dt.onclick=()=>dockOpen(!dk.classList.contains('on'));$('dock-x').onclick=()=>dockOpen(false);
@@ -757,13 +918,18 @@ const lkAny=()=>LKF.some(f=>LKS[f[0]].size);
 const lkOk=(x,skip)=>!lkAny()||!!x.a&&LKF.every(([k,,,g])=>{const s=LKS[k];if(k===skip||!s.size)return true;const v=g(x);return LKA(k)?[...s].every(q=>v.includes(q)):v.some(q=>s.has(q))});
 const likeOf=x=>{if(!x.a)return[];const sh=(a,b)=>(a||[]).filter(v=>(b||[]).includes(v)).length,e=(p,q,n)=>p&&p===q?n:0,A=x.a;
  return LA.filter(y=>y.id!==x.id).map(y=>{const B=y.a;return[y,(sh(A.h,B.h)?3:0)+e(A.l,B.l,1)+e(A.m,B.m,1)+((A.s||[]).some(v=>v!=='생머리'&&(B.s||[]).includes(v))?2:0)+e(A.o,B.o,3)+(sh(A.c,B.c)?2:0)+Math.min(4,(sh(A.f,B.f)+sh(A.i,B.i))*2)+e(A.p,B.p,.5)+e(A.b,B.b,.5)+(x.t===y.t?1:0)]}).filter(r=>r[1]>=8).sort((a,b)=>b[1]-a[1]).slice(0,18).map(r=>r[0])};
+/* 자주 쓰는 칸만 먼저 보이고 나머지(LKX)는 접어 둔다. 접힌 칸에 고른 것이 있으면 펼친다 */
+const LKX=['b','p','f','i','o','c'];let lkAll=false;
 function look(){
+ {const o=lkAll||LKX.some(k=>LKS[k].size);$('lkp').classList.toggle('all',o);$('lkm').setAttribute('aria-expanded',o);$('lkm').hidden=!lkAll&&o;$('lkm').textContent=o?'자주 쓰는 칸만 보기':'체형·자세·신체 특징·소품·의상 더 보기'}
  const LA=D.filter(x=>x.a&&passF(x));
- $('lkp').innerHTML=LKF.map(([k,l,o,g])=>`<div class="lkf"><h3 id="lh-${k}">${l}</h3><div class="lko${k==='h'||k==='c'?' cl':''}" role="group" aria-labelledby="lh-${k}">${o.map(v=>{const on=LKS[k].has(v);
+ $('lkp').innerHTML=LKF.map(([k,l,o,g])=>`<div class="lkf${LKX.includes(k)?' x':''}"><h3 id="lh-${k}">${l}</h3><div class="lko${k==='h'||k==='c'?' cl':''}" role="group" aria-labelledby="lh-${k}">${o.map(v=>{const on=LKS[k].has(v);
   const n=LKA(k)&&!on?LA.filter(x=>lkOk(x)&&g(x).includes(v)).length:LA.filter(x=>lkOk(x,LKA(k)?null:k)&&g(x).includes(v)).length;
   return `<button data-lk="${k}" data-v="${esc(v)}" aria-pressed="${on}"${!n&&!on?' disabled':''}>${k==='h'||k==='c'?`<i style="--s:${SW[v]}"></i>`:IC(k,v)}<b>${esc(k==='t'?TN[v]:v)}</b><small>${n}</small></button>`}).join('')}</div></div>`).join('');
  const n=LKF.reduce((c,f)=>c+LKS[f[0]].size,0);$('lkx').disabled=!n;$('lkn').textContent=n?n+'개 선택':'이름을 몰라도 모습으로 찾기';$('lkn').className='smp '+(n?'n':'hint');
 }
+$('lkm').onclick=()=>{lkAll=!lkAll;look()};
+$('lkgo').onclick=()=>$('stab').scrollIntoView({behavior:'smooth'});
 $('lkx').onclick=()=>{LKF.forEach(f=>LKS[f[0]].clear());all()};
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-lk]');if(!b)return;const k=b.dataset.lk,v=b.dataset.v;
@@ -814,7 +980,7 @@ function grid(){
  f.sort(S[sort]);
  {const chip=(k,v,c)=>`<button data-chip="${k}" data-v="${esc(v)}" aria-pressed="${SEL[k].has(v)}">${esc(v)}<small>${c}</small></button>`;const cnt=k=>{const o={};pool().filter(x=>pass(x,k)&&TB[2](x)).forEach(x=>{const v=FS.find(f=>f[0]===k)[3](x);o[v]=(o[v]||0)+1});return Object.entries(o).sort((a,b)=>b[1]-a[1])};
   $('serb').innerHTML='<span class="cl">스케일</span>'+cnt('sl').map(([v,c])=>chip('sl',v,c)).join('')+'<span class="cl">제조사</span>'+cnt('mk').map(([v,c])=>chip('mk',v,c)).join('')+'<span class="cl">원작은 상세 검색에서</span>'}
- $('cnt').textContent=`검색 결과 ${f.length}개`;
+ $('cnt').textContent=`검색 결과 ${f.length}개`;$('lkgo').textContent=f.length?`결과 ${f.length}개 보기`:'맞는 상품이 없습니다';
  $('srt').innerHTML=SORTS.map(([v,t])=>`<button data-sort="${v}" aria-pressed="${sort===v}">${t}</button>`).join('');
  const chips=[];FS.forEach(([k,,opts])=>SEL[k].forEach(v=>chips.push([k,v,opts.find(o=>o[0]===v)[1]])));
  $('act').innerHTML=chips.map(([k,v,t])=>`<button data-rm="${k}" data-v="${esc(v)}">${esc(t)} ×</button>`).join('')+LKF.flatMap(([k])=>[...LKS[k]].map(v=>`<button data-lrm="${k}" data-v="${esc(v)}">${esc(LKN(k,v))} ×</button>`)).join('');
@@ -856,10 +1022,10 @@ function drawD(){
   buy:()=>`<h3 id="d-t">${esc(x.n)}</h3><div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b>'}</div>${shopsOf(x)}<p class="fine">판매처 링크는 대가를 받지 않는 일반 링크입니다. 재고와 가격은 판매처에서 확인하세요.</p>`,
   ph:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(x.n)}</h3><div class="phs">${g.map((u,i)=>`<img src="${esc(u)}" alt="${esc(x.n)} 사진 ${i+1}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div><p class="fine">사진 출처: 제조사 공식 페이지</p>`,
   sim:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(w.n)}</h3><div class="grid">${sim.map(pc).join('')}</div>`,
-  alike:()=>`<h3 id="d-t" style="margin-bottom:4px">${esc(x.n)}</h3><p class="fine" style="margin:0 0 10px">머리색·머리 모양·의상·특징이 많이 겹치는 순서입니다.</p><div class="grid">${alike.map(pc).join('')}</div>`};
+  alike:()=>`<h3 id="d-t" style="margin-bottom:4px">${esc(x.n)}</h3><p class="fine" style="margin:0 0 10px">머리색·헤어스타일·의상·특징이 많이 겹치는 순서입니다.</p><div class="grid">${alike.map(pc).join('')}</div>`};
  $('box').innerHTML=`<div class="pop-h">${stack.length?'<button class="ic" id="bk" aria-label="이전 상품">‹</button>':''}<div class="pop-t" role="tablist">${T.map(t=>`<button role="tab" data-pt="${t[0]}" aria-selected="${ptab===t[0]}">${t[1]}</button>`).join('')}</div><button class="ic" id="cl" aria-label="닫기">×</button></div>
  <div class="pop-b" id="pb">${B1[ptab]()}</div>
- <div class="pop-f"><button class="btn sec" id="fv" aria-pressed="${fav}">${fav?'★ 찜함':'☆ 찜하기'}</button><a class="btn pri" href="p/${x.id}.html">자세히 보기</a></div>`;
+ <div class="pop-f"><button class="btn sec" id="fv" aria-pressed="${fav}">${fav?'★ 찜함':'☆ 찜하기'}</button><button class="btn sec" id="dw">기록 쓰기</button><a class="btn pri" href="p/${x.id}.html">자세히 보기</a></div>`;
 }
 const hset=(id,rep)=>history[rep?'replaceState':'pushState']({p:id},'','#p-'+id);
 function showD(id){const x=D.find(d=>d.id===id);if(!x)return false;cur1=x;LS.set('fa_recent',[id,...LS.get('fa_recent').filter(i=>i!==id)].slice(0,20));$('dlg').classList.add('on');document.body.style.overflow='hidden';drawD();return true}
@@ -870,14 +1036,15 @@ function openD(id){
  hset(id,open);if(!open)pushed=true;$('box').focus({preventScroll:true});
  if(dk.classList.contains('on'))dock();
 }
-function hideD(){if(!$('dlg').classList.contains('on'))return;$('dlg').classList.remove('on');stack=[];cur1=null;if(!$('calv').classList.contains('on'))document.body.style.overflow='';if(back0&&back0.isConnected)back0.focus({preventScroll:true});if(dk.classList.contains('on'))dock()}
+function hideD(){if(!$('dlg').classList.contains('on'))return;$('dlg').classList.remove('on');stack=[];cur1=null;if(!$('calv').classList.contains('on')&&!$('dyv').classList.contains('on'))document.body.style.overflow='';if(back0&&back0.isConnected)back0.focus({preventScroll:true});if(dk.classList.contains('on'))dock()}
 function closeD(){if(pushed){pushed=false;history.back()}else{history.replaceState(null,'',location.pathname+location.search);}hideD()}
 function fromHash(){const m=location.hash.match(/^#p-([\w-]+)$/);if(m){if(!(cur1&&cur1.id===m[1])){stack=[];ptab='info';showD(m[1])}}else hideD()}
-addEventListener('popstate',()=>{pushed=false;fromHash()});
+addEventListener('popstate',()=>{pushed=false;fromHash();dyHash()});
 $('dlg').addEventListener('click',e=>{
  if(e.target.id==='dlg'||e.target.closest('#cl')){closeD();return}
  if(e.target.closest('#bk')){const id=stack.pop();ptab='info';showD(id);hset(id,true);return}
  const t=e.target.closest('[data-pt]');if(t){ptab=t.dataset.pt;drawD();$('box').querySelector('[aria-selected=true]').focus();return}
+ if(e.target.closest('#dw')){const id=cur1.id;history.replaceState(null,'','#diary');dyPush=dyPush||pushed;pushed=false;hideD();dyOpen(id);return}
  if(e.target.closest('#fv')){const v=LS.get('fa_fav'),i=cur1.id;LS.set('fa_fav',v.includes(i)?v.filter(k=>k!==i):[i,...v]);drawD();$('fv').focus();return}
  const full=u=>{const bx=$('box').querySelector('.bx-i');bx.querySelectorAll('.ph,.fcw,.nfw').forEach(n=>n.remove());const m=new Image();m.className='ph full';m.referrerPolicy='no-referrer';m.alt=cur1.n;m.src=u;bx.prepend(m);const v=$('vw');if(v){v.setAttribute('aria-pressed','true');v.textContent='얼굴 크게 보기'}};
  if(e.target.closest('#vw')){if($('vw').getAttribute('aria-pressed')==='true'){drawD();$('vw').focus()}else full(pick(cur1));return}
@@ -904,7 +1071,7 @@ $('q').addEventListener('input',all);
 {const u=/*MAIL_U*/'',h=/*MAIL_H*/'';if(u)$('ct').innerHTML=`<a href="mailto:${u}@${h}">${u}@${h}</a>`}
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('s-all').scrollIntoView()});
 all();
-fromHash();
+fromHash();dyHash();
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
