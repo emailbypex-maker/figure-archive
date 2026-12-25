@@ -29,11 +29,14 @@ section.w,#buy{scroll-margin-top:60px}section.w{margin-top:22px}section h2 small
 .cd .ci{position:relative}.cd .ci .fcw img{position:absolute;height:auto}
 .im .ph.full{object-fit:contain;object-position:center;z-index:1}
 .vw{position:absolute;right:12px;bottom:12px;z-index:2;border:0;border-radius:99px;min-height:40px;padding:0 16px;font:inherit;font-size:14px;font-weight:800;background:rgb(16 17 22/.78);color:#fff;cursor:pointer}
-.nfw{position:absolute;inset:0;overflow:hidden;z-index:0;background:var(--bg)}
-.nfw img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
-.nfw .nb{position:absolute;top:-6%;bottom:-6%;left:-6%;width:56%;overflow:hidden;filter:blur(6px)}
-.nfw .nb.r{left:auto;right:-6%}
-.nfw .nb img{width:1600%;object-fit:fill}
-.nfw .nb.r img{left:auto;right:0}
-.nfw .nf{object-fit:contain;object-position:center}
-.cd .ci .nfw .nf{object-fit:contain;object-position:center}.cd .ci .nfw .nb img{width:1600%;object-fit:fill}
+.nfw{position:absolute;inset:0;overflow:hidden;z-index:0;background:var(--bg);display:flex;align-items:center;justify-content:center}
+/* 남는 자리는 같은 사진을 거울처럼 뒤집어 원래 비율 그대로 이어 붙인다(늘리지 않는다). w=칸보다 가로로 긴 사진 */
+.nfw img,.cd .ci .nfw img{position:static;flex:none;display:block;height:100%;width:auto;min-height:0;max-width:none;border-radius:0;object-fit:contain}
+.nfw .nb{flex:none;order:0;height:100%;filter:blur(4px);transform:scale(-1.08,1.08);margin-right:-3%}
+.nfw .nb.r{order:2;margin:0 0 0 -3%}
+.nfw .nf,.cd .ci .nfw .nf{order:1;position:relative;z-index:1}
+.nfw.w{flex-direction:column}
+.nfw.w img,.cd .ci .nfw.w img{width:100%;height:auto}
+.nfw.w .nb{width:100%;height:auto;transform:scale(1.08,-1.08);margin:0 0 -3%}
+.nfw.w .nb.r{margin:-3% 0 0}
+.mi .nfw .nb{filter:blur(1.5px)}

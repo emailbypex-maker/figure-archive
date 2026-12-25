@@ -48,13 +48,17 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 /* 얼굴 기준 사진: 부모 칸에서 얼굴 둘레(상반신)만 크게 보여 준다. 좌표는 data/looks.json */
 .fcw{position:absolute;z-index:0}
 .fcw img{position:absolute;left:0;top:18%;width:100%;height:auto;min-height:100%;transform:translateY(-18%);object-fit:cover;object-position:50% 18%;max-width:none}
-.nfw{position:absolute;inset:0;overflow:hidden;z-index:0;background:var(--bg)}
-.nfw img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
-.nfw .nb{position:absolute;top:-6%;bottom:-6%;left:-6%;width:56%;overflow:hidden;filter:blur(6px)}
-.nfw .nb.r{left:auto;right:-6%}
-.nfw .nb img{width:1600%;object-fit:fill}
-.nfw .nb.r img{left:auto;right:0}
-.nfw .nf{object-fit:contain;object-position:center}
+.nfw{position:absolute;inset:0;overflow:hidden;z-index:0;background:var(--bg);display:flex;align-items:center;justify-content:center}
+/* 남는 자리는 같은 사진을 거울처럼 뒤집어 원래 비율 그대로 이어 붙인다(늘리지 않는다). w=칸보다 가로로 긴 사진 */
+.nfw img{position:static;flex:none;display:block;height:100%;width:auto;min-height:0;max-width:none;border-radius:0;object-fit:contain}
+.nfw .nb{flex:none;order:0;height:100%;filter:blur(4px);transform:scale(-1.08,1.08);margin-right:-3%}
+.nfw .nb.r{order:2;margin:0 0 0 -3%}
+.nfw .nf{order:1;position:relative;z-index:1}
+.nfw.w{flex-direction:column}
+.nfw.w img{width:100%;height:auto}
+.nfw.w .nb{width:100%;height:auto;transform:scale(1.08,-1.08);margin:0 0 -3%}
+.nfw.w .nb.r{margin:-3% 0 0}
+.mi .nfw .nb{filter:blur(1.5px)}
 .mi{position:relative;display:block;flex:none;width:44px;height:44px;border-radius:8px;overflow:hidden;background:var(--bg)}
 .mi .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 </style>
@@ -252,6 +256,8 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .lay{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
 #fbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 18px}
 #fbox .fg2{max-height:230px;overflow:auto}
+#fbox.fit{grid-auto-rows:minmax(0,1fr)}#fbox.fit .fg2{max-height:none}
+@media(max-width:480px){#fbox{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}}
 @media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}}
 .flt{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:4px 16px 10px;position:static}
 @media(max-width:900px){.flt{position:static}}
@@ -660,7 +666,7 @@ const pick=x=>x.g&&x.g.length&&!x.g.includes(x.img)&&!x.fp?x.g[0]:x.img;
 const fcx=(x,k=2.3,a=1)=>{
  if(!x.img)return'';
  /* 넨도로이드·figma와 베이스가 주인공인 상품(looks.json 의 v)은 전신: 사진 전체를 넣고, 남는 양옆은 사진 맨 가장자리의 배경만 늘려 잇는다 */
- if(x.t!=='scale'||x.vf){const s=esc(pick(x));return `<span class="nfw">${['nb','nb r'].map(c=>`<i class="${c}" aria-hidden="true"><img src="${s}" alt="" loading="lazy" referrerpolicy="no-referrer"></i>`).join('')}<img class="nf" src="${s}" alt="${esc(x.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`}
+ if(x.t!=='scale'||x.vf){const s=esc(pick(x));return `<span class="nfw">${['nb','nb r'].map(c=>`<i class="${c}" aria-hidden="true"><img src="${s}" alt="" loading="lazy" referrerpolicy="no-referrer"></i>`).join('')}<img class="nf" src="${s}" alt="${esc(x.n)}" onload="this.parentNode.classList.toggle('w',this.naturalWidth/this.naturalHeight>this.parentNode.clientWidth/this.parentNode.clientHeight)" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`}
  if(!x.fc)return ph(x);
  /* x.pf: 얼굴이 크게 찍힌 다른 공식 사진 [주소,가로,세로,얼굴 크기]. 크게 띄우는 칸(k>2.5)은 원본이 지나치게 늘어나지 않게 최소 .4 넓이 */
  const[fx,fy,s,z]=x.pf?x.pf.slice(1):x.fc,u=x.pf?x.pf[0]:pick(x),fp=x.pf?'':x.fp,h=Math.min(1/Math.max(a,1),z||Math.max(k>2.5?.4:.17,s*k)),w=h*a;
@@ -724,7 +730,7 @@ function calClose(){$('calv').classList.remove('on');document.body.style.overflo
 $('calx').onclick=calClose;
 document.addEventListener('click',e=>{if(e.target.closest('#more,.cal-l,#nav-cal')){e.preventDefault();calOpen()}});
 if(location.hash==='#cal')calOpen();
-addEventListener('hashchange',()=>{if(location.hash==='#cal')calOpen()});
+addEventListener('hashchange',()=>{if(location.hash==='#cal')calOpen();if(location.hash==='#s-look'){sOpen(true);$('s-look').scrollIntoView()}});
 
 
 /* 보관함: 접었다 펴는 옆 칸, 안에 창 여러 개 */
@@ -933,10 +939,15 @@ $('lkgo').onclick=()=>$('stab').scrollIntoView({behavior:'smooth'});
 $('lkx').onclick=()=>{LKF.forEach(f=>LKS[f[0]].clear());all()};
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-lk]');if(!b)return;const k=b.dataset.lk,v=b.dataset.v;
- if(b.closest('#dlg')){LKF.forEach(f=>LKS[f[0]].clear());FS.forEach(f=>SEL[f[0]].clear());$('q').value='';LKS[k].add(v);all();closeD();$('s-look').open=true;setTimeout(()=>$('s-look').scrollIntoView(),60);return}
+ if(b.closest('#dlg')){LKF.forEach(f=>LKS[f[0]].clear());FS.forEach(f=>SEL[f[0]].clear());$('q').value='';LKS[k].add(v);all();closeD();sOpen(true);setTimeout(()=>$('s-look').scrollIntoView(),60);return}
  LKS[k].has(v)?LKS[k].delete(v):LKS[k].add(v);all();[...$('lkp').querySelectorAll('[data-lk]')].find(n=>n.dataset.lk===k&&n.dataset.v===v)?.focus({preventScroll:true})});
-document.addEventListener('click',e=>{if(e.target.closest('a[href="#s-look"]'))$('s-look').open=true});
-if(location.hash==='#s-look')$('s-look').open=true;
+document.addEventListener('click',e=>{if(e.target.closest('a[href="#s-look"]'))sOpen(true)});
+if(location.hash==='#s-look'){sOpen(true);requestAnimationFrame(()=>$('s-look').scrollIntoView())}
+/* 상세 검색과 외형으로 찾기는 늘 같이 열고 닫는다. 나란히 놓이면 상세 검색을 외형 칸 바닥까지 늘린다 */
+function sOpen(o){$('flt').open=$('s-look').open=o;sFit()}
+function sFit(){const a=$('flt'),b=$('s-look'),f=$('fbox');f.style.height='';f.classList.remove('fit');if(!a.open||!b.open||Math.abs(a.getBoundingClientRect().top-b.getBoundingClientRect().top)>2)return;const d=b.offsetHeight-a.offsetHeight;if(d>0){f.style.height=f.offsetHeight+d+'px';f.classList.add('fit')}}
+document.querySelectorAll('.srch2 summary').forEach(s=>s.addEventListener('click',e=>{e.preventDefault();const o=!s.parentNode.open;sOpen(o);const w=s.closest('.srch2');if(!o&&w.getBoundingClientRect().top<0)$('s-all').scrollIntoView()}));
+new ResizeObserver(()=>requestAnimationFrame(sFit)).observe($('s-look'));
 
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>grid(),200)});
 /* 상세 검색 */

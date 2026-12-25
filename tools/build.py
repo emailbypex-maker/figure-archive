@@ -162,7 +162,7 @@ def face(x,k=2.3,alt='',lazy=True):
     """얼굴 둘레(상반신)만 보이는 정사각 사진 틀. templates/index.html 의 fcx 와 같은 계산"""
     at=f'src="{e(mainpic(x))}" alt="{e(alt)}" referrerpolicy="no-referrer"'+(' loading="lazy"' if lazy else '')
     if x['t']!='scale' or x.get('vf'):   # 넨도로이드·figma는 전신
-        return f'<span class="nfw">'+''.join(f'<i class="{c}" aria-hidden="true"><img src="{e(mainpic(x))}" alt="" referrerpolicy="no-referrer"></i>' for c in ('nb','nb r'))+f'<img class="nf" {at}></span>'
+        return f'<span class="nfw">'+''.join(f'<i class="{c}" aria-hidden="true"><img src="{e(mainpic(x))}" alt="" referrerpolicy="no-referrer"></i>' for c in ('nb','nb r'))+f"""<img class="nf" {at} onload="this.parentNode.classList.toggle('w',this.naturalWidth/this.naturalHeight>this.parentNode.clientWidth/this.parentNode.clientHeight)"></span>"""
     if 'fc' not in x: return f'<img class="ph" {at}>'
     pf=x.get('pf'); fx,fy,s,*z=pf[1:] if pf else x['fc']; h=min(1,z[0] if z else max(.4 if k>2.5 else .17,s*k))
     if pf: at=at.replace(e(mainpic(x)),e(pf[0]))
