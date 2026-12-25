@@ -55,13 +55,13 @@
    "price": 3900,
    "height": "약 100mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148099/94d6a73088baccfcf632f5eb01740511.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148099/94d6a73088baccfcf632f5eb01740511.jpg"
    ],
-   "fetched": "2026-12-22T15:24:32.451502+00:00"
+   "fetched": "2026-12-25T03:14:56.426622+00:00"
   },
   "1148091": {
    "ok": false,
@@ -90,14 +90,14 @@
    "price": 4400,
    "height": "약 100mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/HXCVRTQidpeb3f6zqtmKnLasY0kN4gEj.jpg"
    ],
-   "fetched": "2026-12-22T15:24:38.878031+00:00"
+   "fetched": "2026-12-25T03:15:02.294880+00:00"
   },
   "1148076": {
    "ok": true,
@@ -112,13 +112,13 @@
    "price": 3900,
    "height": "약 60mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148076/hLvHPur9R5ZdeaF8YBiXT2gz3Q7Jwjmf.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148076/hLvHPur9R5ZdeaF8YBiXT2gz3Q7Jwjmf.jpg"
    ],
-   "fetched": "2026-12-22T15:24:45.183725+00:00"
+   "fetched": "2026-12-25T03:15:08.155430+00:00"
   },
   "1148072": {
    "ok": true,
@@ -133,13 +133,13 @@
    "price": 3900,
    "height": "약 60mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148072/rg495GwVp3dbmFa7ZSnuWYUsKhv0LAxe.jpg",
    "images": [
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148072/rg495GwVp3dbmFa7ZSnuWYUsKhv0LAxe.jpg"
    ],
-   "fetched": "2026-12-22T15:24:51.319843+00:00"
+   "fetched": "2026-12-25T03:15:13.932486+00:00"
   },
   "1148029": {
    "ok": false,
@@ -168,7 +168,7 @@
    "price": 15500,
    "height": "약 145mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/WvDi70L1qSNRXcVHwrjtYBefUKgFAMxu.jpg",
    "images": [
@@ -182,7 +182,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/ESLauYUTjM476pqb50iXDmdrAH2egWkf.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148021/9RbHwqpkaEv1LeyC0zFgYdjU6Pf5MZch.jpg"
    ],
-   "fetched": "2026-12-22T15:24:57.553146+00:00"
+   "fetched": "2026-12-25T03:15:20.079050+00:00"
   },
   "1147913": {
    "ok": false,
@@ -359,7 +359,7 @@
    "price": 12000,
    "height": "약 140mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-20",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/533eb80acdf2ec497bd0c65923a73106.jpg",
    "images": [
@@ -376,7 +376,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/8ebd01382fb3fcf180e7b4b5c1678836.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147104/19056d5e570f94ca0c17967db1b6aa6e.jpg"
    ],
-   "fetched": "2026-12-22T15:25:09.667148+00:00"
+   "fetched": "2026-12-25T03:15:25.926020+00:00"
   },
   "1147028": {
    "ok": false,
@@ -398,7 +398,7 @@
    "price": 26800,
    "height": "약 250mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-27",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/QydeE4ixg3DbcXWFULztnZPk1ufwpNrV.jpg",
    "images": [
@@ -415,7 +415,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/hcNW3ZwLfedsngpDPG4iHFVCk1UK7tB0.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/fRuBVt653KxwkprMcAZ2WzYjgSGbmnEP.jpg"
    ],
-   "fetched": "2026-12-22T15:25:15.944912+00:00"
+   "fetched": "2026-12-25T03:15:31.928148+00:00"
   },
   "1146921": {
    "ok": true,
@@ -479,7 +479,7 @@
    "price": 23400,
    "height": "약 100mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-06",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4NSrJBAyxqtY9wasQPh0LCjcmznUdHD1.jpg",
    "images": [
@@ -496,7 +496,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/4up1y6kavei7BJQztsNUgjW2Z5TxqwdE.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/ugX3iCAc8WNqYr5jxFntMDJyvbLpRmsP.jpg"
    ],
-   "fetched": "2026-12-22T15:25:29.063827+00:00"
+   "fetched": "2026-12-25T03:15:37.580132+00:00"
   },
   "1146531": {
    "ok": true,
@@ -511,7 +511,7 @@
    "price": 12800,
    "height": "약 155mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-02-17",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/grQRAyBHCFjiP0U1Y64cJhdsE83KVfvu.jpg",
    "images": [
@@ -528,7 +528,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/TrK5yqfvnYJ9s4uwX6kdECZ2DhgHiA0x.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/CAP6DYkjaKV4XJybdZQzBWnE3Ths9wFv.jpg"
    ],
-   "fetched": "2026-12-22T15:25:35.324464+00:00"
+   "fetched": "2026-12-25T03:15:43.645401+00:00"
   },
   "1146208": {
    "ok": true,
@@ -543,7 +543,7 @@
    "price": 6800,
    "height": "약 100mm",
    "releases": [],
-   "rel_checked": "2026-12-22",
+   "rel_checked": "2026-12-25",
    "deadline": "2027-01-13",
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/6putR97CTgacGmKfk24ivLBQ8w1rJUZA.jpg",
    "images": [
@@ -553,7 +553,7 @@
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/mcpMb9Fi2LzED0JNRA8agne1CPBjQ5Yq.jpg",
     "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/aNFdJmjYKpg12vzyBL7rhTeDuMWw0ZcG.jpg"
    ],
-   "fetched": "2026-12-22T15:25:41.554237+00:00"
+   "fetched": "2026-12-25T03:15:49.947011+00:00"
   },
   "1146033": {
    "ok": false,
@@ -1387,14 +1387,14 @@
    "why": "out-of-scope",
    "name": "Standard Preorder [Nendoroid Hatsune Miku: Magical Mirai 2024 Ver.]",
    "cat": "nendoroid series",
-   "fetched": "2026-12-24T04:06:19.561919+00:00"
+   "fetched": "2026-12-25T03:12:02.405812+00:00"
   },
   "60342": {
    "ok": false,
    "why": "out-of-scope",
    "name": "Rerelease [figma Yuuka Hayase]",
    "cat": "max factory",
-   "fetched": "2026-12-24T04:06:26.287688+00:00"
+   "fetched": "2026-12-25T03:12:08.989444+00:00"
   },
   "45694": {
    "ok": true,
@@ -19384,6 +19384,382 @@
    "name": "Nendoroid Plus: Ryunosuke Akutagawa Rubber Mascot",
    "maker": "ORANGE ROUGE",
    "fetched": "2026-12-24T04:10:20.716995+00:00"
+  },
+  "1148404": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1148404",
+   "name": "Azusa Honami 1/7 Scale Figure",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Specialite",
+   "maker": "Claynel",
+   "sculptor": "Morikura",
+   "paint": "Inaba (Claynel)",
+   "price": 29700,
+   "height": "약 259mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-17",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/3WDJATuvbsw1EY4kLPaStU96dhKQy75q.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/3WDJATuvbsw1EY4kLPaStU96dhKQy75q.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/YZ76Vjtf59Wzg0epcBUaDiXTNbmGJHFh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/ZAB65FendGNXL8btJkrTQWRpUjxP3091.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/HsK7jQcivAMbCJRYVDg6mqha0LU9WXfp.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/pSdXWb05CB3uH8KVE1hnmNigc2vGtDwq.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/t8MpCTgnAbLUqDZkmG3vdPayfrx5z1SN.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/Ve2K0cjM8BxynAi6qdPfJ4LQvCsrGba1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/t1FmbK2MSjhfALD9Uq4w8uyTvgBnQP3G.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/wi0b3QySkHrfuCctNE6YZ7xTLMWhAUVj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/L5Rc6DSXP9aTbGzmpE7JdUfwBHMn2Vir.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/EF3LP7dXHBAhubreUGsC9Q5ynZ0KTjVt.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148404/SQiTN7HZBcy0nKjfWxX5LpzgUkmbw4R9.jpg"
+   ],
+   "fetched": "2026-12-25T03:12:15.081222+00:00"
+  },
+  "1148485": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1148485",
+   "name": "Nendoroid Maomao: Garden Party Ver. [Basic]",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "The Apothecary Diaries",
+   "maker": "Good Smile Company",
+   "sculptor": "Dogu",
+   "paint": "",
+   "price": 3900,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148485/c994c4b7030983c17b4ae7069e264cd7.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148485/c994c4b7030983c17b4ae7069e264cd7.jpg"
+   ],
+   "fetched": "2026-12-25T03:12:20.725550+00:00"
+  },
+  "1148470": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Medic Grace",
+   "cat": "action figure",
+   "fetched": "2026-12-25T03:12:26.627958+00:00"
+  },
+  "1148450": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "ANNULUS MECHA CHRONICLE Strike Dog",
+   "maker": "annulus",
+   "fetched": "2026-12-25T03:12:32.365461+00:00"
+  },
+  "1148424": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Dorothy",
+   "cat": "other figures",
+   "fetched": "2026-12-25T03:12:38.260289+00:00"
+  },
+  "1148423": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Cinderella",
+   "cat": "other figures",
+   "fetched": "2026-12-25T03:12:44.151180+00:00"
+  },
+  "1148422": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Good Smile Rapi: Red Hood",
+   "cat": "other figures",
+   "fetched": "2026-12-25T03:12:49.622434+00:00"
+  },
+  "1148408": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "[Box] Huggy Secret Good Smile Delicious in Dungeon",
+   "cat": "collectible/trading/capsule toy",
+   "fetched": "2026-12-25T03:12:55.392347+00:00"
+  },
+  "1148407": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "Huggy Secret Good Smile Delicious in Dungeon",
+   "cat": "collectible/trading/capsule toy",
+   "fetched": "2026-12-25T03:13:01.250789+00:00"
+  },
+  "1148152": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "[New Year] Osamu Dazai",
+   "maker": "MEIFA (Solarain)",
+   "fetched": "2026-12-25T03:13:07.205334+00:00"
+  },
+  "1148093": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1148093",
+   "name": "Win Variation",
+   "type": "scale",
+   "line": "1/7 scale",
+   "series": "Umamusume: Pretty Derby",
+   "maker": "Phat! Company",
+   "sculptor": "Teruyuki",
+   "paint": "Imomu",
+   "price": 28800,
+   "height": "약 270mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-03-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/nkxZhPcaWJNpX21yRA63GTbweD97YLjz.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/nkxZhPcaWJNpX21yRA63GTbweD97YLjz.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/wL2kZQnSbviEF3cCXz4JHaNjpYgePr1h.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/FPe7i6DXZujaT9E3bSnRtdsBKH1f2kJ0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/cBbHL1CXFtZkwTYuG9AJ7x5iWVEnRs0h.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/t6iVKUq4zmcB2EJRwYPFpvMLk5syD7GW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/0fNQVyuvmrFMDYWZ89XxPnCKqHteRJkG.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/t3DkqZeXEfVxQsGi1458n9bwCgcpmKLJ.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/7km6JdF0LzNhg5HUAusrpfWQ3YqCy29a.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/cEf6krNB8xHaj0UVesyuq5CWLg9p7RY1.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/sx4UFwEfT9KWVYLzdRu3qQv6iyb1jXA0.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/RuUg75adJH2e3NrbAmwPWvDZKqMLnzET.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148093/jX8KW3JFLa1D9iMUPVZArf4SzskctvT7.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:12.996526+00:00"
+  },
+  "1146928": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1146928",
+   "name": "Nendoroid Plus: Asuka Shikinami Langley Rubber Charm",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Rebuild of Evangelion",
+   "maker": "Good Smile Company",
+   "sculptor": "Nendoron",
+   "paint": "",
+   "price": 1650,
+   "height": "약 80mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146928/TsvuR0xgy4DNHJ5S6bBwaKPAke1dzCfW.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146928/TsvuR0xgy4DNHJ5S6bBwaKPAke1dzCfW.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146928/cy3JWm28krEhA1LsNXwpqnb4RGFCudYe.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146928/kU1bTYXGDvq7WESBQ0JHsRrFg2iMwLnA.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146928/SHvi8f2nALaqxJVGQXuUgTNph1FrC97s.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:18.634825+00:00"
+  },
+  "1146927": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1146927",
+   "name": "Nendoroid Plus: Rei Ayanami Rubber Charm",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Rebuild of Evangelion",
+   "maker": "Good Smile Company",
+   "sculptor": "Nendoron",
+   "paint": "",
+   "price": 1650,
+   "height": "약 80mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146927/3JLqG4rhQ75SYdteBfADCb1UkMyKp2aP.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146927/3JLqG4rhQ75SYdteBfADCb1UkMyKp2aP.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146927/1aJivmnr79zwb3UeXBgYd5TxjQ0PHfhy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146927/3UWx8yuZfw9seG7Vb52nYaqPMrSmkjXh.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146927/iasRVrjMUxAvdhQJHCYqGDe1Bytm3FET.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:24.419714+00:00"
+  },
+  "1146926": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1146926",
+   "name": "Nendoroid Plus: Hatsune Miku Rubber Charm",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Character Vocal Series 01: Hatsune Miku",
+   "maker": "Good Smile Company",
+   "sculptor": "SELECT D, Nendoron",
+   "paint": "",
+   "price": 1650,
+   "height": "약 80mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146926/tVUJgPhyCSRuZ2QABKXa9401EjGekfnr.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146926/tVUJgPhyCSRuZ2QABKXa9401EjGekfnr.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146926/5WQ0HYFDsKNeCPaxzZMtm43RGghnJbdE.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146926/uUDRBcz2g9TLVa0ywPXWdvSjC5GbKenf.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146926/0yzf51nsbPM4w3kvhRLYAGS6mQEe8Kuc.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:30.402459+00:00"
+  },
+  "1145722": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145722",
+   "name": "Nendoroid Maomao: Season 3 Standard Outfit Ver.",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "The Apothecary Diaries",
+   "maker": "Good Smile Company",
+   "sculptor": "Hayato Kojima",
+   "paint": "",
+   "price": 6500,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145722/wNWMKUtXpig8QLuDs6jGCVf1xHYEmnJS.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145722/wNWMKUtXpig8QLuDs6jGCVf1xHYEmnJS.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145722/bFkRwGd7gcixUEmL4jMQarPHp6BS53nD.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145722/yRQN3BdCtx9es5z1c4wTPZ7HSMavqEuk.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145722/SU7dBLwfRqAFxZn6CGQh0VprTbHe8NtD.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145722/20KSVA8cdXmsRxQGMgrTENW1HUPkfYn5.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:36.089241+00:00"
+  },
+  "1145331": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145331",
+   "name": "Nendoroid Rei",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Chaos Zero Nightmare",
+   "maker": "Good Smile Company",
+   "sculptor": "Shuhei Yoshida",
+   "paint": "",
+   "price": 8500,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145331/nVqd062QjEiKL7hZGAYzvPtJaSresHwU.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145331/nVqd062QjEiKL7hZGAYzvPtJaSresHwU.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145331/0jG1tUVChvKLEB9FeHi2fZb3sJNTWr7Y.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145331/t3r4MPcG6kwE9afgJui1Q2m0s8vHLVYy.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145331/rQhHcEbD51uA7FNxCWUkipfGnLgJV3Zj.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145331/pe3qj8SgTB70ncVWdh61QMJZrbf2ENXF.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:41.953613+00:00"
+  },
+  "1145326": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1145326",
+   "name": "Nendoroid Tanya Degurechaff: Battle Outfit Ver.",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "The Saga of Tanya the Evil 2nd Season",
+   "maker": "Good Smile Company",
+   "sculptor": "Shichibee (Matsuda Model), Takeuchi Kenkyusei",
+   "paint": "",
+   "price": 7200,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145326/yuJbRcBQMPNtf49HqKW0jnGVgSUaze7D.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145326/yuJbRcBQMPNtf49HqKW0jnGVgSUaze7D.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145326/BLyFib75djtvENszYm24WH8nk3pTD9Ua.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145326/weFCXEcGHU5qKLJya2isu30jbPSR4VT7.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145326/wTchjJRVy1KLQN7Y8BUPZdibCHzMWuvn.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145326/4RqU5k7wSCZ9QhavHenmET1s6NcdVxMK.jpg"
+   ],
+   "fetched": "2026-12-25T03:13:47.952513+00:00"
+  },
+  "1144963": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "POP UP PARADE Swacchao! Satone L Size",
+   "cat": "pop up parade",
+   "fetched": "2026-12-25T03:13:53.612807+00:00"
+  },
+  "1144958": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "POP UP PARADE SP Kirby & Dragoon",
+   "cat": "pop up parade",
+   "fetched": "2026-12-25T03:13:58.872304+00:00"
+  },
+  "1144802": {
+   "ok": true,
+   "url": "https://www.goodsmile.com/en/product/1144802",
+   "name": "Nendoroid Haru Urara",
+   "type": "nendo",
+   "line": "Nendoroid",
+   "series": "Umamusume: Pretty Derby",
+   "maker": "Good Smile Company",
+   "sculptor": "Hayato Kojima",
+   "paint": "",
+   "price": 7300,
+   "height": "약 100mm",
+   "releases": [],
+   "rel_checked": "2026-12-25",
+   "deadline": "2027-02-03",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144802/wDF6GibhV8tKH4ncuerLEakWd9qZNY37.jpg",
+   "images": [
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144802/wDF6GibhV8tKH4ncuerLEakWd9qZNY37.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144802/P9rtVT8dzXK5F4visjaBZ3JfmhA2Cx6R.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144802/EX4MPHxDeQTSbGyNipjYnFBdRkZLsm7A.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144802/QfSNxktmV0Z2u4rGPLRF7d6KDWAXsyz5.jpg",
+    "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144802/deDFhnG70T4SjHZ3yb5iYkPrVfR1N9z2.jpg"
+   ],
+   "fetched": "2026-12-25T03:14:04.884759+00:00"
+  },
+  "1142295": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "POP UP PARADE Tomoe L Size",
+   "cat": "pop up parade",
+   "fetched": "2026-12-25T03:14:10.832138+00:00"
+  },
+  "1142255": {
+   "ok": false,
+   "why": "out-of-scope",
+   "name": "PLAMAX Naked Angel 1/20 Waka Misono",
+   "cat": "max factory",
+   "fetched": "2026-12-25T03:14:16.779709+00:00"
+  },
+  "1140896": {
+   "ok": false,
+   "why": "excluded",
+   "name": "New Jersey: Anniversary Swimsuits Ver.",
+   "maker": "FREEing",
+   "fetched": "2026-12-25T03:14:27.173578+00:00"
+  },
+  "1140677": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Shinano: Anniversary Swimsuits Ver.",
+   "maker": "FREEing",
+   "fetched": "2026-12-25T03:14:33.177035+00:00"
+  },
+  "1140374": {
+   "ok": false,
+   "why": "maker-out-of-scope",
+   "name": "Atago (School Traumerei)",
+   "maker": "WAVE",
+   "fetched": "2026-12-25T03:14:38.687389+00:00"
+  },
+  "1140245": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Joffre: Blessings' First Flight",
+   "maker": "FREEing",
+   "fetched": "2026-12-25T03:14:44.423599+00:00"
+  },
+  "1140108": {
+   "ok": false,
+   "why": "excluded",
+   "name": "Strasbourg: Faerie of the Race Circuit",
+   "maker": "FREEing",
+   "fetched": "2026-12-25T03:14:50.283417+00:00"
   }
  },
  "runs": [
@@ -19469,16 +19845,22 @@
    "fetched": 39,
    "frontier": 307,
    "ok": 435
+  },
+  {
+   "at": "2026-12-25T03:15:53.947423+00:00",
+   "known": 565,
+   "fetched": 39,
+   "frontier": 310,
+   "ok": 445
   }
  ],
  "frontier": [
-  "1142255",
+  "1144140",
+  "1144139",
+  "1144138",
+  "1144088",
   "1141343",
-  "1140896",
-  "1140677",
-  "1140374",
-  "1140245",
-  "1140108",
+  "1138404",
   "1138393",
   "1138392",
   "1138323",
@@ -19516,6 +19898,7 @@
   "1137058",
   "1137004",
   "1136861",
+  "1136860",
   "1136857",
   "1136773",
   "1136731",
@@ -19541,6 +19924,7 @@
   "61784",
   "61698",
   "61465",
+  "60829",
   "60805",
   "60743",
   "60673",
@@ -19595,6 +19979,7 @@
   "55558",
   "55347",
   "55124",
+  "54735",
   "54641",
   "54590",
   "54589",
@@ -19714,6 +20099,7 @@
   "10410",
   "10409",
   "10408",
+  "10337",
   "10254",
   "10215",
   "10193",
