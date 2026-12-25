@@ -241,7 +241,7 @@ for x in D:
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(x['n'])}"><meta property="og:description" content="{e(desc)}">{f'<meta property="og:image" content="{e(x["img"])}">' if x.get('img') else ''}
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#14161e"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg"><link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#07080b"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg"><link rel="apple-touch-icon" href="../assets/icon-180.png">
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a></div></header>

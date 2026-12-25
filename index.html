@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://emailbypex-maker.github.io/figure-archive/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>피규어리</title>
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#14161e">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#07080b">
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta property="og:image" content="https://emailbypex-maker.github.io/figure-archive/assets/og.png">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#14161e;--sf:#1d202b;--sf2:#282c39;--card:#1d202b;--ink:#f1f2f6;--mut:#a9afbf;--line:#323746;--pri:#ffb657;--onp:#221503;--acc:#ffb657;--night:#0d0f15;--near:#ff8a6b;--ok:#5fcf9a;--later:#9aa8ff}
+:root{color-scheme:dark;--bg:#07080b;--sf:#0f1116;--sf2:#1b1e27;--card:#0f1116;--ink:#f1f2f6;--mut:#a9afbf;--line:#252934;--pri:#ffb657;--onp:#221503;--acc:#ffb657;--night:#030406;--near:#ff8a6b;--ok:#5fcf9a;--later:#9aa8ff}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Gothic A1",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{line-height:1.15;margin:0;font-weight:800}
@@ -33,7 +33,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 
 /* 카드 v2: 틀 통일 */
 .pc{background:var(--card,#fff);border:1px solid var(--line);border-radius:12px;padding:6px 6px 8px;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative;grid-template-rows:auto 1.2em 2.6em 1.3em 1.35em 1.25em}
-.pc:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(0 0 0/.35);border-color:#4d5468}
+.pc:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(0 0 0/.35);border-color:#434959}
 .pc::before{content:"";position:absolute;left:10px;right:10px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--stc,transparent)}
 .pc.s-open{--stc:var(--pri)}.pc.s-near{--stc:var(--near)}.pc.s-avail{--stc:var(--ok)}.pc.s-later{--stc:var(--later)}.pc.s-past{--stc:#7d8496}
 .pc .th{border-radius:8px;border:0;background-clip:padding-box}
@@ -328,15 +328,15 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 
 
 <style>
-.show{margin-top:26px;background:radial-gradient(70% 120% at 50% 0%,#2a2c3a,var(--night) 70%);color:var(--ink);padding:28px 0 30px}
+.show{margin-top:26px;background:radial-gradient(70% 120% at 50% 0%,#171922,var(--night) 70%);color:var(--ink);padding:28px 0 30px}
 .show h2{font-size:clamp(26px,4vw,40px)}
 .show p.l{margin:6px 0 14px;color:var(--mut);max-width:620px}
 .stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 @media(max-width:700px){.stage{grid-template-columns:minmax(0,1fr)}}
-.pd{all:unset;cursor:pointer;position:relative;border-radius:16px;display:grid;grid-template-rows:auto auto;align-content:start;overflow:hidden;background:linear-gradient(180deg,#20232f,#0d0f15)}
+.pd{all:unset;cursor:pointer;position:relative;border-radius:16px;display:grid;grid-template-rows:auto auto;align-content:start;overflow:hidden;background:linear-gradient(180deg,#12141b,#030406)}
 .pd::before{content:"";position:absolute;top:-20%;left:15%;right:15%;height:80%;background:radial-gradient(50% 60% at 50% 0%,rgb(255 245 210/.32),transparent 70%)}
 .pd .fg{position:relative;padding:18px 18px 0;display:flex;align-items:center;justify-content:center}
-.pd .fr{position:relative;width:100%;aspect-ratio:5/4;border-radius:12px;overflow:hidden;background:#23252e}
+.pd .fr{position:relative;width:100%;aspect-ratio:5/4;border-radius:12px;overflow:hidden;background:#12141b}
 .pd .fg svg{height:260px;width:auto;filter:drop-shadow(0 0 22px rgb(255 240 200/.25))}
 .pd .cap{padding:14px 16px 16px;display:grid;gap:2px}
 .pd .cap b{font-size:16px}
@@ -603,7 +603,7 @@ const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b
 /* 배너 슬라이드 */
 const wmk=f=>(f.o||'').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
 const SL=[...ups().filter(x=>x.img).slice(0,3),...B.filter(x=>x.img&&x.t==='scale'&&!isUp(x)).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0]))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
-$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,color-mix(in oklab,${w.c} 42%,#0d0f15),color-mix(in oklab,${w.c} 62%,#14161e) 60%,color-mix(in oklab,${w.c} 78%,#14161e))"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?`<div class="fr">${fcx(f,2.6)}</div>`:art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?won(f):'가격 미정'}</span></div></button>`}).join('');
+$('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,color-mix(in oklab,${w.c} 42%,#030406),color-mix(in oklab,${w.c} 62%,#07080b) 60%,color-mix(in oklab,${w.c} 78%,#07080b))"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?`<div class="fr">${fcx(f,2.6)}</div>`:art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?won(f):'가격 미정'}</span></div></button>`}).join('');
 $('cc').innerHTML='<span class="num" id="num"></span>'+SL.map((_,i)=>`<button class="dot" data-s="${i}" aria-label="${i+1}번째 배너"><i></i></button>`).join('')+'<span class="arr"><button id="pv" aria-label="이전 배너">‹</button><button id="nx" aria-label="다음 배너">›</button></span>';
 const sl=$('slides');let si=0;
 const go=i=>{si=(i+SL.length)%SL.length;sl.scrollTo({left:si*sl.clientWidth,behavior:'smooth'})};
