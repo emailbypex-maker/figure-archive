@@ -51,7 +51,7 @@ for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     _p=re.search(r'/product/(\d+)',x.get('u',''))
     if _p and MOF.get(_p[1]): x['r']=rel_of(_p[1],x.get('r'),x.get('o',''))
     if it:
-        for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline')):
+        for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline'),('y','price')):
             if not x.get(f) and it.get(g): x[f]=it[g]
 try: SHIP=json.load(open(P('data','ship.json')))['items']   # 공식 출하 일정표의 날짜
 except Exception: SHIP={}
@@ -129,6 +129,7 @@ for x in D:
             y0,m0=int(v['t'][:4]),int(v['t'][5:7]); g=int(m2[1])-m0
             am.append((f"{y0+(1 if g<-6 else -1 if g>6 else 0)}-{int(m2[1]):02d}",n))
         elif re.search('입고완료',v['n']): x.setdefault('ar',f'입고 완료 ({n} 표기)')
+    if x['r']: am=[a for a in am if a[0]>=x['r'][-1][0]]   # 제조사 발매보다 이른 입고월은 연기 전이나 지난 물량의 표기이므로 쓰지 않는다
     if am: x['am']=list(min(am)); x['ar']=f"{x['am'][0][:4]}년 {int(x['am'][0][5:])}월 ({x['am'][1]} 표기)"
     pn=re.search(r'/product/(\d+)',x.get('u',''))
     if pn and SHIP.get(pn[1]): x['sd']=SHIP[pn[1]]
@@ -376,6 +377,8 @@ shell('m/index.html','월별 피규어 발매 일정',f'{fmk(MS[0])}부터 {fmk(
 extra=['w/index.html','m/index.html']+extra
 urls=[cfg['base']+'/',cfg['base']+'/about.html']+[f"{cfg['base']}/{u}" for u in extra]+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
+nf=open(P('templates','404.html')).read().replace('{BASE}',cfg['base']).replace('{LOGO}',LOGO)
+open(P('404.html'),'w').write(nf)
 open(P('robots.txt'),'w').write(f"User-agent: *\nAllow: /\nSitemap: {cfg['base']}/sitemap.xml\n")
 pv=open(P('templates','privacy.html')).read().replace('{LOGO}',LOGO).replace('{MAIL}',f"{cfg['contact_user']}@{cfg['contact_host']}")
 open(P('privacy.html'),'w').write(pv)
