@@ -1,0 +1,20 @@
+name: 판매처 짝짓기 진단
+on:
+  push:
+    branches: [shop-match]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/shops.py
+        env:
+          SHOP_MAX_Q: '70'
+          SHOP_DELAY: '10'
+      - run: python -c "import json;print('RESULT '+json.dumps(json.load(open('data/shoplinks.json')),ensure_ascii=False))"

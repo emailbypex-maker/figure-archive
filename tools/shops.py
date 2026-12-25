@@ -9,7 +9,7 @@
 - 상품 페이지 본문, 이미지, 가격은 저장하지 않는다. 주소와 판매처 상품명만 저장한다.
 - 후보가 0개이거나 2개 이상이면 연결하지 않는다 (검색 결과 링크 유지).
 """
-import json, os, re, sys, time, html, datetime, urllib.request, urllib.parse, urllib.robotparser
+import json, os, re, sys, threading, time, html, datetime, urllib.request, urllib.parse, urllib.robotparser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kq import kq, query, P
 
@@ -45,6 +45,7 @@ def robots(base):
         log('  robots.txt 읽기 실패 → 건너뜀:', base, ex)
         return None
     rp.parse(txt.splitlines())
+    log('  robots.txt', base, 'Crawl-delay', rp.crawl_delay(UA))
     return rp
 
 
@@ -115,7 +116,36 @@ def version_ok(x, n):
     return not w or any(k in n for k in w)
 
 
-def match(x, cands):
+def reject(x, name, n, basic, ratio, my_num):
+    """이름은 들어맞지만 다른 상품으로 보는 이유. 없으면 None"""
+    if any(w in name for w in SKIP_WORDS):
+        return '제외 낱말'
+    if x['t'] == 'nendo':
+        if '넨도로이드' not in name and 'nendoroid' not in n:
+            return '넨도로이드 아님'
+        if basic != ('베이직' in name or 'basic' in n):
+            return '베이직 여부'
+    elif x['t'] == 'figma':
+        if '피그마' not in name and 'figma' not in n:
+            return 'figma 아님'
+    else:
+        if any(w in n for w in ('넨도로이드', 'figma', '피그마', '팝업퍼레이드', 'popupparade', '경품')):
+            return '스케일 아님'
+        r2 = re.search(r'1/\d+', name)
+        if ratio and r2 and r2.group(0) != ratio.group(0):
+            return '비율 다름'
+    if not same_maker(x, n):
+        return '제조사 다름'
+    if not version_ok(x, n):
+        return '버전 다름'
+    theirs = nums(name)
+    if my_num and theirs and not (my_num & theirs):
+        return '번호 다름'
+    return None
+
+
+def match(x, cands, why=None):
+    why = why if why is not None else []
     key = norm(kq(x))
     basic = '[basic]' in x['n'].lower() or 'basic' in (x.get('o') or '').lower()
     ratio = re.search(r'1/\d+', x.get('ln', '') + ' ' + x['n'])
@@ -125,26 +155,11 @@ def match(x, cands):
         n = norm(name)
         wn = norm(W.get(x['w'], {}).get('n', ''))
         n_wo = n.replace(wn, ' ') if wn and wn not in key else n
-        if key not in n_wo or any(w in name for w in SKIP_WORDS):
+        if key not in n_wo:
             continue
-        if x['t'] == 'nendo':
-            if '넨도로이드' not in name and 'nendoroid' not in n:
-                continue
-            if basic != ('베이직' in name or 'basic' in n):
-                continue
-        elif x['t'] == 'figma':
-            if '피그마' not in name and 'figma' not in n:
-                continue
-        else:
-            if any(w in n for w in ('넨도로이드', 'figma', '피그마', '팝업퍼레이드', 'popupparade', '경품')):
-                continue
-            r2 = re.search(r'1/\d+', name)
-            if ratio and r2 and r2.group(0) != ratio.group(0):
-                continue
-        if not same_maker(x, n) or not version_ok(x, n):
-            continue
-        theirs = nums(name)
-        if my_num and theirs and not (my_num & theirs):
+        bad = reject(x, name, n, basic, ratio, my_num)
+        why.append((bad or '통과', name))
+        if bad:
             continue
         ok.append((no, name))
     return ok[0] if len(ok) == 1 else None
@@ -158,11 +173,11 @@ def main():
         L = {}
     D = [x for x in products() if x['t'] in ('nendo', 'scale', 'figma')]
     today = datetime.date.today()
-    for shop, base in SHOPS.items():
+    def run(shop, base):
         log('판매처:', shop)
         rp = robots(base)
         if rp is None:
-            continue
+            return
         def due(x):
             e = L.get(x['id'], {})
             v = e.get(shop)
@@ -175,38 +190,52 @@ def main():
         ym = today.isoformat()[:7]
         live = lambda x: today.isoformat() <= x.get('dl', '') or bool(x['r'] and x['r'][-1][0] >= ym)
         todo.sort(key=lambda x: (shop in L.get(x['id'], {}), not live(x), x['t'] != 'scale'))
-        n = 0
+        n, seen = 0, {}
         for x in todo:
             if n >= MAX_Q:
                 break
             q = query(x, W.get(x['w'], {}).get('n', ''))
             url = base + '/product/search.html?keyword=' + urllib.parse.quote(q)
             if not rp.can_fetch(UA, url):
-                log('  robots.txt가 검색 페이지를 막음 → 이 판매처 중단')
+                log('  robots.txt가 검색 페이지를 막음 → 이 판매처 중단:', shop)
                 break
-            try:
-                page, final = get(url)
-            except Exception as ex:
-                log('  실패', q, ex)
+            hit = q in seen   # 같은 검색어(같은 캐릭터의 다른 상품)는 한 번만 요청한다
+            if not hit:
                 n += 1
-                time.sleep(DELAY)
-                continue
-            n += 1
-            if 'challenge' in final or 'cafe24.com/challenge' in page[:3000]:
-                log('  봇 확인 화면 → 이 판매처 중단')
-                break
+                try:
+                    page, final = get(url)
+                except Exception as ex:
+                    log('  실패', shop, q, ex)
+                    time.sleep(DELAY)
+                    continue
+                if 'challenge' in final or 'cafe24.com/challenge' in page[:3000]:
+                    log('  봇 확인 화면 → 이 판매처 중단:', shop)
+                    break
+                seen[q] = page
+            page = seen[q]
             cands = results(base, page)
-            m = match(x, cands)
+            why = []
+            m = match(x, cands, why)
             ent = L.setdefault(x['id'], {})
             if m:
                 ent.get('_tried', {}).pop(shop, None)
                 ent[shop] = {'u': f'{base}/product/detail.html?product_no={m[0]}', 'n': m[1], 't': today.isoformat()}
-                log(f'  연결 {x["id"]} "{q}" → {m[1]}')
+                log(f'  연결 {shop} {x["id"]} "{q}" → {m[1]}')
             else:
                 ent.pop(shop, None)
                 ent.setdefault('_tried', {})[shop] = today.isoformat()
-                log(f'  보류 {x["id"]} "{q}" 후보 {len(cands)}개')
-            time.sleep(DELAY)
+                log(f'  보류 {shop} {x["id"]} "{q}" 후보 {len(cands)}개 | {x["n"]} | {x.get("mk")}' + ''.join(f'\n      {b}: {c}' for b, c in why[:8]))
+                if not cands:
+                    log('      빈 결과 진단', len(page), len(re.findall('product_no=|/product/', page)), re.findall(r'<a[^>]+(?:product_no|/product/)[^>]*>', page)[:3])
+            if not hit:
+                time.sleep(DELAY)
+
+    # 판매처끼리는 동시에 읽되, 한 판매처 안에서는 요청 사이 DELAY초를 지킨다
+    th = [threading.Thread(target=run, args=a) for a in SHOPS.items()]
+    for t in th:
+        t.start()
+    for t in th:
+        t.join()
     # 이미 연결된 것도 지금 규칙으로 다시 대조해 어긋나면 푼다
     BY = {x['id']: x for x in D}
     for pid, ent in L.items():
