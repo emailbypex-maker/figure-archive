@@ -294,7 +294,8 @@ def main():
     todo.sort(key=lambda u: (PRODUCT_RE.match(u).group(1) not in scale_ids, -int(PRODUCT_RE.match(u).group(1))))
     # 이미 모은 상품 중 발매 예정인 것은 조금씩 다시 확인 (발매월·가격 변경 반영)
     now = datetime.now().strftime('%Y-%m')
-    recheck = [v['url'] for v in st['items'].values() if v.get('ok') and v.get('releases') and v['releases'][-1][0] >= now]
+    day = datetime.now().strftime('%Y-%m-%d')
+    recheck = [v['url'] for v in st['items'].values() if v.get('ok') and ((v.get('releases') and v['releases'][-1][0] >= now) or v.get('deadline', '') >= day)]
     recheck.sort(key=lambda u: st['items'][PRODUCT_RE.match(u).group(1)].get('fetched', ''))
     # 갤러리용 사진 목록이 없는 기존 상품을 먼저 다시 가져온다 (검수 상품 포함)
     cur_ids = set()
@@ -308,12 +309,31 @@ def main():
     norel = [f'{SITE}/en/product/{k}' for k, v in sorted(st['items'].items(), key=lambda kv: kv[1].get('fetched', '')) if v.get('ok') and not v.get('releases') and not v.get('rel_checked')]
     need += [u for u in norel if u not in need]
     todo = [u for u in todo if u not in need]
+    # 발매월 목록에 새로 나온 앞으로의 상품을 그다음으로 (발매가 가까운 달부터)
+    fresh = []
+    try:
+        mo = json.load(open(os.path.join(ROOT, 'data', 'months.json')))
+        for m in sorted(mo['months']):
+            if m >= now:
+                fresh += [i for i in mo['months'][m] if i in mo['items'] and i not in st['items'] and not BLOCK_WORDS.search(mo['items'][i]['n'])
+                          and not re.search(r'nendoroid (doll|more|surprise|plus)|figmaplus', mo['items'][i]['n'], re.I)]
+        fresh = list(dict.fromkeys(fresh))
+        log('발매월 목록의 새 상품', len(fresh))
+    except Exception as e:
+        log('발매월 목록 없음', e)
     # 고른 스케일 상품을 가장 먼저
     first = [f'{SITE}/en/product/{i}' for i in dict.fromkeys(pick_ids) if i not in st['items']]
     need = [u for u in need if u not in first]
     todo = [u for u in todo if u not in first]
+    first += [f'{SITE}/en/product/{i}' for i in fresh if f'{SITE}/en/product/{i}' not in first]
+    need = [u for u in need if u not in first]
+    todo = [u for u in todo if u not in first]
     need = first + need
-    plan = need[:MAX_PAGES] + todo[:max(0, MAX_PAGES - len(need))] + recheck[:max(0, min(30, MAX_PAGES - len(todo)))]
+    # 네 칸 중 한 칸은 늘 다시 확인에 쓴다. 대기열이 길어도 가격과 예약 마감일이 묵지 않게 한다
+    RE = min(len(recheck), MAX_PAGES // 4)
+    new = MAX_PAGES - RE
+    plan = need[:new] + todo[:max(0, new - len(need))] + recheck[:RE]
+    plan = list(dict.fromkeys(plan))
     n = 0
     for u in plan:
         if not rp.can_fetch(UA, u):

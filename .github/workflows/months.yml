@@ -1,0 +1,40 @@
+name: 월별 발매 목록 확인
+on:
+  schedule:
+    - cron: '17 2 * * 4'   # 매주 목요일 11:17 (한국 시간), 그날 수집 전
+  workflow_dispatch:
+    inputs:
+      back:
+        description: '몇 달 전까지 볼지'
+        default: '2'
+  push:
+    branches: [main]
+    paths: ['tools/months.py', '.github/workflows/months.yml']
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && playwright install --with-deps chromium
+      - name: 월별 목록 읽기 (요청 간 5초)
+        run: python tools/months.py
+        env:
+          MONTHS_BACK: ${{ inputs.back || (github.event_name == 'push' && '24') || '2' }}
+      - run: python tools/build.py
+      - name: 바뀐 내용 저장
+        run: |
+          git config user.name "figure-archive-bot"
+          git config user.email "figure-archive-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "월별 발매 목록 반영 $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

@@ -26,9 +26,26 @@ def pick_photos(imgs,main=''):
     if main in a and main not in keep: keep[0]=main
     return keep
 byurl={it.get('url','').rstrip('/'):it for it in COL['items'].values() if it.get('url')}
+try: MO=json.load(open(P('data','months.json')))
+except Exception: MO={'months':{},'items':{}}
+MOF={}
+for _m,_ids in MO['months'].items():
+    for _i in _ids: MOF.setdefault(_i,[]).append(_m)
+def rel_of(pid,page,name=''):
+    """공식 월별 목록의 달을 우선한다. 목록에 있는 상품이면 목록이 다루는 기간의 옛 날짜(연기 전)는 버린다."""
+    base=[list(r) for r in (page or RL.get(pid) or [])]
+    ms=sorted(MOF.get(pid,[]))
+    if not ms: return [list(r) for r in (RL.get(pid) or page or [])]
+    lo=min(MO['months']); kind={r[0]:r[1] for r in base}
+    old=[r for r in base if r[0]<lo]
+    re_=bool(old) or bool(MO['items'].get(pid,{}).get('re')) or 'rerelease' in name.lower()
+    out=old+[[m,kind.get(m) or ('재판' if (re_ or i) else '최초')] for i,m in enumerate(ms)]
+    return out
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
     if it and it.get('images'): x['g']=pick_photos(it['images'],x.get('img',''))
+    _p=re.search(r'/product/(\d+)',x.get('u',''))
+    if _p and MOF.get(_p[1]): x['r']=rel_of(_p[1],x.get('r'),x.get('o',''))
     if it:
         for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline')):
             if not x.get(f) and it.get(g): x[f]=it[g]
@@ -47,7 +64,7 @@ for pid,it in sorted(COL['items'].items()):
     k=sk.get('key') or slug(ser)
     W.setdefault(k,{'n':sk.get('n',ser),'s':'원작','c':color(ser),'k':ser})
     x={'id':'g'+pid,'w':k,'n':ko.get('n',it['name']),'o':it['name'],'c':ko.get('c',it.get('character','')),'mk':it.get('maker') or 'Good Smile Company',
-       't':it['type'],'ln':it.get('line',''),'y':it.get('price') or 0,'r':RL.get(pid) or it.get('releases',[]),'u':it['url'],'k':'','raw':True}
+       't':it['type'],'ln':it.get('line',''),'y':it.get('price') or 0,'r':rel_of(pid,it.get('releases'),it['name']),'u':it['url'],'k':'','raw':True}
     for a,b in (('img','image'),('h','height'),('sc','sculptor'),('pt','paint')):
         if it.get(b): x[a]=it[b]
     if it.get('tax'): x['tx']=it['tax']
