@@ -162,7 +162,7 @@ SAFE_MAKERS = ('good smile company', 'max factory', 'good smile arts shanghai', 
                'claynel', 'ssr figure', 'aniplex', 'sushing', 'wonderful works', 'phat!', 'phat! company', 'kadokawa', 'spiritale', 'goodsmile racing', 'グッドスマイルカンパニー')
 # 굿스마일 공식 페이지에 올라온 다른 제조사 상품도 받되, 성인 지향 라인과 노출 강조 표기는 뺀다
 BLOCK_MAKERS = ('freeing', 'native', 'binding', 'rocket boy', 'skytube', 'hotvenus')
-BLOCK_WORDS = re.compile(r'bunny|lingerie|bikini|negligee|restrained|bath ?towel|nude|cast ?off|b-style', re.I)
+BLOCK_WORDS = re.compile(r'bunny|swimsuit|swimwear|lingerie|bikini|negligee|restrained|bath ?towel|nude|cast ?off|b-style', re.I)
 # 제조사 범위 밖이지만 사진과 상품명을 확인하고 하나씩 고른 상품 (data/scale_add.json). 제외 제조사는 그대로 막고, 제외 낱말(바니 등)은 여기 적힌 번호만 넘긴다
 try:
     ADD = set(json.load(open(os.path.join(ROOT, 'data', 'scale_add.json')))['ids'])
