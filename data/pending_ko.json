@@ -9,85 +9,10 @@
   "series": "Shinobumonogatari",
   "type": "scale"
  },
- "1137451": {
-  "name": "Nendoroid Hikaru Shidou",
-  "series": "Magic Knight Rayearth",
-  "type": "nendo"
- },
- "1137486": {
-  "name": "figma Lucifer",
-  "series": "Helltaker",
-  "type": "figma"
- },
- "1137488": {
-  "name": "figma Bridget",
-  "series": "GUILTY GEAR -STRIVE",
-  "type": "figma"
- },
- "1137994": {
-  "name": "figma Shiroko*Terror",
-  "series": "Blue Archive",
-  "type": "figma"
- },
- "1138998": {
-  "name": "Nendoroid Lauren Iroas",
-  "series": "NIJISANJI",
-  "type": "nendo"
- },
- "1139107": {
-  "name": "Nendoroid Komaro Michinoku",
-  "series": "There is Also a Hole in the Student Organization!",
-  "type": "nendo"
- },
- "1139825": {
-  "name": "Nendoroid My Melody",
-  "series": "My Melody",
-  "type": "nendo"
- },
- "1139827": {
-  "name": "Nendoroid Kuromi",
-  "series": "Kuromi",
-  "type": "nendo"
- },
- "1140462": {
-  "name": "Nendoroid Umi Ryuuzaki",
-  "series": "Magic Knight Rayearth",
-  "type": "nendo"
- },
- "1140463": {
-  "name": "Nendoroid Fuu Hououji",
-  "series": "Magic Knight Rayearth",
-  "type": "nendo"
- },
- "1140600": {
-  "name": "Nendoroid Gamera (1996)",
-  "series": "Gamera 2: Assault of the Legion",
-  "type": "nendo"
- },
- "1141458": {
-  "name": "Nendoroid Femto",
-  "series": "Berserk: The Golden Age Arc - Memorial Edition",
-  "type": "nendo"
- },
- "1141653": {
-  "name": "Nendoroid Blue-Eyes White Dragon",
-  "series": "Yu-Gi-Oh!",
-  "type": "nendo"
- },
  "1141830": {
   "name": "Shalle",
   "series": "Azur Promilia",
   "type": "scale"
- },
- "1141831": {
-  "name": "Nendoroid Firefly",
-  "series": "Honkai: Star Rail",
-  "type": "nendo"
- },
- "1141915": {
-  "name": "figma Yuriko Okada: Electro-Wave Human Tackle Ver.",
-  "series": "Tojima Wants to Be a Kamen Rider",
-  "type": "figma"
  },
  "1142163": {
   "name": "Nendoroid Ichi",
@@ -104,84 +29,9 @@
   "series": "Love and Deepspace",
   "type": "nendo"
  },
- "1142692": {
-  "name": "figma Klukai",
-  "series": "Girls' Frontline 2: Exilium",
-  "type": "figma"
- },
- "1142693": {
-  "name": "figma Ruka",
-  "series": "Fukashin Ryouiki",
-  "type": "figma"
- },
- "1142700": {
-  "name": "figma Kayoko Onikata",
-  "series": "Blue Archive",
-  "type": "figma"
- },
- "1142704": {
-  "name": "figma Silva Barrelline",
-  "series": "BUNNY SUIT PLANNING",
-  "type": "figma"
- },
- "1143250": {
-  "name": "Nendoroid Maka Albarn",
-  "series": "Soul Eater",
-  "type": "nendo"
- },
- "1143251": {
-  "name": "Nendoroid Yuno Sengoku",
-  "series": "BanG Dream!",
-  "type": "nendo"
- },
- "1143254": {
-  "name": "Nendoroid Miyako Tsukiyuki",
-  "series": "Blue Archive",
-  "type": "nendo"
- },
- "1143256": {
-  "name": "Nendoroid Mayuri Shiina 2.0",
-  "series": "STEINS;GATE",
-  "type": "nendo"
- },
- "1143257": {
-  "name": "Nendoroid Miyako Fuji",
-  "series": "BanG Dream!",
-  "type": "nendo"
- },
- "1143263": {
-  "name": "Nendoroid Ivan",
-  "series": "ALIEN STAGE",
-  "type": "nendo"
- },
  "1143264": {
   "name": "Nendoroid Uidagaaa",
   "series": "Shigure Ui",
-  "type": "nendo"
- },
- "1143269": {
-  "name": "Nendoroid Hakuji [Basic]",
-  "series": "Demon Slayer: Kimetsu no Yaiba",
-  "type": "nendo"
- },
- "1143909": {
-  "name": "figma Guyver III: Ultimate Edition",
-  "series": "Bio Booster Armor Guyver",
-  "type": "figma"
- },
- "1143933": {
-  "name": "Nendoroid Reimu Hakurei: God-Summoning Shaman Ver.",
-  "series": "Touhou Lost Word",
-  "type": "nendo"
- },
- "1143953": {
-  "name": "Marin Kitagawa: Halloween Ver.",
-  "series": "My Dress-Up Darling",
-  "type": "scale"
- },
- "1144099": {
-  "name": "Nendoroid Wuxian: NAZA T-Shirt Ver.",
-  "series": "The Legend of Hei II",
   "type": "nendo"
  },
  "1144137": {
@@ -189,144 +39,14 @@
   "series": "Zenless Zone Zero",
   "type": "nendo"
  },
- "1144169": {
-  "name": "Nendoroid Aria",
-  "series": "Zenless Zone Zero",
-  "type": "nendo"
- },
- "1144442": {
-  "name": "Nendoroid Hatsune Miku: Katsushika Hokusai Collaboration Ver. (Rella)",
-  "series": "Character Vocal Series 01: Hatsune Miku",
-  "type": "nendo"
- },
- "1144465": {
-  "name": "Nendoroid Fox Hinako",
-  "series": "SILENT HILL f",
-  "type": "nendo"
- },
- "1144552": {
-  "name": "figma Valby",
-  "series": "The First Descendant",
-  "type": "figma"
- },
- "1144554": {
-  "name": "figma Seia Yurizono",
-  "series": "Blue Archive",
-  "type": "figma"
- },
- "1144801": {
-  "name": "Nendoroid Ema Sakuraba",
-  "series": "Magical Girl Witch Trials",
-  "type": "nendo"
- },
- "11483": {
-  "name": "Rerelease [Nendoroid Annie Leonhart]",
-  "series": "Attack on Titan",
-  "type": "nendo"
- },
  "1148404": {
   "name": "Azusa Honami 1/7 Scale Figure",
   "series": "Specialite",
   "type": "scale"
  },
- "11622": {
-  "name": "Rerelease [Nendoroid Sasha Braus]",
-  "series": "Attack on Titan",
-  "type": "nendo"
- },
- "11861": {
-  "name": "Rerelease [Nendoroid Lucy]",
-  "series": "Cyberpunk: Edgerunners",
-  "type": "nendo"
- },
- "11949": {
-  "name": "Rerelease [Nendoroid David]",
-  "series": "Cyberpunk: Edgerunners",
-  "type": "nendo"
- },
- "12055": {
-  "name": "Rerelease [Nendoroid Rice Shower]",
-  "series": "Umamusume: Pretty Derby",
-  "type": "nendo"
- },
- "12203": {
-  "name": "Rerelease [Nendoroid Rebecca]",
-  "series": "Cyberpunk: Edgerunners",
-  "type": "nendo"
- },
- "12505": {
-  "name": "Rerelease [Nendoroid Kazuya Miyuki]",
-  "series": "Ace of the Diamond act II -Second Season",
-  "type": "nendo"
- },
- "12937": {
-  "name": "Rerelease [Nendoroid Leon S. Kennedy]",
-  "series": "Resident Evil",
-  "type": "nendo"
- },
- "34621": {
-  "name": "Rerelease [Nendoroid Gintoki Sakata]",
-  "series": "Gintama",
-  "type": "nendo"
- },
- "34622": {
-  "name": "Rerelease [Nendoroid Kagura]",
-  "series": "Gintama",
-  "type": "nendo"
- },
- "34623": {
-  "name": "Rerelease [Nendoroid Shinpachi Shimura]",
-  "series": "Gintama",
-  "type": "nendo"
- },
- "36226": {
-  "name": "Rerelease [Nendoroid Nanachi: New Outfit Ver.]",
-  "series": "Made in Abyss: The Golden City of the Scorching Sun",
-  "type": "nendo"
- },
- "5612": {
-  "name": "Rerelease [Nendoroid Reg]",
-  "series": "Made in Abyss",
-  "type": "nendo"
- },
- "56810": {
-  "name": "Rerelease [Nendoroid Nanami Arihara]",
-  "series": "RIDDLE JOKER",
-  "type": "nendo"
- },
- "56840": {
-  "name": "Rerelease [Nendoroid Hitori Gotoh: Attention-Seeking Monster Ver.]",
-  "series": "Bocchi the Rock!",
-  "type": "nendo"
- },
- "56842": {
-  "name": "Rerelease [Nendoroid Symboli Rudolf]",
-  "series": "Umamusume: Pretty Derby",
-  "type": "nendo"
- },
  "59940": {
   "name": "G.S. Collection Vell",
   "series": "",
   "type": "scale"
- },
- "60275": {
-  "name": "Rerelease [Nendoroid Plana]",
-  "series": "Blue Archive",
-  "type": "nendo"
- },
- "6185": {
-  "name": "Rerelease [Nendoroid Light Yagami 2.0]",
-  "series": "DEATH NOTE",
-  "type": "nendo"
- },
- "6450": {
-  "name": "Rerelease [Nendoroid L 2.0]",
-  "series": "DEATH NOTE",
-  "type": "nendo"
- },
- "8725": {
-  "name": "Rerelease [Nendoroid Lappland]",
-  "series": "Arknights",
-  "type": "nendo"
  }
 }
