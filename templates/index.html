@@ -582,9 +582,10 @@ const fcx=(x,k=2.3,a=1)=>{
  /* 넨도로이드·figma와 베이스가 주인공인 상품(looks.json 의 v)은 전신: 사진 전체를 넣고, 남는 양옆은 사진 맨 가장자리의 배경만 늘려 잇는다 */
  if(x.t!=='scale'||x.vf){const s=esc(pick(x));return `<span class="nfw">${['nb','nb r'].map(c=>`<i class="${c}" aria-hidden="true"><img src="${s}" alt="" loading="lazy" referrerpolicy="no-referrer"></i>`).join('')}<img class="nf" src="${s}" alt="${esc(x.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`}
  if(!x.fc)return ph(x);
- const[fx,fy,s,z]=x.fc,h=Math.min(1/Math.max(a,1),z||Math.max(.17,s*k)),w=h*a;
+ /* x.pf: 얼굴이 크게 찍힌 다른 공식 사진 [주소,가로,세로,얼굴 크기]. 크게 띄우는 칸(k>2.5)은 원본이 지나치게 늘어나지 않게 최소 .4 넓이 */
+ const[fx,fy,s,z]=x.pf?x.pf.slice(1):x.fc,u=x.pf?x.pf[0]:pick(x),fp=x.pf?'':x.fp,h=Math.min(1/Math.max(a,1),z||Math.max(k>2.5?.4:.17,s*k)),w=h*a;
  const cl=(v,m)=>Math.min(m,Math.max(0,v)),X=cl(fx-w/2,1-w),Y=Math.min(1-h,fy-h*.45),n=v=>+v.toFixed(3);
- return `<span class="fcw" style="width:${n(100/w)}%;height:${n(100/h)}%;left:${n(-X/w*100)}%;top:${Y>=0?n(-Y/h*100)+'%':`calc(max(${n(Y)},-1*var(--m,0))*${n(-100/h)}%)`}"><img src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:` onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"`} loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`};
+ return `<span class="fcw" style="width:${n(100/w)}%;height:${n(100/h)}%;left:${n(-X/w*100)}%;top:${Y>=0?n(-Y/h*100)+'%':`calc(max(${n(Y)},-1*var(--m,0))*${n(-100/h)}%)`}"><img src="${esc(u)}" alt="${esc(x.n)}"${fp?` style="object-position:${esc(fp)}"`:` onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"`} loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`};
 const ph=x=>x.img?`<img class="ph" src="${esc(pick(x))}" alt="${esc(x.n)}"${x.fp?` style="object-position:${esc(x.fp)}"`:''} loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(this.naturalWidth>this.naturalHeight*1.2?'wide':'tall')" onerror="this.remove()">`:'';
 const NEAR=3,AVAIL=18;   // 곧 발매: 3개월 이내 / 구매 가능: 발매 후 18개월 이내 / 그보다 오래되면 역대 발매
 const STAT=x=>{if(isOpen(x)&&x.y)return'open';if(!x.r.length)return'unk';if(!x.y)return'nop';const m=mleft(last(x)[0]);return m>=0?(m<=NEAR?'near':'later'):(-m<=AVAIL?'avail':'past')};

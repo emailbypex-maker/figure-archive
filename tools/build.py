@@ -138,6 +138,9 @@ for x in D:
         x['a']={k:o[s] for k,s in (('h','hair'),('l','len'),('s','sty'),('o','fit'),('c','col'),('f','ft'),('p','pose'),('b','body')) if o.get(s)}
         if x.get('img') and mainpic(x).endswith(o['im']) and o.get('f'): x['fc']=o['f']
         if o.get('v')=='전체': x['vf']=1
+        if o.get('p') and 'fc' in x:   # 얼굴이 크게 찍힌 사진. 갤러리에서 사라졌으면 쓰지 않는다
+            u=next((u for u in x.get('g') or [] if u.endswith(o['p'][0])),None)
+            if u: x['pf']=[u]+o['p'][1:]
     else:   # 새 상품: 같은 캐릭터의 머리색과 넨도로이드 체형만 채워 두고, 나머지는 판독 전으로 남긴다
         a={}
         if _hair.get(x.get('c')): a['h']=list(collections.Counter(_hair[x['c']]).most_common(1)[0][0])
@@ -151,10 +154,11 @@ def face(x,k=2.3,alt='',lazy=True):
     if x['t']!='scale' or x.get('vf'):   # 넨도로이드·figma는 전신
         return f'<span class="nfw">'+''.join(f'<i class="{c}" aria-hidden="true"><img src="{e(mainpic(x))}" alt="" referrerpolicy="no-referrer"></i>' for c in ('nb','nb r'))+f'<img class="nf" {at}></span>'
     if 'fc' not in x: return f'<img class="ph" {at}>'
-    fx,fy,s,*z=x['fc']; h=min(1,z[0] if z else max(.17,s*k))
+    pf=x.get('pf'); fx,fy,s,*z=pf[1:] if pf else x['fc']; h=min(1,z[0] if z else max(.4 if k>2.5 else .17,s*k))
+    if pf: at=at.replace(e(mainpic(x)),e(pf[0]))
     X=min(1-h,max(0,fx-h/2)); Y=min(1-h,fy-h*.45)
     top=f'{-Y/h*100:.3f}%' if Y>=0 else f'calc(max({Y:.3f},-1*var(--m,0))*{-100/h:.3f}%)'
-    ex=f'style="object-position:{e(x["fp"])}"' if x.get('fp') else '''onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"'''
+    ex=f'style="object-position:{e(x["fp"])}"' if x.get('fp') and not pf else '''onload="this.parentNode.style.setProperty('--m',Math.max(0,.18*(this.naturalHeight/this.naturalWidth-1)).toFixed(3))"'''
     return f'<span class="fcw" style="width:{100/h:.3f}%;height:{100/h:.3f}%;left:{-X/h*100:.3f}%;top:{top}"><img {at} {ex}></span>'
 def looktext(x):
     a=x.get('a') or {}
