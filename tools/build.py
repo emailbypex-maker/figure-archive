@@ -29,7 +29,7 @@ byurl={it.get('url','').rstrip('/'):it for it in COL['items'].values() if it.get
 try: MO=json.load(open(P('data','months.json')))
 except Exception: MO={'months':{},'items':{}}
 MOF={}
-for _m,_ids in MO['months'].items():
+for _m,_ids in [*MO['months'].items(),*MO.get('partial',{}).items()]:
     for _i in _ids: MOF.setdefault(_i,[]).append(_m)
 def rel_of(pid,page,name=''):
     """공식 월별 목록의 달을 우선한다. 목록에 있는 상품이면 목록이 다루는 기간의 옛 날짜(연기 전)는 버린다."""
@@ -58,7 +58,7 @@ def color(t): h=int(hashlib.md5(t.encode()).hexdigest()[:6],16); return '#%02x%0
 PENDING={}
 for pid,it in sorted(COL['items'].items()):
     if not it.get('ok') or it.get('url','').rstrip('/') in known: continue
-    if re.search(r'figmaplus|parts set|base parts|option parts|face plate|joint set|rubber mascot',it['name'],re.I): continue
+    if re.search(r'figmaplus|parts set|base parts|option parts|face plate|joint set|rubber mascot|rubber charm|nendoroid plus:',it['name'],re.I): continue
     ko=KO.get(pid,{})
     if ko.get('ex'): continue
     if not ko.get('n'):

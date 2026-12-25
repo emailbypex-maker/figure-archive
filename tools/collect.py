@@ -199,7 +199,7 @@ def parse(pid, url, h):
             typ = 'nendo'
         elif n.startswith('figma'):
             typ = 'figma'
-    if typ in ('nendo', 'figma') and re.search(r'doll|more|surprise|face plate|parts|swacchao|figmaplus', n):
+    if typ in ('nendo', 'figma') and re.search(r'doll|more|surprise|plus:|face plate|parts|swacchao|figmaplus', n):
         typ = None
     spec = field(t, 'Specifications')
     if typ == 'scale' and not re.search(r'painted', spec, re.I):

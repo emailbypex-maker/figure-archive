@@ -27,6 +27,9 @@ def shift(d, n):
     return f'{k // 12}-{k % 12 + 1:02d}'
 
 
+PART = {}   # 끝까지 안 열린 달에서 읽은 만큼
+
+
 def read_month(page, m, extra):
     page.goto(f'{SITE}/en/search?release_date_from={m}&release_date_to={m}{extra}', wait_until='domcontentloaded', timeout=60000)
     page.wait_for_function("() => /\\d+\\s*Search Results/.test(document.querySelector('main')?.innerText || '')", timeout=40000)
@@ -44,7 +47,10 @@ def read_month(page, m, extra):
             btn.first.click()
         time.sleep(DELAY)
     log(m, extra or '전체', f'{len(rows)}/{total}')
-    return rows if len(rows) >= total else None
+    if len(rows) >= total:
+        return rows
+    PART.setdefault(m, {}).update(rows)
+    return None
 
 
 def main():
@@ -76,8 +82,13 @@ def main():
                     if got[k] is not None:
                         break
             if got['all'] is None or got['scale'] is None:
-                continue
-            S['months'][m] = sorted(got['all'], key=int)
+                # 일부만 읽은 달: 있는 상품의 발매월만 더하고, 다 읽은 달로 치지 않는다
+                got = {'all': {**PART.get(m, {}), **(got['all'] or {}), **(got['scale'] or {})}, 'scale': got['scale'] or {}}
+                if m not in S['months']:
+                    S.setdefault('partial', {})[m] = sorted(got['all'], key=int)
+            else:
+                S['months'][m] = sorted(got['all'], key=int)
+                S.get('partial', {}).pop(m, None)
             for i, name, re_, mk in got['all'].values():
                 t = 'scale' if i in got['scale'] else 'nendo' if name.lower().startswith('nendoroid ') else 'figma' if name.lower().startswith('figma ') else ''
                 if t:
