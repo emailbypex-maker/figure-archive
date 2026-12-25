@@ -1,4 +1,4 @@
-"""data/*.json 으로 사이트 파일(index.html, p/*.html, sitemap.xml, robots.txt, privacy.html)을 만든다.
+"""data/*.json 으로 사이트 파일(index.html, p/*.html, sitemap.xml, robots.txt, privacy.html, about.html)을 만든다.
 curated(검수된 데이터)가 우선이고, collected(자동 수집)는 curated에 없는 상품만 '원문 정보'로 붙는다."""
 import json, html, re, hashlib, os, sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -276,14 +276,19 @@ for x in D:
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div></section>' if simh else ''}
 {f'<section class="w" id="alike"><h2>비슷한 외형의 피규어 <small>머리색·의상·특징 기준</small></h2><div class="cds">{lkh}</div></section>' if lkh else ''}
 {'<div class="w ads"><div class="adb">광고</div><div class="adb">광고</div></div>' if ADS else ''}
-<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다.</footer><script>{{const id='{x['id']}';document.getElementById('bk').onclick=ev=>{{if(document.referrer.startsWith(location.origin)&&history.length>1&&!document.referrer.includes('/p/')){{ev.preventDefault();history.back()}}}};const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),b=document.getElementById('im'),v=document.getElementById('vw'),f=b&&b.querySelector('.fcw,.nfw,.ph');
+<footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다. <a href="../about.html">사이트 소개</a> · <a href="../privacy.html">개인정보처리방침</a></footer><script>{{const id='{x['id']}';document.getElementById('bk').onclick=ev=>{{if(document.referrer.startsWith(location.origin)&&history.length>1&&!document.referrer.includes('/p/')){{ev.preventDefault();history.back()}}}};const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),b=document.getElementById('im'),v=document.getElementById('vw'),f=b&&b.querySelector('.fcw,.nfw,.ph');
 const full=u=>{{b.querySelectorAll('.full').forEach(n=>n.remove());if(f)f.hidden=true;const m=new Image();m.className='ph full';m.referrerPolicy='no-referrer';m.alt=document.querySelector('h1').textContent;m.src=u;b.prepend(m);if(v){{v.setAttribute('aria-pressed','true');v.textContent='얼굴 크게 보기'}}}};
 if(v)v.onclick=()=>{{if(v.getAttribute('aria-pressed')==='true'){{b.querySelectorAll('.full').forEach(n=>n.remove());f.hidden=false;v.setAttribute('aria-pressed','false');v.textContent='전체 모습 보기'}}else full(v.dataset.u)}};
 if(g)g.onclick=ev=>{{const q=ev.target.closest('[data-g]');if(q)full(q.dataset.g)}}}}</script></body></html>'''
     open(P('p',f"{x['id']}.html"),'w').write(page)
-urls=[cfg['base']+'/']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
+urls=[cfg['base']+'/',cfg['base']+'/about.html']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 open(P('robots.txt'),'w').write(f"User-agent: *\nAllow: /\nSitemap: {cfg['base']}/sitemap.xml\n")
 pv=open(P('templates','privacy.html')).read().replace('{LOGO}',LOGO).replace('{MAIL}',f"{cfg['contact_user']}@{cfg['contact_host']}")
 open(P('privacy.html'),'w').write(pv)
+ab=open(P('templates','about.html')).read()
+_t=collections.Counter(x['t'] for x in D); _y,_m,_d=PM['checked'].split('-')
+for k,v in {'LOGO':LOGO,'BASE':cfg['base'],'MAIL':f"{cfg['contact_user']}@{cfg['contact_host']}",'N':len(D),'S_ALL':sum(map(len,PM['samples'].values())),'CHECKED':f'{_y}년 {int(_m)}월 {int(_d)}일',
+            **{f'N_{a.upper()}':_t[a] for a in MUL},**{f'M_{a.upper()}':b for a,b in MUL.items()},**{f'S_{a.upper()}':len(b) for a,b in PM['samples'].items()}}.items(): ab=ab.replace('{'+k+'}',str(v))
+open(P('about.html'),'w').write(ab)
 print(f"built: {len(D)} products ({sum(1 for x in D if x.get('raw'))} raw), {len(W)} works")
