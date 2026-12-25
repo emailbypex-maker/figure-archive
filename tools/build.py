@@ -135,6 +135,9 @@ for x in D:
 # 얼굴 위치와 외형 태그 (data/looks.json). 대표 사진이 바뀌면 좌표가 맞지 않으므로 사진 주소 끝자리가 같을 때만 쓴다
 try: LK=json.load(open(P('data','looks.json')))
 except Exception: LK={}
+for x in D:   # 얼굴 없이 몸만 크게 찍은 사진은 갤러리에서 뺀다 (looks.json 의 xp)
+    _xp=LK.get(x['id'],{}).get('xp')
+    if _xp and x.get('g'): x['g']=[u for u in x['g'] if u[-16:] not in _xp]
 def mainpic(x):
     g=x.get('g') or []
     return g[0] if g and x['img'] not in g and not x.get('fp') else x['img']
