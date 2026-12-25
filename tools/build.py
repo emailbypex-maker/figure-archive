@@ -178,6 +178,8 @@ def alike(x):
 t=open(P('templates','index.html')).read()
 j=lambda o: json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 t=t.replace('{BASE}',cfg['base'])
+LOGO=open(P('templates','logo.svg')).read().strip()
+t=t.replace('{LOGO}',LOGO)
 t=t.replace('/*MUL*/{}',j(MUL)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
 t=t.replace('<!--AD:top-->',' <div class="adb top">광고</div>' if ADS else '').replace('<!--AD:mid-->','<div class="wrap"><div class="adb" style="margin-top:22px">광고</div></div>' if ADS else '')
 t=t.replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
@@ -239,9 +241,10 @@ for x in D:
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(x['n'])}"><meta property="og:description" content="{e(desc)}">{f'<meta property="og:image" content="{e(x["img"])}">' if x.get('img') else ''}
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#14161e"><link rel="icon" type="image/svg+xml" href="../assets/icon.svg"><link rel="apple-touch-icon" href="../assets/icon-180.png">
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
-<header class="hd"><div class="w"><a href="../index.html" id="bk">← 피규어리</a></div></header>
+<header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a></div></header>
 <main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
 <div><small>{e(w['n'])} · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
@@ -261,6 +264,6 @@ if(g)g.onclick=ev=>{{const q=ev.target.closest('[data-g]');if(q)full(q.dataset.g
 urls=[cfg['base']+'/']+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 open(P('robots.txt'),'w').write(f"User-agent: *\nAllow: /\nSitemap: {cfg['base']}/sitemap.xml\n")
-pv=open(P('templates','privacy.html')).read().replace('{MAIL}',f"{cfg['contact_user']}@{cfg['contact_host']}")
+pv=open(P('templates','privacy.html')).read().replace('{LOGO}',LOGO).replace('{MAIL}',f"{cfg['contact_user']}@{cfg['contact_host']}")
 open(P('privacy.html'),'w').write(pv)
 print(f"built: {len(D)} products ({sum(1 for x in D if x.get('raw'))} raw), {len(W)} works")
