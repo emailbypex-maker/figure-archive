@@ -508,6 +508,7 @@ dd{margin:0}
 .shg h4{font-size:15px}
 .shops{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
 .shops a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:46px;padding:0 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:14px;font-weight:700}
+.prl{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}.prl a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:8px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}.prl a:hover{border-color:var(--pri)}.prl small{display:block;color:var(--mut);font-weight:600;font-size:12px}.prl b{white-space:nowrap;font-size:17px;font-variant-numeric:tabular-nums}.prl em{font-style:normal;font-size:12px;font-weight:800;background:var(--pri);color:var(--onp);border-radius:6px;padding:2px 7px;margin-right:8px;vertical-align:2px}.prl .so b{color:var(--mut);text-decoration:line-through;font-weight:600}
 .shops a small{color:var(--mut);font-weight:600;font-size:12px;white-space:nowrap}
 .shops a:hover{border-color:var(--pri)}
 .shops a.pg{background:#243c32;border-color:#3d6352;color:#d5e6dc}.shops a.pg small{color:#a5c9b7}
@@ -633,7 +634,7 @@ footer b{color:var(--ink)}
  <div class="wrap">
   <p><b>피규어리</b> · 피규어 발매 정보를 한국어로 정리하는 비공식 정보 사이트입니다. 제조사 및 판매처와 관계가 없습니다.</p>
   <p>상품 정보의 출처는 각 제조사 공식 페이지입니다. 상품 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있으며, 이 사이트는 공식 페이지의 이미지를 링크로 표시합니다.</p>
-  <p>"약"이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가입니다. 실제 판매가는 판매처마다 다릅니다. 발매일과 사양은 제조사 사정으로 바뀔 수 있으니 구매 전 판매처에서 확인하세요.</p>
+  <p>"약"이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 중간 비율로 계산한 예측가입니다. "약"이 없는 원화 가격은 판매처 검색 화면에서 확인한 가격이며, 확인한 뒤에 바뀌었을 수 있습니다. 발매일과 사양은 제조사 사정으로 바뀔 수 있으니 구매 전 판매처에서 확인하세요.</p>
   <p>판매처 링크는 대가를 받지 않는 일반 링크입니다. 광고나 제휴 링크가 추가되면 해당 위치에 표시합니다.</p>
   <p>이미지·정보 삭제나 수정 요청: <span id="ct">자바스크립트를 켜면 표시됩니다</span> · <a href="w/index.html">원작별 목록</a> · <a href="m/index.html">월별 발매</a> · <a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보처리방침</a></p>
  </div>
@@ -681,6 +682,16 @@ const fmk=s=>{const[y,m]=s.split('-');return `${y}년 ${+m}월`};
 const last=x=>x.r.length?x.r[x.r.length-1]:null;
 const krw=x=>Math.round(x.y*MUL[x.t]/1000)*1000;   // 국내 전문점 실판매가 표본으로 구한 배수, 천 원 단위
 const won=x=>'약 '+krw(x).toLocaleString('ko-KR')+'원';
+const won0=n=>n.toLocaleString('ko-KR')+'원';
+/* 판매처 가격 x.pr: 판매처 → [판매가, 상태(0 판매 중, 1 품절, 2 재고 표시 없음), 확인한 날, 특전 표기]. tools/build.py 의 lowest, pricelist 와 같은 계산 */
+const lowOf=x=>{const v=Object.entries(x.pr||{}).filter(([,p])=>p[1]!==1);if(!v.length)return null;const m=Math.min(...v.map(([,p])=>p[0]));return{p:m,s:v.filter(([,p])=>p[0]===m).map(([n])=>n),d:new Set(v.map(([,p])=>p[0])).size>1}};
+const bpOf=(x,no='')=>{const l=lowOf(x);return l?`<b>${won0(l.p)}</b><span>판매처 ${l.d?'최저가':'판매가'} · ${esc(l.s.join(', '))}</span>`:x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:`<b style="font-size:20px">가격 미정</b>${no}`};
+const priceList=x=>{
+ const L=x.lk||{},P=x.pr||{},l=lowOf(x),v=Object.keys(L).sort((a,b)=>!P[a]-!P[b]||(P[a]?(P[a][1]===1)-(P[b][1]===1)||P[a][0]-P[b][0]:0));if(!v.length)return'';
+ const r=v.map(n=>{const p=P[n],s=(p?['판매 중','품절','재고는 판매처에서 확인'][p[1]]:'가격은 판매처에서 확인')+(p&&p[3]?' · 특전 표기 있음':'');
+  return `<li><a href="${esc(L[n])}" target="_blank" rel="noopener"${p&&p[1]===1?' class="so"':''}><span>${esc(n)}<small>${s}</small></span><b>${l&&l.d&&p&&p[1]!==1&&p[0]===l.p?'<em>최저</em>':''}${p?won0(p[0]):'보러 가기'}</b></a></li>`}).join('');
+ const a=Object.values(P).filter(p=>p[1]!==1).map(p=>p[0]),d=Object.values(P).map(p=>p[2]).sort().pop();
+ return `<ul class="prl">${r}</ul>`+(d?`<p class="fine" style="margin:0">${a.length<2?'':l.d?`판매처에 따라 ${won0(Math.max(...a)-Math.min(...a))} 차이가 납니다. `:'살 수 있는 판매처의 가격이 모두 같습니다. '}${+d.slice(5,7)}월 ${+d.slice(8)}일까지 확인한 가격이며 배송비, 적립금, 쿠폰은 넣지 않았습니다.</p>`:'')};
 const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
 const isOpen=x=>!!x.dl&&x.dl>=today;   // 제조사 예약 마감 전
 const isRe=x=>x.r.some(r=>r[1]==='재판')||/\(재판\)/.test(x.n);
@@ -916,9 +927,9 @@ let cmPush=false;
 function cmDraw(){
  const X=cmAll().map(byId);if(!X.length){$('cmo').innerHTML='<p class="tse" style="margin-top:16px">비교할 피규어가 없습니다. 상품 창의 “비교 담기”를 눌러 주세요.</p>';return}
  const mm=x=>{const m=(x.h||'').match(/(\d{2,4})\s*mm/);return m?+m[1]:0},best=(f,g,t)=>{const v=X.map(f).filter(Boolean),b=v.length>1&&new Set(v).size>1?g(...v):null;return x=>b!==null&&f(x)===b?`<em>${t}</em>`:''};
- const lo=best(x=>x.y?krw(x):0,Math.min,'가장 저렴'),hi=best(mm,Math.max,'가장 큼'),tr=(t,f)=>`<tr><th scope="row">${t}</th>${X.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`;
+ const lp=best(x=>lowOf(x)?.p||0,Math.min,'가장 저렴'),lo=best(x=>x.y?krw(x):0,Math.min,'가장 저렴'),hi=best(mm,Math.max,'가장 큼'),tr=(t,f)=>`<tr><th scope="row">${t}</th>${X.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`;
  $('cmo').innerHTML=`<div class="cmx" style="--n:${X.length}"><table><thead><tr><td></td>${X.map(x=>`<td><button class="im" data-id="${x.id}" aria-label="${esc(x.n)} 열기">${fcx(x,2.6)}</button><span class="nmx">${esc(x.n)}</span><button class="rmx" data-cx="${x.id}">빼기</button></td>`).join('')}</tr></thead><tbody>`+
-  tr('예측가',x=>x.y?won(x)+lo(x):'미정')+tr('제조사 정가',x=>x.y?'¥'+x.y.toLocaleString('ko-KR'):'미정')+tr('발매',x=>esc(when(x)))+tr('예약 마감',x=>isOpen(x)?esc(x.dl.replace(/-/g,'.')):'-')+tr('높이',x=>esc(x.h||'미확인')+hi(x))+tr('스케일',x=>esc(x.sl))+tr('원작',x=>esc(W[x.w].n))+tr('제조사',x=>esc(x.mk))+tr('원형',x=>esc(x.sc||'미확인'))+tr('채색',x=>esc(x.pt||'미확인'))+tr('외형',x=>esc(lookOf(x).filter(k=>k[0]!=='b').map(k=>LKN(...k)).join(' · ')||'-'))+'</tbody></table></div>';
+  tr('판매처 최저가',x=>{const l=lowOf(x);return l?won0(l.p)+lp(x)+`<br><small>${esc(l.s.join(', '))}</small>`:'확인된 곳 없음'})+tr('예측가',x=>x.y?won(x)+lo(x):'미정')+tr('제조사 정가',x=>x.y?'¥'+x.y.toLocaleString('ko-KR'):'미정')+tr('발매',x=>esc(when(x)))+tr('예약 마감',x=>isOpen(x)?esc(x.dl.replace(/-/g,'.')):'-')+tr('높이',x=>esc(x.h||'미확인')+hi(x))+tr('스케일',x=>esc(x.sl))+tr('원작',x=>esc(W[x.w].n))+tr('제조사',x=>esc(x.mk))+tr('원형',x=>esc(x.sc||'미확인'))+tr('채색',x=>esc(x.pt||'미확인'))+tr('외형',x=>esc(lookOf(x).filter(k=>k[0]!=='b').map(k=>LKN(...k)).join(' · ')||'-'))+'</tbody></table></div>';
 }
 function cmOpen(){cmDraw();$('cmv').classList.add('on');document.body.style.overflow='hidden';$('cmh').focus({preventScroll:true})}
 function cmHide(){if(!$('cmv').classList.contains('on'))return;$('cmv').classList.remove('on');document.body.style.overflow='';cmPush=false}
@@ -1111,9 +1122,10 @@ const NOPE=/*NOPE*/[];  // 이 사이트가 다루는 제조사를 취급하지 
 const shopsOf=x=>{
  const a=(n,u,c,s)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${c?` class="${c}"`:''}>${esc(n)}<small>${s}</small></a>`;
  const S=SHOPS.filter(s=>s[2]!=='경품 중심'&&!NOPE.includes(s[0])),L=x.lk||{};
- const p=S.filter(s=>L[s[0]]),q=S.filter(s=>!L[s[0]]&&SQ[s[0]]),h=S.filter(s=>!L[s[0]]&&!SQ[s[0]]);
+ const q=S.filter(s=>!L[s[0]]&&SQ[s[0]]),h=S.filter(s=>!L[s[0]]&&!SQ[s[0]]);
  const g=(t,d,b)=>b?`<div class="shg"><h4>${t}</h4>${d?`<p class="fine" style="margin:0">${d}</p>`:''}<div class="shops">${b}</div></div>`:'';
- return g('이 상품 페이지로 바로 가기','',p.map(s=>a(s[0],L[s[0]],'pg','상품 페이지')).join(''))
+ const pl=priceList(x);
+ return (pl?`<div class="shg"><h4>판매처별 가격</h4>${pl}</div>`:'')
   +g('판매처에서 찾기',`“${esc(x.q)}” 검색 결과가 새 창으로 열립니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.`,q.map(s=>a(s[0],SQ[s[0]]+encodeURIComponent(x.q),'','검색')).join(''))
   +g('그 밖의 판매처','첫 화면으로 이동합니다.',h.map(s=>a(s[0],s[1],'','첫 화면')).join(''));
 };
@@ -1126,9 +1138,9 @@ function drawD(){
  const B1={
   info:()=>`<div class="two2"><div><div class="bx-i" style="${bgc(w.c)}">${art(x)}${fcx(x,2.6)}${x.fc&&x.t==='scale'&&!x.vf?'<button class="vw" id="vw" aria-pressed="false">전체 모습 보기</button>':''}</div>${g.length>1?`<div class="gal" id="gal">${g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
    <div><span class="bdg ${c}">${l}</span><h3 id="d-t">${esc(x.n)}</h3><p class="o">${esc(x.o)}</p>
-   <div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b><span>공식 페이지에 표기 없음</span>'}<button class="cmb" id="cmk" aria-pressed="${cmAll().includes(x.id)}">${cmAll().includes(x.id)?'✓ 비교함에 담김':'비교 담기'}</button></div>
+   <div class="bp">${bpOf(x,'<span>공식 페이지에 표기 없음</span>')}<button class="cmb" id="cmk" aria-pressed="${cmAll().includes(x.id)}">${cmAll().includes(x.id)?'✓ 비교함에 담김':'비교 담기'}</button></div>
    <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/재판|최초/.test(r[1])?' '+r[1]:''))).join('<br>'):'미확인'}</dd>${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.sd?`<dt>출하일</dt><dd>${esc(x.sd[x.sd.length-1])} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd>${lookOf(x).length?`<dt>외형</dt><dd><div class="lkt">${lookOf(x).map(([k,v])=>`<button data-lk="${k}" data-v="${esc(v)}" title="이 외형으로 찾기">${esc(LKN(k,v))}</button>`).join('')}</div></dd>`:''}</dl></div></div>`,
-  buy:()=>`<h3 id="d-t">${esc(x.n)}</h3><div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b>'}</div>${shopsOf(x)}<p class="fine">판매처 링크는 대가를 받지 않는 일반 링크입니다. 재고와 가격은 판매처에서 확인하세요.</p>`,
+  buy:()=>`<h3 id="d-t">${esc(x.n)}</h3><div class="bp">${bpOf(x)}</div>${shopsOf(x)}<p class="fine">판매처 링크는 대가를 받지 않는 일반 링크입니다. 재고와 가격은 판매처에서 확인하세요.</p>`,
   ph:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(x.n)}</h3><div class="phs">${g.map((u,i)=>`<img src="${esc(u)}" alt="${esc(x.n)} 사진 ${i+1}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div><p class="fine">사진 출처: 제조사 또는 공식 유통사 페이지</p>`,
   sim:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(w.n)}</h3><div class="grid">${sim.map(pc).join('')}</div>`,
   alike:()=>`<h3 id="d-t" style="margin-bottom:4px">${esc(x.n)}</h3><p class="fine" style="margin:0 0 10px">머리색·헤어스타일·의상·특징이 많이 겹치는 순서입니다.</p><div class="grid">${alike.map(pc).join('')}</div>`};

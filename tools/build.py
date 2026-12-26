@@ -10,7 +10,6 @@ D=json.load(open(P('data','products.json')))
 COL=json.load(open(P('data','collected.json'))) if os.path.exists(P('data','collected.json')) else {"items":{}}
 import statistics, datetime as _dt
 PM=json.load(open(P('data','price_model.json')))
-MUL={k:round(statistics.median(v),2) for k,v in PM['samples'].items()}
 TODAY=(_dt.datetime.now(_dt.timezone.utc)+_dt.timedelta(hours=9)).date()   # 한국 날짜
 ADS=bool(cfg.get('ads'))
 e=html.escape
@@ -128,6 +127,8 @@ _c=collections.Counter(x['n'] for x in D)
 for x in D:
     if _c[x['n']]>1: x['n']+=f" ({x['mks']})"
 from kq import query
+PRDAYS=21   # 판매처 가격은 확인한 지 이 날수가 지나면 보여 주지 않는다
+SOKNOWN=('히어로타임','호비랜드푸치')   # 검색 결과에 품절 표시를 하는 판매처. 나머지는 재고를 알 수 없다고 적는다
 try: SL=json.load(open(P('data','shoplinks.json')))
 except Exception: SL={}
 try: DEAD=set(json.load(open(P('data','linkcheck.json'))).get('dead',[]))
@@ -136,6 +137,9 @@ for x in D:
     x['q']=query(x,W[x['w']]['n'])
     lk={n:v for n,v in SL.get(x['id'],{}).items() if not n.startswith('_') and v['u'] not in DEAD}
     if lk: x['lk']={n:v['u'] for n,v in lk.items()}
+    # 판매처 가격: 판매처 → [판매가, 상태(0 판매 중, 1 품절, 2 재고 표시 없음), 확인한 날, 특전 표기 여부]
+    x['_pr']={n:[v['p'],1 if v.get('so') else 0 if n in SOKNOWN else 2,v['pt'],int('특전' in v['n'])] for n,v in lk.items()
+              if v.get('p') and (TODAY-_dt.date.fromisoformat(v['pt'])).days<=PRDAYS}
     am=[]
     for n,v in lk.items():   # 판매처 상품명에 적힌 국내 입고 시기
         m=re.search(r'\[(\d\d)년\s*(\d{1,2})월\s*입하\]',v['n']); m2=re.search(r'\((\d{1,2})월\s*입고\s*예정\)',v['n'])
@@ -148,6 +152,21 @@ for x in D:
     if am: x['am']=list(min(am)); x['ar']=f"{x['am'][0][:4]}년 {int(x['am'][0][5:])}월 ({x['am'][1]} 표기)"
     pn=re.search(r'/product/(\d+)',x.get('u',''))
     if pn and SHIP.get(pn[1]): x['sd']=SHIP[pn[1]]
+# 예측가 배수: 판매처에서 읽은 가격이 종류별로 10건 이상이면 그 중앙값을, 아니면 price_model.json의 표본을 쓴다
+for _k,_v in PM['samples'].items():
+    _b=statistics.median(_v)
+    _s=[round(p[0]/x['y'],2) for x in D if x['t']==_k and x.get('y') for p in x['_pr'].values() if .5<p[0]/x['y']/_b<2]
+    if len(_s)>=10:
+        PM['samples'][_k]=_s; PM['checked']=max([PM['checked']]+[p[2] for x in D if x['t']==_k for p in x['_pr'].values()])
+MUL={k:round(statistics.median(v),2) for k,v in PM['samples'].items()}
+_odd=[]
+for x in D:   # 정가로 본 값의 절반보다 싸거나 두 배보다 비싸면 예약금이나 다른 구성일 수 있어 쓰지 않는다
+    pr=x.pop('_pr')
+    if x.get('y'):
+        for n in [n for n,p in pr.items() if not .5<p[0]/(x['y']*MUL[x['t']])<2]: _odd.append((x['id'],n,pr.pop(n)[0],round(x['y']*MUL[x['t']])))
+    if pr: x['pr']=pr
+if _odd: print('정가와 크게 달라 뺀 판매처 가격:',len(_odd),_odd[:20])
+print('판매처 가격이 있는 상품:',sum(1 for x in D if x.get('pr')),'· 두 곳 이상:',sum(1 for x in D if len(x.get('pr',{}))>1))
 # 얼굴 위치와 외형 태그 (data/looks.json). 대표 사진이 바뀌면 좌표가 맞지 않으므로 사진 주소 끝자리가 같을 때만 쓴다
 try: LK=json.load(open(P('data','looks.json')))
 except Exception: LK={}
@@ -225,6 +244,28 @@ t=t.replace('<!--AD:top-->',' <div class="adb top">광고</div>' if ADS else '')
 t=t.replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
 shops=re.findall(r"\['([^']+)','(https?://[^']+)','([^']+)','([^']*)'\]",t)
 def won(x): return f"약 {round(x['y']*MUL[x['t']]/1000)*1000:,}원"
+def lowest(x):
+    """품절이 아닌 판매처의 가장 낮은 가격과 그 판매처들. templates/index.html 의 lowOf 와 같은 계산"""
+    v={n:p for n,p in x.get('pr',{}).items() if p[1]!=1}
+    if not v: return None
+    m=min(p[0] for p in v.values())
+    return m,[n for n,p in v.items() if p[0]==m],max(p[2] for p in v.values())
+def pricelist(x,links):
+    """판매처별 가격 목록. links: 판매처 → 상품 페이지 주소"""
+    pr=x.get('pr',{}); lo=lowest(x)
+    v=sorted(links,key=lambda n:(n not in pr,pr.get(n,[0,0])[1]==1,pr.get(n,[0])[0]))
+    r=[]
+    for n in v:
+        p=pr.get(n)
+        st=['판매 중','품절','재고는 판매처에서 확인'][p[1]] if p else '가격은 판매처에서 확인'
+        if p and p[3]: st+=' · 특전 표기 있음'
+        best=lo and p and p[1]!=1 and p[0]==lo[0] and len([1 for q in pr.values() if q[1]!=1])>1 and len({q[0] for q in pr.values() if q[1]!=1})>1
+        r.append(f'<li><a href="{e(links[n])}" rel="noopener" target="_blank"{" class=so" if p and p[1]==1 else ""}><span>{e(n)}<small>{e(st)}</small></span><b>{"<em>최저</em>" if best else ""}{f"{p[0]:,}원" if p else "보러 가기"}</b></a></li>')
+    a=[p[0] for p in pr.values() if p[1]!=1]
+    note='' if len(a)<2 else '살 수 있는 판매처의 가격이 모두 같습니다. ' if len(set(a))==1 else f'판매처에 따라 {max(a)-min(a):,}원 차이가 납니다. '
+    day=f"{md(max(p[2] for p in pr.values()))}까지 확인한 가격이며 " if pr else ''
+    return f'<ul class="prl">{"".join(r)}</ul>'+(f'<p class="f">{note}{day}배송비, 적립금, 쿠폰은 넣지 않았습니다. 구매 전 판매처에서 다시 확인하세요.</p>' if pr else '')
+def md(d): return f"{int(d[5:7])}월 {int(d[8:10])}일"
 def fmk(v): y,m=v.split('-'); return f"{y}년 {int(m)}월"
 def jo(w,a,b_):   # 받침에 맞는 조사
     ch=re.sub(r'[^0-9A-Za-z가-힣]','',w)[-1:] or '가'
@@ -250,20 +291,22 @@ for f in os.listdir(P('p')): os.remove(P('p',f))
 CSS=open(P('templates','product.css')).read()
 for x in D:
     w=W[x['w']]
-    price=f"{won(x)} <small>국내 판매 예측가</small>" if x.get('y') else '가격 미정'
+    lo=lowest(x)
+    price=f"{lo[0]:,}원 <small>판매처 {'최저가' if len({p[0] for p in x['pr'].values() if p[1]!=1})>1 else '판매가'} · {e(', '.join(lo[1]))}</small>" if lo else f"{won(x)} <small>국내 판매 예측가</small>" if x.get('y') else '가격 미정'
     rel=''.join(f"<li><b>{e(r[1])}</b> {e(fmk(r[0]))}</li>" for r in x['r']) or '<li>발매월 미확인</li>'
     feat=''.join(f"<li>{e(s)}</li>" for s in x.get('f',[]))
     sl=sorted([(n,)+shop_link(u,x,n) for n,u,c,_ in shops if c!='경품 중심' and n not in NOPE],key=lambda r:{'page':0,'search':1,'home':2}[r[2]])
     LB={'page':('pg','상품 페이지'),'search':('','에서 찾기'),'home':('hm','첫 화면')}
-    shop=''.join(f'<a href="{e(u)}" rel="noopener" target="_blank" class="{LB[k][0]}">{e(n)}<small>{LB[k][1]}</small></a>' for n,u,k in sl)
-    npg=sum(1 for r in sl if r[2]=='page')
+    shop=''.join(f'<a href="{e(u)}" rel="noopener" target="_blank" class="{LB[k][0]}">{e(n)}<small>{LB[k][1]}</small></a>' for n,u,k in sl if k!='page')
+    plist=pricelist(x,{n:u for n,u,k in sl if k=='page'}) if any(r[2]=='page' for r in sl) else ''
     kw=x['q']
     _n=TODAY; _m=(lambda s:(int(s[:4])-_n.year)*12+int(s[5:7])-_n.month)
     past=bool(x['r']) and _m(x['r'][-1][0])< -18
     ss=[("" if w['n']==x.get('c') else f"{w['n']}의 ")+f"{jo(x.get('c') or '캐릭터','을','를')} {jo(x['sl'] if x['t']=='scale' and x['sl']!='비율 미표기' else ('스케일 피규어' if x['t']=='scale' else x['ln']),'으로','로')} 만든 {x['mk']} 피규어입니다."]
     if x.get('h') or x.get('sc') or x.get('pt'):
         ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}입니다." if x.get('pt') else '입니다.') if x.get('sc') else ''])))
-    if x.get('y'): ss.append(f"국내 판매가는 {won(x)}으로 예상됩니다."+(f" 제조사 예약은 {x['dl']}에 마감{'됩니다' if x['dl']>=TODAY.isoformat() else '됐습니다'}." if x.get('dl') else ''))
+    if lo: ss.append(f"확인한 국내 판매처 가운데 가장 낮은 가격은 {lo[0]:,}원({', '.join(lo[1])})입니다.")
+    if x.get('y'): ss.append((f"국내 판매가는 {won(x)}으로 예상됩니다." if not lo else '')+(f" 제조사 예약은 {x['dl']}에 마감{'됩니다' if x['dl']>=TODAY.isoformat() else '됐습니다'}." if x.get('dl') else ''))
     ss.append(f"{'재판 ' if len(x['r'])>1 and '재판' in x['r'][-1][1] else ''}발매월: {fmk(x['r'][-1][0])}." if x['r'] else "발매월은 아직 공식 페이지에서 확인되지 않았고, 확인되면 갱신됩니다.")
     nsim=sum(1 for y in D if y['w']==x['w'] and y['id']!=x['id'])
     if nsim: ss.append(f"이 사이트에 같은 원작({w['n']}) 피규어가 {nsim}개 더 기록되어 있습니다.")
@@ -288,7 +331,7 @@ for x in D:
 <main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 또는 공식 유통사 페이지</p>' if gal else ''}</div>
 <div><small><a href="../w/{e(x['w'])}.html">{e(w['n'])}</a> · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에서 일정 보기</a><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
-<section class="sum" id="buy"><h2>{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div></section>
+<section class="sum" id="buy"><h2>{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{plist}{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div></section>
 <p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">공식 상품 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>
 <div class="gb">{summ}<section class="sum"><h2>발매 이력</h2><ul class="rl">{rel}</ul></section>{'<section class="sum"><h2>구성과 특징</h2><ul>'+feat+'</ul></section>' if feat else ''}</div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}{'<a href="#alike">비슷한 외형</a>' if lkh else ''}</nav>
@@ -308,7 +351,6 @@ TN=[('scale','스케일 피규어'),('figma','figma'),('nendo','넨도로이드'
 vol=lambda x: round(x['y']*MUL[x['t']]/1000)*1000
 last=lambda x: x['r'][-1][0] if x['r'] else ''
 def opened(x): return bool(x.get('dl')) and x['dl']>=TODAY.isoformat()
-def md(d): return f"{int(d[5:7])}월 {int(d[8:10])}일"
 def shipday(x,m=None):
     """그달의 제조사 출하일. 없으면 빈 문자열"""
     v=[d for d in x.get('sd',[]) if d[:7]==(m or last(x))]
@@ -399,7 +441,8 @@ pv=open(P('templates','privacy.html')).read().replace('{LOGO}',LOGO).replace('{M
 open(P('privacy.html'),'w').write(pv)
 ab=open(P('templates','about.html')).read()
 _t=collections.Counter(x['t'] for x in D); _y,_m,_d=PM['checked'].split('-')
-for k,v in {'LOGO':LOGO,'BASE':cfg['base'],'MAIL':f"{cfg['contact_user']}@{cfg['contact_host']}",'N':len(D),'S_ALL':sum(map(len,PM['samples'].values())),'CHECKED':f'{_y}년 {int(_m)}월 {int(_d)}일',
+_ps=sorted({n for x in D for n in x.get('pr',{})})
+for k,v in {'PSHOPS':', '.join(_ps) or '아직 없음','LOGO':LOGO,'BASE':cfg['base'],'MAIL':f"{cfg['contact_user']}@{cfg['contact_host']}",'N':len(D),'S_ALL':sum(map(len,PM['samples'].values())),'CHECKED':f'{_y}년 {int(_m)}월 {int(_d)}일',
             **{f'N_{a.upper()}':_t[a] for a in MUL},**{f'M_{a.upper()}':b for a,b in MUL.items()},**{f'S_{a.upper()}':len(b) for a,b in PM['samples'].items()}}.items(): ab=ab.replace('{'+k+'}',str(v))
 open(P('about.html'),'w').write(ab)
 print(f"built: {len(D)} products ({sum(1 for x in D if x.get('raw'))} raw), {len(W)} works")

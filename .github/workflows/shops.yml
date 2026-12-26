@@ -3,18 +3,22 @@ on:
   schedule:
     - cron: '43 5 * * *'   # 매일 14:43 (한국 시간), 수집 뒤
   workflow_dispatch:
+    inputs:
+      max_q:
+        description: '판매처마다 이번에 검색할 횟수 (10초에 한 번)'
+        default: '120'
   push:
     branches: [main]
     paths: ['tools/shops.py', 'tools/kq.py', 'data/search_ko.json', 'data/search_q.json', '.github/workflows/shops.yml']
 permissions:
   contents: write
 concurrency:
-  group: collect
+  group: collect-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +27,7 @@ jobs:
       - name: 판매처 검색 결과 읽기 (robots.txt 준수, 요청 간 10초)
         run: python tools/shops.py
         env:
-          SHOP_MAX_Q: '120'   # 판매처별로 10초에 한 번, 약 25분
+          SHOP_MAX_Q: ${{ inputs.max_q || '120' }}   # 판매처별로 10초에 한 번, 약 25분
           SHOP_DELAY: '10'
       - name: 사이트 다시 만들기
         run: python tools/build.py
