@@ -27,7 +27,7 @@ SHOPS = {
     '호비랜드푸치': 'https://www.hobbylandpuch.com',
 }
 SKIP_WORDS = ('넨도로이드돌', '넨도로이드 돌', '인형', '굿즈', '봉제', '중고', '랜덤', '러버', '마스코트', '아크릴', '키링', '쿠션', '플러스', '파츠', '교환', '특전만', '단품 특전',
-              '허기', '허깅', 'Huggy', '치비피규어', '쵸코푸니', '누들스토퍼', '룩업', '캔뱃지', '스탠드', '태피스트리', '머그', '리퍼', '파손')
+              '허기', '허깅', 'Huggy', '치비피규어', '쵸코푸니', '누들스토퍼', '룩업', '캔뱃지', '스탠드', '태피스트리', '머그', '리퍼', '파손', '데미지', '프라모델')
 
 
 def log(*a):
@@ -111,7 +111,7 @@ def prices(page):
 
 
 # 같은 뜻인데 판매처마다 다르게 적는 말을 하나로 맞춘다
-SAME = (('파자마', '잠옷'), ('제로그래비티', 'zerogravity'), ('10thanniversary', '10주년'), ('라이트노벨', '원작'), ('물장구', '물놀이'), ('switch', '스위치'), ('버니', '바니'), ('candy', '캔디'),
+SAME = (('양신금년', '춘절'), ('파자마', '잠옷'), ('제로그래비티', 'zerogravity'), ('10thanniversary', '10주년'), ('라이트노벨', '원작'), ('물장구', '물놀이'), ('switch', '스위치'), ('버니', '바니'), ('candy', '캔디'),
         ('vacation', '바캉스'), ('클리어마린캄', 'clearmarinecalm'), ('메모리얼로비', '메모리얼로비'), ('핼러윈', '할로윈'), ('신년', '새해'), ('에포트리스', 'effortless'), ('치어리더', '치어리딩'), ('웨딩드레스', '웨딩'))
 
 
@@ -232,6 +232,11 @@ def reject(x, name, n, basic, ratio, my_num):
     return None
 
 
+def odd_price(x, p):
+    """제조사 정가(엔)로 본 값의 절반보다 싸거나 두 배보다 비싸면 다른 상품으로 본다. 1엔당 9.4원은 tools/build.py가 구하는 중간 비율"""
+    return bool(p and x.get('y') and not .5 < p / (x['y'] * 9.4) < 2)
+
+
 def match(x, cands, why=None):
     why = why if why is not None else []
     key = norm(kq(x))
@@ -320,6 +325,9 @@ def main():
             cands = results(base, page)
             why = []
             m = match(x, cands, why)
+            if m and odd_price(x, got.get(m[0], (None,))[0]):
+                why.append((f'가격이 정가와 크게 다름({got[m[0]][0]}원)', m[1]))
+                m = None
             ent = L.setdefault(x['id'], {})
             if m:
                 ent.get('_tried', {}).pop(shop, None)
@@ -344,7 +352,7 @@ def main():
     BY = {x['id']: x for x in D}
     for pid, ent in L.items():
         for k in [k for k in ent if not k.startswith('_')]:
-            if pid in BY and not match(BY[pid], [('0', ent[k]['n'])]):
+            if pid in BY and (not match(BY[pid], [('0', ent[k]['n'])]) or odd_price(BY[pid], ent[k].get('p'))):
                 log('  재대조 실패 → 연결 해제', pid, k, ent[k]['n'])
                 ent.pop(k)
     # 판매처끼리 넨도로이드·figma 번호가 엇갈리면 그 상품은 전부 연결하지 않는다

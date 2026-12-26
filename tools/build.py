@@ -147,7 +147,7 @@ for x in D:
     if _c[x['n']]>1: x['n']+=f" ({x['mks']})"
 from kq import query
 PRDAYS=21   # 판매처 가격은 확인한 지 이 날수가 지나면 보여 주지 않는다
-SOKNOWN=('히어로타임','호비랜드푸치')   # 검색 결과에 품절 표시를 하는 판매처. 나머지는 재고를 알 수 없다고 적는다
+SOKNOWN=('매니아하우스','히어로타임','호비랜드푸치')   # 검색 결과에 품절 표시를 하는 판매처. 나머지는 재고를 알 수 없다고 적는다
 try: SL=json.load(open(P('data','shoplinks.json')))
 except Exception: SL={}
 try: DEAD=set(json.load(open(P('data','linkcheck.json'))).get('dead',[]))
@@ -179,10 +179,11 @@ for _k,_v in PM['samples'].items():
         PM['samples'][_k]=_s; PM['checked']=max([PM['checked']]+[p[2] for x in D if x['t']==_k for p in x['_pr'].values()])
 MUL={k:round(statistics.median(v),2) for k,v in PM['samples'].items()}
 _odd=[]
-for x in D:   # 정가로 본 값의 절반보다 싸거나 두 배보다 비싸면 예약금이나 다른 구성일 수 있어 쓰지 않는다
+for x in D:   # 정가로 본 값의 절반보다 싸거나 두 배보다 비싸면 다른 상품이나 예약금일 수 있어 쓰지 않는다
     pr=x.pop('_pr')
     if x.get('y'):
-        for n in [n for n,p in pr.items() if not .5<p[0]/(x['y']*MUL[x['t']])<2]: _odd.append((x['id'],n,pr.pop(n)[0],round(x['y']*MUL[x['t']])))
+        for n in [n for n,p in pr.items() if not .5<p[0]/(x['y']*MUL[x['t']])<2]: _odd.append((x['id'],n,pr.pop(n)[0],round(x['y']*MUL[x['t']]))); x['lk'].pop(n)   # 다른 상품일 가능성이 커서 연결도 뺀다
+        if 'lk' in x and not x['lk']: x.pop('lk')
     if pr: x['pr']=pr
 if _odd: print('정가와 크게 달라 뺀 판매처 가격:',len(_odd),_odd[:20])
 print('판매처 가격이 있는 상품:',sum(1 for x in D if x.get('pr')),'· 두 곳 이상:',sum(1 for x in D if len(x.get('pr',{}))>1))
@@ -324,7 +325,8 @@ CSS=open(P('templates','product.css')).read()
 for x in D:
     w=W[x['w']]
     lo=lowest(x)
-    price=f"{lo[0]:,}원 <small>판매처 {'최저가' if len({p[0] for p in x['pr'].values() if p[1]!=1})>1 else '판매가'} · {e(', '.join(lo[1]))}</small>" if lo else f"{won(x)} <small>국내 판매 예측가</small>" if x.get('y') else '가격 미정'
+    gone=min((p[0] for p in x.get('pr',{}).values()),default=0) if not lo else 0   # 확인한 곳이 모두 품절이면 품절 전 가격
+    price=f"{gone:,}원 <small>확인한 판매처 모두 품절 · 품절 전 가격</small>" if gone else f"{lo[0]:,}원 <small>판매처 {'최저가' if len({p[0] for p in x['pr'].values() if p[1]!=1})>1 else '판매가'} · {e(', '.join(lo[1]))}</small>" if lo else f"{won(x)} <small>국내 판매 예측가</small>" if x.get('y') else '가격 미정'
     rel=''.join(f"<li><b>{e(r[1])}</b> {e(fmk(r[0]))}</li>" for r in x['r']) or '<li>발매월 미확인</li>'
     feat=''.join(f"<li>{e(s)}</li>" for s in x.get('f',[]))
     sl=sorted([(n,)+shop_link(u,x,n) for n,u,c,_ in shops if c!='경품 중심' and n not in NOPE],key=lambda r:{'page':0,'search':1,'home':2}[r[2]])
@@ -338,7 +340,8 @@ for x in D:
     if x.get('h') or x.get('sc') or x.get('pt'):
         ss.append(' '.join(filter(None,[f"높이는 {x['h']}입니다." if x.get('h') else '', f"원형은 {x['sc']}" + (f", 채색은 {x['pt']}입니다." if x.get('pt') else '입니다.') if x.get('sc') else ''])))
     if lo: ss.append(f"확인한 국내 판매처 가운데 가장 낮은 가격은 {lo[0]:,}원({', '.join(lo[1])})입니다.")
-    if x.get('y'): ss.append((f"국내 판매가는 {won(x)}으로 예상됩니다." if not lo else '')+(f" 제조사 예약은 {x['dl']}에 마감{'됩니다' if x['dl']>=TODAY.isoformat() else '됐습니다'}." if x.get('dl') else ''))
+    if gone: ss.append(f"확인한 국내 판매처 {len(x['pr'])}곳에서는 품절입니다. 품절 전 가격은 {gone:,}원입니다.")
+    if x.get('y'): ss.append((f"국내 판매가는 {won(x)}으로 예상됩니다." if not lo and not gone else '')+(f" 제조사 예약은 {x['dl']}에 마감{'됩니다' if x['dl']>=TODAY.isoformat() else '됐습니다'}." if x.get('dl') else ''))
     ss.append(f"{'재판 ' if len(x['r'])>1 and '재판' in x['r'][-1][1] else ''}발매월: {fmk(x['r'][-1][0])}." if x['r'] else "발매월은 아직 공식 페이지에서 확인되지 않았고, 확인되면 갱신됩니다.")
     nsim=sum(1 for y in D if y['w']==x['w'] and y['id']!=x['id'])
     if nsim: ss.append(f"이 사이트에 같은 원작({w['n']}) 피규어가 {nsim}개 더 기록되어 있습니다.")

@@ -685,7 +685,7 @@ const won=x=>'약 '+krw(x).toLocaleString('ko-KR')+'원';
 const won0=n=>n.toLocaleString('ko-KR')+'원';
 /* 판매처 가격 x.pr: 판매처 → [판매가, 상태(0 판매 중, 1 품절, 2 재고 표시 없음), 확인한 날, 특전 표기]. tools/build.py 의 lowest, pricelist 와 같은 계산 */
 const lowOf=x=>{const v=Object.entries(x.pr||{}).filter(([,p])=>p[1]!==1);if(!v.length)return null;const m=Math.min(...v.map(([,p])=>p[0]));return{p:m,s:v.filter(([,p])=>p[0]===m).map(([n])=>n),d:new Set(v.map(([,p])=>p[0])).size>1}};
-const bpOf=(x,no='')=>{const l=lowOf(x);return l?`<b>${won0(l.p)}</b><span>판매처 ${l.d?'최저가':'판매가'} · ${esc(l.s.join(', '))}</span>`:x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:`<b style="font-size:20px">가격 미정</b>${no}`};
+const bpOf=(x,no='')=>{const l=lowOf(x);return l?`<b>${won0(l.p)}</b><span>판매처 ${l.d?'최저가':'판매가'} · ${esc(l.s.join(', '))}</span>`:x.pr?`<b>${won0(Math.min(...Object.values(x.pr).map(p=>p[0])))}</b><span>확인한 판매처 모두 품절 · 품절 전 가격</span>`:x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:`<b style="font-size:20px">가격 미정</b>${no}`};
 const priceList=x=>{
  const L=x.lk||{},P=x.pr||{},l=lowOf(x),v=Object.keys(L).sort((a,b)=>!P[a]-!P[b]||(P[a]?(P[a][1]===1)-(P[b][1]===1)||P[a][0]-P[b][0]:0));if(!v.length)return'';
  const r=v.map(n=>{const p=P[n],s=(p?['판매 중','품절','재고는 판매처에서 확인'][p[1]]:'가격은 판매처에서 확인')+(p&&p[3]?' · 특전 표기 있음':'');
@@ -931,7 +931,7 @@ function cmDraw(){
  const mm=x=>{const m=(x.h||'').match(/(\d{2,4})\s*mm/);return m?+m[1]:0},best=(f,g,t)=>{const v=X.map(f).filter(Boolean),b=v.length>1&&new Set(v).size>1?g(...v):null;return x=>b!==null&&f(x)===b?`<em>${t}</em>`:''};
  const lp=best(x=>lowOf(x)?.p||0,Math.min,'가장 저렴'),lo=best(x=>x.y?krw(x):0,Math.min,'가장 저렴'),hi=best(mm,Math.max,'가장 큼'),tr=(t,f)=>`<tr><th scope="row">${t}</th>${X.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`;
  $('cmo').innerHTML=`<div class="cmx" style="--n:${X.length}"><table><thead><tr><td></td>${X.map(x=>`<td><button class="im" data-id="${x.id}" aria-label="${esc(x.n)} 열기">${fcx(x,2.6)}</button><span class="nmx">${esc(x.n)}</span><button class="rmx" data-cx="${x.id}">빼기</button></td>`).join('')}</tr></thead><tbody>`+
-  tr('판매처 최저가',x=>{const l=lowOf(x);return l?won0(l.p)+lp(x)+`<br><small>${esc(l.s.join(', '))}</small>`:'확인된 곳 없음'})+tr('예측가',x=>x.y?won(x)+lo(x):'미정')+tr('제조사 정가',x=>x.y?'¥'+x.y.toLocaleString('ko-KR'):'미정')+tr('발매',x=>esc(when(x)))+tr('예약 마감',x=>isOpen(x)?esc(x.dl.replace(/-/g,'.')):'-')+tr('높이',x=>esc(x.h||'미확인')+hi(x))+tr('스케일',x=>esc(x.sl))+tr('원작',x=>esc(W[x.w].n))+tr('제조사',x=>esc(x.mk))+tr('원형',x=>esc(x.sc||'미확인'))+tr('채색',x=>esc(x.pt||'미확인'))+tr('외형',x=>esc(lookOf(x).filter(k=>k[0]!=='b').map(k=>LKN(...k)).join(' · ')||'-'))+'</tbody></table></div>';
+  tr('판매처 최저가',x=>{const l=lowOf(x);return l?won0(l.p)+lp(x)+`<br><small>${esc(l.s.join(', '))}</small>`:x.pr?'모두 품절':'확인된 곳 없음'})+tr('예측가',x=>x.y?won(x)+lo(x):'미정')+tr('제조사 정가',x=>x.y?'¥'+x.y.toLocaleString('ko-KR'):'미정')+tr('발매',x=>esc(when(x)))+tr('예약 마감',x=>isOpen(x)?esc(x.dl.replace(/-/g,'.')):'-')+tr('높이',x=>esc(x.h||'미확인')+hi(x))+tr('스케일',x=>esc(x.sl))+tr('원작',x=>esc(W[x.w].n))+tr('제조사',x=>esc(x.mk))+tr('원형',x=>esc(x.sc||'미확인'))+tr('채색',x=>esc(x.pt||'미확인'))+tr('외형',x=>esc(lookOf(x).filter(k=>k[0]!=='b').map(k=>LKN(...k)).join(' · ')||'-'))+'</tbody></table></div>';
 }
 function cmOpen(){cmDraw();$('cmv').classList.add('on');document.body.style.overflow='hidden';$('cmh').focus({preventScroll:true})}
 function cmHide(){if(!$('cmv').classList.contains('on'))return;$('cmv').classList.remove('on');document.body.style.overflow='';cmPush=false}
@@ -1066,6 +1066,7 @@ const PR=[['p1','1만원 미만',v=>v<10000],['p2','1만~5만원',v=>v>=10000&&v
 const y0=x=>x.r.length&&!/재판|이전/.test(x.r[0][1])?x.r[0][0].slice(0,4):'';   /* 첫 발매가 확인된 상품만 */
 const FS=[
  ['st','발매 상태',[['up','예약 중'],['re','재판 예약 중'],['so','발매 예정'],['rp','재판 예정'],['done','발매됨'],['unk','일정 미정']],x=>st(x)[0]],
+ ['bu','국내 판매처 재고',[['1','판매 중인 곳 있음'],['0','확인한 곳 모두 품절']],x=>x.pr?(lowOf(x)?'1':'0'):''],
  ['rn','재판 기록',[['1','재판 1번'],['2','재판 2번'],['3','재판 3번 이상'],['0','재판 기록 없음']],x=>x.rn===undefined?'':x.rn>2?'3':''+x.rn],
  ['t','라인업',Object.entries(TN),x=>x.t],
  ['w','원작',Object.keys(W).map(k=>[k,W[k].n]),x=>x.w],
