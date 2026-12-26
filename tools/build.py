@@ -79,9 +79,18 @@ for pid,it in sorted(COL['items'].items()):
     if it.get('images'): x['g']=pick_photos(it['images'],it.get('image',''))
     D.append(x)
 
+# 굿스마일 밖의 상품: 직접 확인해 적은 목록 (manual_photo: 공식 사진이 있는 것). 파일을 지우면 그 묶음이 통째로 빠진다
+for _f in ('manual_photo.json',):
+    if not os.path.exists(P('data',_f)): continue
+    for it in json.load(open(P('data',_f))):
+        if it['u'].rstrip('/') in known: continue
+        ser=it.pop('series'); sk=SK.get(ser,{}); k=sk.get('key') or slug(ser)
+        W.setdefault(k,{'n':sk.get('n',ser),'s':'원작','c':color(ser),'k':ser})
+        D.append({'t':'scale','k':'','raw':True,**it,'w':k})
+
 json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
 if PENDING: print('번역 대기(사이트 미게시):',len(PENDING))
-MKKO={'KADOKAWA':'카도카와','Aniplex':'애니플렉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
+MKKO={'Myethos':'미토스','UNION CREATIVE':'유니온 크리에이티브','KADOKAWA':'카도카와','Aniplex':'애니플렉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
  'DMM Factory':'DMM 팩토리','MEIFA (Solarain)':'솔라레인','Infinity Studio':'인피니티 스튜디오','Miyuki':'미유키','KLOCKWORX':'클락웍스','Luminous Box':'루미너스 박스','WAVE':'웨이브','WING':'윙','Yostar Shop':'요스타 샵','INTELLIGENT SYSTEMS':'인텔리전트 시스템즈'}
 def tidy(x):
     x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')
@@ -270,14 +279,14 @@ for x in D:
 <link rel="canonical" href="{cfg['base']}/p/{x['id']}.html">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a></div></header>
-<main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 공식 페이지</p>' if gal else ''}</div>
+<main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 또는 공식 유통사 페이지</p>' if gal else ''}</div>
 <div><small><a href="../w/{e(x['w'])}.html">{e(w['n'])}</a> · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에서 일정 보기</a><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 <section class="sum" id="buy"><h2>{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div></section>
-<p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">제조사 공식 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>
+<p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">공식 상품 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>
 <div class="gb">{summ}<section class="sum"><h2>발매 이력</h2><ul class="rl">{rel}</ul></section>{'<section class="sum"><h2>구성과 특징</h2><ul>'+feat+'</ul></section>' if feat else ''}</div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}{'<a href="#alike">비슷한 외형</a>' if lkh else ''}</nav>
-<section class="w det" id="det"><h2>상세 사진 <small>제조사 공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
+<section class="w det" id="det"><h2>상세 사진 <small>공식 사진 {nimg}장</small></h2><div class="stack">{det or '<p class="f">공식 사진이 아직 없습니다.</p>'}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div><p class="f"><a href="../w/{e(x["w"])}.html">{e(w["n"])} 피규어 {nsim+1}개 모두 보기</a></p></section>' if simh else ''}
 {f'<section class="w" id="alike"><h2>비슷한 외형의 피규어 <small>머리색·의상·특징 기준</small></h2><div class="cds">{lkh}</div></section>' if lkh else ''}
 {'<div class="w ads"><div class="adb">광고</div><div class="adb">광고</div></div>' if ADS else ''}
