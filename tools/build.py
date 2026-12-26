@@ -79,8 +79,8 @@ for pid,it in sorted(COL['items'].items()):
     if it.get('images'): x['g']=pick_photos(it['images'],it.get('image',''))
     D.append(x)
 
-# 굿스마일 밖의 상품: 직접 확인해 적은 목록 (manual_photo: 공식 사진이 있는 것, manual_nophoto: 제조사가 사진 사용을 막아 정보와 공식 링크만 싣는 것). 파일을 지우면 그 묶음이 통째로 빠진다
-for _f in ('manual_photo.json','manual_nophoto.json'):
+# 굿스마일 밖의 상품: 공식 사진이 있는 것만 직접 확인해 적은 목록. 사진 사용을 막은 제조사(코토부키야·후류·프라임1 스튜디오·알터·애니플렉스 온라인몰)의 상품은 싣지 않는다
+for _f in ('manual_photo.json',):
     if not os.path.exists(P('data',_f)): continue
     for it in json.load(open(P('data',_f))):
         if it['u'].rstrip('/') in known: continue
@@ -88,6 +88,11 @@ for _f in ('manual_photo.json','manual_nophoto.json'):
         k=sk.get('key') or next((a for a,b in W.items() if b['n']==nm),None) or slug(ser)
         W.setdefault(k,{'n':nm,'s':'원작','c':color(ser),'k':ser})
         D.append({'t':'scale','k':'','raw':True,**it,'w':k})
+
+# 사진이 없는 상품은 싣지 않는다
+_np=[x['id'] for x in D if not x.get('img')]
+if _np: print('사진이 없어 뺀 상품:',len(_np),_np[:20])
+D=[x for x in D if x.get('img')]
 
 json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
 if PENDING: print('번역 대기(사이트 미게시):',len(PENDING))
@@ -219,7 +224,6 @@ t=t.replace('/*MUL*/{}',j(MUL)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
 t=t.replace('<!--AD:top-->',' <div class="adb top">광고</div>' if ADS else '').replace('<!--AD:mid-->','<div class="wrap"><div class="adb" style="margin-top:22px">광고</div></div>' if ADS else '')
 t=t.replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
 shops=re.findall(r"\['([^']+)','(https?://[^']+)','([^']+)','([^']*)'\]",t)
-NOPIC='이 제조사는 허락 없이 사진을 싣지 못하게 하고 있어 사진을 보여 드리지 않습니다. 사진은 공식 상품 정보에서 볼 수 있습니다.'
 def won(x): return f"약 {round(x['y']*MUL[x['t']]/1000)*1000:,}원"
 def fmk(v): y,m=v.split('-'); return f"{y}년 {int(m)}월"
 def jo(w,a,b_):   # 받침에 맞는 조사
@@ -272,7 +276,7 @@ for x in D:
     lkh=''.join(f'<a class="cd" href="{e(y["id"])}.html"><span class="ci">{cimg(y)}</span><b>{e(y["n"])}</b><span>{won(y) if y.get("y") else "가격 미정"}</span></a>' for y in alike(x))
     desc=f"{x['n']} — {w['n']} {x['ln']}. "+(f"국내 예상가 {won(x)}. " if x.get('y') else '')+(f"발매 {fmk(x['r'][-1][0])}." if x['r'] else '')
     rows=[('원작',w['n']),('캐릭터',x.get('c') or '미확인'),('라인업',x['ln']),('스케일',x['sl']),('크기',x.get('h','미확인')),('원형',x.get('sc','미확인')),('채색',x.get('pt','미확인')),('제조사',x['mk'])]+([('제조사 정가',f"¥{x['y']:,}")] if x.get('y') else [])+([('예약 마감',x['dl']+' (제조사 기준)')] if x.get('dl') else [])+([('출하일',x['sd'][-1]+' (제조사 기준)')] if x.get('sd') else [])+([('국내 입고',x['ar'])] if x.get('ar') else [])+([('외형',' · '.join(looktext(x)))] if looktext(x) else [])
-    img=(face(x,2.6,x['n'],False)+(f'<button class="vw" id="vw" aria-pressed="false" data-u="{e(mainpic(x))}">전체 모습 보기</button>' if 'fc' in x and x['t']=='scale' and not x.get('vf') else '')) if x.get('img') else f'<p class="f" style="position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;margin:0">{NOPIC}<a href="{e(x["u"])}" rel="noopener" target="_blank" style="margin-top:12px">공식 페이지에서 사진 보기</a></p>'
+    img=face(x,2.6,x['n'],False)+(f'<button class="vw" id="vw" aria-pressed="false" data-u="{e(mainpic(x))}">전체 모습 보기</button>' if 'fc' in x and x['t']=='scale' and not x.get('vf') else '')
     gal=''.join(f'<button data-g="{e(u)}" aria-label="사진 {i+1}"><img src="{e(u)}" alt="{e(x["n"])} 사진 {i+1}" loading="lazy" referrerpolicy="no-referrer"></button>' for i,u in enumerate(x.get('g',[]))) if len(x.get('g',[]))>1 else ''
     page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(x['n'])} | 피규어리</title><meta name="description" content="{e(desc)}">
@@ -288,7 +292,7 @@ for x in D:
 <p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">공식 상품 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>
 <div class="gb">{summ}<section class="sum"><h2>발매 이력</h2><ul class="rl">{rel}</ul></section>{'<section class="sum"><h2>구성과 특징</h2><ul>'+feat+'</ul></section>' if feat else ''}</div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}{'<a href="#alike">비슷한 외형</a>' if lkh else ''}</nav>
-<section class="w det" id="det"><h2>상세 사진 <small>공식 사진 {nimg}장</small></h2><div class="stack">{det or f'<p class="f">{NOPIC}</p>'}</div></section>
+<section class="w det" id="det"><h2>상세 사진 <small>공식 사진 {nimg}장</small></h2><div class="stack">{det}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div><p class="f"><a href="../w/{e(x["w"])}.html">{e(w["n"])} 피규어 {nsim+1}개 모두 보기</a></p></section>' if simh else ''}
 {f'<section class="w" id="alike"><h2>비슷한 외형의 피규어 <small>머리색·의상·특징 기준</small></h2><div class="cds">{lkh}</div></section>' if lkh else ''}
 {'<div class="w ads"><div class="adb">광고</div><div class="adb">광고</div></div>' if ADS else ''}
