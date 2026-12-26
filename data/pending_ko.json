@@ -14,6 +14,11 @@
   "series": "Danganronpa V3: Killing Harmony",
   "type": "nendo"
  },
+ "1137483": {
+  "name": "Nendoroid Haruhi Suzumiya 2.0",
+  "series": "The Melancholy of Haruhi Suzumiya",
+  "type": "nendo"
+ },
  "1137488": {
   "name": "figma Bridget",
   "series": "GUILTY GEAR -STRIVE",
@@ -34,6 +39,16 @@
   "series": "Gushing over Magical Girls",
   "type": "figma"
  },
+ "1137793": {
+  "name": "Kaori Miyazono -Again- 1/7 Scale Figure",
+  "series": "Your Lie in April",
+  "type": "scale"
+ },
+ "1137931": {
+  "name": "Nendoroid Rintaro Okabe 2.0",
+  "series": "STEINS;GATE",
+  "type": "nendo"
+ },
  "1137995": {
   "name": "figma Noa Ushio",
   "series": "Blue Archive",
@@ -48,6 +63,21 @@
   "name": "figma Stocking: Angel ver.",
   "series": "New PANTY & STOCKING with GARTERBELT",
   "type": "figma"
+ },
+ "1138041": {
+  "name": "Nendoroid Shiina Yuika",
+  "series": "NIJISANJI",
+  "type": "nendo"
+ },
+ "1138145": {
+  "name": "Nendoroid Phainon",
+  "series": "Honkai: Star Rail",
+  "type": "nendo"
+ },
+ "1138195": {
+  "name": "Skadi: Waverider WR04 Ver.",
+  "series": "Arknights",
+  "type": "scale"
  },
  "1138279": {
   "name": "\"Re:ZERO -Starting Life in Another World-\" Rem Combat Outfit Ver.",
@@ -87,6 +117,11 @@
  "1139107": {
   "name": "Nendoroid Komaro Michinoku",
   "series": "There is Also a Hole in the Student Organization!",
+  "type": "nendo"
+ },
+ "1139156": {
+  "name": "Nendoroid Hatsune Miku: Cantarella Ver.",
+  "series": "Character Vocal Series 01: Hatsune Miku",
   "type": "nendo"
  },
  "1139157": {
