@@ -1,23 +1,42 @@
 {
  "symphony25": {
-  "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+  "_tried": {},
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21564",
+   "n": "[27년10월입하]굿스마일 하츠네 미쿠 G.S.Collection [SC] 하츠네 미쿠 심포니 2025 삿포로 공연Ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=24724",
+   "n": "[예약판매] GSC 보컬로이드 하츠네미쿠 심포니 2025 삿포로 공연 Ver. 8721",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=74524",
+   "n": "굿스마일컴퍼니 GS컬렉션 하츠네 미쿠 심포니 2025 삿포로 공연Ver.",
+   "t": "2026-12-26"
   }
  },
  "blooming25": {
   "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+   "히어로타임": "2026-12-26"
+  },
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19492",
+   "n": "[26년7월입하]굿스마일 캐릭터보컬시리즈01 하츠네미쿠 JAPAN LIVE TOUR 2025 ～BLOOMING~",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21447",
+   "n": "[예약판매] 보컬로이드 하츠네미쿠 JAPAN LIVE TOUR 2025 ~BLOOMING~ 굿스마일 2063",
+   "t": "2026-12-26"
   }
  },
  "smilefuture": {
   "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "호비랜드푸치": "2026-12-26"
   }
  },
  "beauty": {
@@ -42,10 +61,21 @@
   }
  },
  "g1144476": {
-  "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+  "_tried": {},
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=22531",
+   "n": "[28년1월입하]굿스마일상하이 승리의여신 니케 블랑 포츈 익스프레스",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26604",
+   "n": "[예약판매] 샵특전 승리의여신니케 블랑 포츈 익스프레스 굿스마일상하이 [MH특전] 7350",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=77930",
+   "n": "굿스마일아츠 상하이 승리의여신니케 블랑 포츈 익스프레스 1/7 완성품 피규어(샵특전)",
+   "t": "2026-12-26"
   }
  },
  "g1146921": {
@@ -57,9 +87,9 @@
  },
  "g1147013": {
   "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "호비랜드푸치": "2026-12-26"
   }
  },
  "mm2024": {
@@ -96,9 +126,16 @@
    "n": "[예약판매] 피그마 630 블루아카이브 하야세유우카 재판",
    "t": "2026-12-19"
   },
-  "_tried": {
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+  "_tried": {},
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21249",
+   "n": "[27년2월입하]맥스펙토리 figma(피그마)블루아카이브 하야세유우카(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=73334",
+   "n": "맥스팩토리 피그마 블루 아카이브 하야세 유우카(재판)",
+   "t": "2026-12-26"
   }
  },
  "seia": {
@@ -154,9 +191,16 @@
    "n": "[예약판매] 피그마 715 패배히로인이너무많아 야나미안나",
    "t": "2026-12-19"
   },
-  "_tried": {
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+  "_tried": {},
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=22751",
+   "n": "[27년12월입하]굿스마일 figma(피그마) 패배 히로인이 너무 많아! 야나미 안나",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=78488",
+   "n": "굿스마일컴퍼니 피그마 패배히로인이너무많아 야나미안나",
+   "t": "2026-12-26"
   }
  },
  "g1143798": {
@@ -188,30 +232,61 @@
  },
  "g1143934": {
   "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+   "히어로타임": "2026-12-26",
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26822",
+   "n": "[예약판매] 넨도로이드 2302 초가구야공주! 카구야",
+   "t": "2026-12-26"
   }
  },
  "g1143936": {
   "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26823",
+   "n": "[예약판매] 넨도로이드 3203 초가구야공주! 사카요리이로하",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=78180",
+   "n": "굿스마일컴퍼니 넨도로이드 우주공주카구야! 사카요리이로하",
+   "t": "2026-12-26"
   }
  },
  "g1143941": {
-  "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+  "_tried": {},
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26596",
+   "n": "[예약판매] 넨도로이드 3182 블루아카이브 텐도케이",
+   "t": "2026-12-26"
+  },
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=22543",
+   "n": "[27년5월입하]굿스마일 넨도로이드 3182 블루아카이브 텐도 케이(특전)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=77920",
+   "n": "굿스마일컴퍼니 넨도로이드 블루아카이브 텐도케이",
+   "t": "2026-12-26"
   }
  },
  "g1143942": {
   "_tried": {
-   "매니아하우스": "2026-12-19",
-   "히어로타임": "2026-12-19",
-   "호비랜드푸치": "2026-12-19"
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26824",
+   "n": "[예약판매] 넨도로이드 3204 초가구야공주! 루나미야치요",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=78181",
+   "n": "굿스마일컴퍼니 넨도로이드 우주공주카구야 루나미야치요",
+   "t": "2026-12-26"
   }
  },
  "g10118": {
@@ -6655,13 +6730,15 @@
  "g1139582": {
   "_tried": {
    "호비랜드푸치": "2026-12-25",
-   "히어로타임": "2026-12-25"
+   "히어로타임": "2026-12-25",
+   "매니아하우스": "2026-12-26"
   }
  },
  "g1139826": {
   "_tried": {
    "호비랜드푸치": "2026-12-25",
-   "히어로타임": "2026-12-25"
+   "히어로타임": "2026-12-25",
+   "매니아하우스": "2026-12-26"
   }
  },
  "g1139829": {
@@ -6674,6 +6751,11 @@
    "u": "https://www.herotime.co.kr/product/detail.html?product_no=73175",
    "n": "(입고완료)굿스마일컴퍼니 넨도로이드 캐릭터보컬시리즈01 하츠네미쿠 심해소녀Ver.",
    "t": "2026-12-25"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=22072",
+   "n": "[입고완료] 넨도로이드 2925 보컬로이드 하츠네미쿠 심해소녀 Ver.",
+   "t": "2026-12-26"
   }
  },
  "g1139831": {
@@ -6681,11 +6763,1402 @@
    "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=1081",
    "n": "[입고완료]굿스마일 컴퍼니 넨도로이드 [사쿠라 미쿠다요]",
    "t": "2026-12-25"
+  },
+  "_tried": {
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
   }
  },
  "g1140103": {
   "_tried": {
-   "호비랜드푸치": "2026-12-25"
+   "호비랜드푸치": "2026-12-25",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21124",
+   "n": "[입고완료] 피그마 664 그리드맨유니버스 타카라다릿카 그리드맨유니버스 ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "u1475": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=70455",
+   "n": "유니온 크리에이티브 1/6 리아나 메이드Ver. illustrated by 리이츄",
+   "t": "2026-12-26"
+  }
+ },
+ "u1515": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1516": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23287",
+   "n": "[예약판매] 아이돌마스터샤이니컬러즈 오사키텐카 갈디엔 아메지스트 ver. 유니온 6907",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=72094",
+   "n": "유니온 크리에이티브 아이돌마스터 샤이니컬러즈 오사키 텐카 갈디엔 아메지스트Ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "u1517": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23405",
+   "n": "[예약판매] 아이돌마스터샤이니컬러즈 쿠와야마치유키 갈디엔 화이트펄 ver. 유니온 6846",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=72091",
+   "n": "유니온 크리에이티브 아이돌마스터 샤이니컬러즈 쿠와야마 치유키 갈디엔 화이트펄Ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "u1519": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23278",
+   "n": "[4월이후로발매연기] 벽람항로 스킬라 경장 ver. 유니온 6921",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=71784",
+   "n": "유니온 크리에이티브 벽람항로 스킬라 경장 Ver. 1/6 완성품",
+   "t": "2026-12-26"
+  }
+ },
+ "u1544": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23959",
+   "n": "[예약판매] 수호캐릭터 캐릭캐릭체인지 히나모리아무 채아무 애뮬릿 엔젤 ver. 유니온 8123",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=72834",
+   "n": "유니온크리에이티브 1/6 캐릭캐릭체인지 히나모리 아무 애뮬릿 엔젤 Ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "u1545": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=72607",
+   "n": "유니온 크리에이티브 1/6 최애의아이 호시노 루비 고양이 메이드ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "u1566": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=22789",
+   "n": "[입고완료][한국총판] 박스데미지 특전포함 명일방주 아미야 시간의화환 ver. 미토스 1691",
+   "t": "2026-12-26"
+  }
+ },
+ "u1572": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21017",
+   "n": "[27년2월입하]미토스 Gift+ 원신 스커크 행복의모임 ver.",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1574": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1584": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21277",
+   "n": "[27년5월입하]미토스 붕괴3rd 엘리시아 안녕 사랑의엘프ver.(특전포함)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=24291",
+   "n": "[예약판매][한국총판] 특전포함 붕괴3rd 엘리시아 안녕 사랑의엘프 ver. 미토스 2146",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=73405",
+   "n": "미토스 붕괴3rd 1/7 엘리시아 안녕 사랑의엘프ver.(특전포함)",
+   "t": "2026-12-26"
+  }
+ },
+ "u1599": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21398",
+   "n": "[27년3월입하]미토스 Gift+ 붕괴 스타레일 키레네 멋진휴일 ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=24440",
+   "n": "[예약판매][한국총판] Gift+ 붕괴 스타레일 키레네 멋진휴일 ver. 미토스 0562",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=73701",
+   "n": "미토스 Gift+ 붕괴 스타레일 키레네 멋진휴일 ver",
+   "t": "2026-12-26"
+  }
+ },
+ "u1630": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=24735",
+   "n": "[예약판매][한국총판] 특전포함 명일방주 켈시 에스페란타 미토스 1820",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=74402",
+   "n": "미토스 1/7 명일방주 켈시 에스페란타(특전포함)",
+   "t": "2026-12-26"
+  }
+ },
+ "u1649": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21646",
+   "n": "[27년8월입하]미토스 Gift+ 젠레스존제로 엘렌조 화려한산책Ver",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25032",
+   "n": "[예약판매][한국총판] Gift+ 젠레스존제로 엘렌조 화려한산책Ver 미토스 1851",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=75055",
+   "n": "미토스 Gift+ 젠레스존제로 엘렌조 화려한산책Ver",
+   "t": "2026-12-26"
+  }
+ },
+ "u1670": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21840",
+   "n": "[27년9월입하]미토스 Gift+ 리버스1999 메디슨포켓",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25278",
+   "n": "[예약판매][한국총판] Gift+ 리버스1999 메디슨포켓 미토스 1875",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=75634",
+   "n": "미토스 Gift+ 리버스1999 메디슨포켓",
+   "t": "2026-12-26"
+  }
+ },
+ "u1671": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1672": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21841",
+   "n": "[27년9월입하]미토스 Gift+ 명일방주 에이야퍄들라 그후의이야기ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25274",
+   "n": "[예약판매][한국총판] Gift+ 명일방주 에이야퍄들라 그후의이야기ver. 미토스 1868",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=75633",
+   "n": "미토스 Gift+ 명일방주 에이야퍄들라 그후의이야기ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "u1673": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21814",
+   "n": "[27년8월입하]미토스 붕괴스타레일 Gift+ 파이논 열차주유기Ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25253",
+   "n": "[예약판매][한국총판] Gift+ 붕괴 스타레일 파이논 열차순유 ver. 미토스 4286",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1705": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25671",
+   "n": "[예약판매][총판] 학원아이돌마스터 츠키무라테마리 유니온 6853",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=76441",
+   "n": "유니온크리에이티브 1/6 학원아이돌마스터 츠키무라테마리",
+   "t": "2026-12-26"
+  }
+ },
+ "u1707": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25657",
+   "n": "[예약판매][총판] 마도정병의슬레이브2 야마시로렌 유니온 8772",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=76389",
+   "n": "유니온크리에이티브 마도정병의슬레이브2 야마시로렌",
+   "t": "2026-12-26"
+  }
+ },
+ "u1715": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1728": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1739": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=22119",
+   "n": "[27년10월발매]미토스 Gift+ 명일방주 켈시 시간의흔적ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=25849",
+   "n": "[예약판매][한국총판] Gift+ 명일방주 켈시 시간의흔적ver. 미토스 1936",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=76695",
+   "n": "미토스 1/8 Gift+ 명일방주 켈시 시간의흔적ver",
+   "t": "2026-12-26"
+  }
+ },
+ "u1742": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1750": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26411",
+   "n": "[예약판매][총판] 데이트어라이브 토비이치오리가미 정령 ver. 유니온 8086",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=77626",
+   "n": "유니온크리에이티브 데이트어라이브 토비이치오리가미 정령 ver",
+   "t": "2026-12-26"
+  }
+ },
+ "u1776": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=22445",
+   "n": "[27년10월입하]미토스 원신Gift+ 산드로네 경수의 해명Ver.",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1778": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1779": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "u1789": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=22505",
+   "n": "[27년11월입하]미토스 Gift+ 붕괴 스타레일 단항 열차여행기 ver",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=26554",
+   "n": "[예약판매][한국총판] Gift+ 붕괴 스타레일 단항 열차여행기 ver. 미토스 2518",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=77881",
+   "n": "미토스 Gift+ 붕괴 스타레일 단항 열차여행기 ver",
+   "t": "2026-12-26"
+  }
+ },
+ "g1140104": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1140236": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19291",
+   "n": "[26년10월입하]맥스팩토리 figma(피그마) 그비스크돌은사랑을한다 키타가와 마린",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=68502",
+   "n": "(입고완료)맥스팩토리 figma(피그마) 그비스크돌은사랑을한다 키타가와 마린",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1140237": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19481",
+   "n": "[입고완료]맥스펙토리 figma(피그마) 봇치더록 고토 히토리",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=73172",
+   "n": "(입고완료)맥스팩토리 figma(피그마) 봇치더록 고토 히토리",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21451",
+   "n": "[입고완료] 피그마 667 봇치더락 고토히토리",
+   "t": "2026-12-26"
+  }
+ },
+ "g1140319": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=71961",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 도묘필기 해우신",
+   "t": "2026-12-26"
+  }
+ },
+ "g1140320": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=71962",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 도묘필기 흑안경",
+   "t": "2026-12-26"
+  }
+ },
+ "g1140363": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1140364": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1140464": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=4745",
+   "n": "[입고완료] 넨도로이드 \"리틀위치 아카데미아\" 다이애나 캐번디시",
+   "t": "2026-12-26"
+  }
+ },
+ "g1140491": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19387",
+   "n": "[입고완료]맥스팩토리 figma(피그마) 홀로라이브 프로덕션 시라카미 후부키",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=68755",
+   "n": "(입고완료)맥스팩토리 figma(피그마) 홀로라이브 프로덕션 시라카미 후부키",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21320",
+   "n": "[입고완료] 피그마 홀로라이브 시라카미후부키 5094",
+   "t": "2026-12-26"
+  }
+ },
+ "g1140971": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20215",
+   "n": "[입고완료]맥스팩토리 피그마 블루아카이브 리쿠하치마 아루",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=70768",
+   "n": "(입고완료)맥스팩토리 피그마 블루아카이브 리쿠하치마 아루",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=22565",
+   "n": "[입고완료] 피그마 678 블루아카이브 리쿠하치마아루",
+   "t": "2026-12-26"
+  }
+ },
+ "g1141056": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1141244": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1141347": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19787",
+   "n": "[입고완료]맥스펙토리 figma(피그마) 유니콘오버로드 야나",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69697",
+   "n": "(입고완료)맥스팩토리 피그마 유니콘오버로드 야나",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21894",
+   "n": "[입고완료] 피그마 673 유니콘오버로드 야나 0178",
+   "t": "2026-12-26"
+  }
+ },
+ "g1141407": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1141408": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1141473": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20364",
+   "n": "[26년9월입하]굿스마일 은하특급밀키서브웨이 넨도로이드 치하루",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=71031",
+   "n": "(입고완료)굿스마일컴퍼니 은하특급밀키서브웨이 넨도로이드 치하루",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1141474": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=29130",
+   "n": "굿스마일 컴퍼니 넨도로이드 에반게리온 신극장판 마키나미 마리 일러스트리어스 플러그 슈트Ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "g1141481": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20736",
+   "n": "[26년9월입하]굿스마일 넨도로이드3041 체인소맨 레제편 레제 사복ver. 베이직",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=71954",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 베이직 체인소맨 레제 사복Ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23365",
+   "n": "[입고완료] 넨도로이드 3041 체인소맨 레제편 레제 사복ver. 베이직",
+   "t": "2026-12-26"
+  }
+ },
+ "g1142097": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g1142130": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g11722": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19582",
+   "n": "[26년3월입하]굿스마일 넨도로이드 홀로라이브 츠노마키와타메(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69154",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 홀로라이브 프로덕션 츠노마키 와타메(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21589",
+   "n": "[입고완료] 넨도로이드 2066 홀로라이브 츠노마키와타메 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g11729": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g11768": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=43407",
+   "n": "굿스마일 컴퍼니 넨도로이드 프로젝트 세카이: 컬러풀 스테이지! feat. 하츠네 미쿠 : 스트리트 세카이Ver.",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=13195",
+   "n": "[입고완료] 넨도로이드 2089 보컬로이드 하츠네미쿠 스트리트의 세카이",
+   "t": "2026-12-26"
+  }
+ },
+ "g11858": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19810",
+   "n": "[26년6월입하]굿스마일 넨도로이드 2114 홀로라이브 시시로보탄(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69727",
+   "n": "굿스마일컴퍼니 넨도로이드 홀로라이브 프로덕션 시시로 보탄(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21928",
+   "n": "[입고완료] 넨도로이드 2114 홀로라이브 시시로보탄 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g11909": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=70176",
+   "n": "(입고완료) 굿스마일컴퍼니 넨도로이드 우마무스메프리티더비 오구리 캡(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=22213",
+   "n": "[입고완료] 넨도로이드 2101 우마무스메 오구리캡 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12037": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=70897",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 페이트그랜드오더 버서커/모르간(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21634",
+   "n": "[입고완료] 넨도로이드 2150 페이트그랜드오더 버서커 모르간 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12197": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19604",
+   "n": "[26년3월입하]굿스마일 넨도로이드2190 페이트/그랜드오더 랜서/멜뤼진(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69242",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 페이트그랜드오더 랜서/멜뤼진(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21633",
+   "n": "[입고완료] 넨도로이드 2190 페이트그랜드오더 랜서 멜뤼진 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12289": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23591",
+   "n": "[입고완료] 넨도로이드 2205 주술회전 고죠사토루 주술고전 ver. 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12290": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23592",
+   "n": "[입고완료] 넨도로이드 2206 주술회전 게토스구루 주술고전 ver. 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12468": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=17643",
+   "n": "[25년8월입하]굿스마일 넨도로이드 단간론파 1·2 Reload 나나미 치아키(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=67409",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 단간론파 1·2 Reload 나나미 치아키(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=19265",
+   "n": "[입고완료] 넨도로이드 2227 단간론파 나나미치아키 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12541": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=18489",
+   "n": "[25년10월입하]굿스마일 넨도로이드 봇치더록 키타이쿠요(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=66769",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 봇치더록 키타이쿠요(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20247",
+   "n": "[입고완료] 넨도로이드 2244 봇치더락 키타이쿠요 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12602": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=14501",
+   "n": "[입고완료] 넨도로이드 2252 VShojo kson",
+   "t": "2026-12-26"
+  }
+ },
+ "g12649": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=18491",
+   "n": "[25년10월입하]굿스마일 넨도로이드 봇치더록 이지치니지카(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=66831",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 봇치더록 이지치니지카(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20245",
+   "n": "[입고완료] 넨도로이드 2242 봇치더락 이지치니지카 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12673": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=12379",
+   "n": "[24년6월입하]굿스마일 넨도로이드 VShojo 아메미야 나즈나",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=49830",
+   "n": "굿스마일 컴퍼니 넨도로이드 VShojo 아메미야 나즈나",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=14591",
+   "n": "[입고완료] 넨도로이드 2258 VShojo 아메미야나즈나",
+   "t": "2026-12-26"
+  }
+ },
+ "g12720": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=18490",
+   "n": "[25년10월입하]굿스마일 넨도로이드 봇치더록 야마다료(재판)",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g12832": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=21101",
+   "n": "[26년10월입하]굿스마일 넨도로이드2290 주술회전 쵸소우(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=51375",
+   "n": "굿스마일 컴퍼니 넨도로이드 주술회전 쵸소우",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g12884": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=13068",
+   "n": "[24년7월입하]굿스마일 넨도로이드 월드 오브 워크래프트 안두인 린",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=58108",
+   "n": "굿스마일 컴퍼니 넨도로이드 월드 오브 워크래프트 안두인 린",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=15031",
+   "n": "[입고완료] 넨도로이드 2329 월드오브워크래프트 와우 안두인린",
+   "t": "2026-12-26"
+  }
+ },
+ "g12900": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19401",
+   "n": "[26년3월입하]굿스마일 넨도로이드 약사의혼자말 마오마오(재판)",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21345",
+   "n": "[입고완료] 넨도로이드 2288 약사의혼잣말 마오마오 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g12998": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=18377",
+   "n": "[25년11월입하]굿스마일 넨도로이드 봇치더록 히로이키쿠리(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=66483",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 봇치더록 히로이키쿠리(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20125",
+   "n": "[입고완료] 넨도로이드 2269 봇치더락 히로이키쿠리 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g21670": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=16243",
+   "n": "[25년6월입하]굿스마일 넨도로이드 원신 종려",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=60759",
+   "n": "(입고완료)굿스마일 컴퍼니 넨도로이드 원신 종려",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=17937",
+   "n": "[입고완료] 넨도로이드 2582 원신 종려",
+   "t": "2026-12-26"
+  }
+ },
+ "g21681": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=16620",
+   "n": "[입고완료]굿스마일 넨도로이드 원신 라이덴 쇼군",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=61886",
+   "n": "(입고완료)굿스마일 컴퍼니 넨도로이드 원신 라이덴 쇼군",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=18299",
+   "n": "[입고완료] 넨도로이드 2660 원신 라이덴쇼군",
+   "t": "2026-12-26"
+  }
+ },
+ "g21684": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19446",
+   "n": "[26년7월입하]굿스마일 넨도로이드2874 원신 케이아",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=68841",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 원신 케이아",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21428",
+   "n": "[입고완료] 넨도로이드 2874 원신 케이아",
+   "t": "2026-12-26"
+  }
+ },
+ "g34655": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=13498",
+   "n": "[입고완료]맥스펙토리 figma(피그마) FALSLANDER SAMURAI 사무라이",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=60927",
+   "n": "[입고완료]맥스팩토리 figma(피그마) FALSLANDER 사무라이",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=15349",
+   "n": "[입고완료] 피그마 621 FALSLANDER 펄스랜더 사무라이",
+   "t": "2026-12-26"
+  }
+ },
+ "g35620": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20846",
+   "n": "[26년10월입하]굿스마일 넨도로이드 우마무스메 아그네스타키온(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=72302",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 우마무스메 아그네스 타키온(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=23590",
+   "n": "[입고완료] 넨도로이드 2512 우마무스메 아그네스타키온 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g35765": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=26596",
+   "n": "메디코스 넨도로이드 TV 애니메이션 『죠죠의 기묘한 모험』시저 안토니오 체페리",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=8067",
+   "n": "[입고완료] 넨도로이드 1516 \"죠죠의기묘한모험\" 시저안토니오체펠리",
+   "t": "2026-12-26"
+  }
+ },
+ "g36204": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20302",
+   "n": "[입고완료] 넨도로이드 2350DX 홀로라이브 니노마에이나니스 DX에디션 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g37314": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=18538",
+   "n": "[25년10월입하]굿스마일 넨도로이드 페이트/스테이나이트 토오사카린(재판)",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "히어로타임": "2026-12-26",
+   "매니아하우스": "2026-12-26"
+  }
+ },
+ "g47541": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=13383",
+   "n": "[24년7월입하]맥스팩토리 넨도로이드 엘든 링 라니",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=52842",
+   "n": "맥스팩토리 넨도로이드 엘든 링 라니",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=15250",
+   "n": "[입고완료] 넨도로이드 2353 엘든링 라니",
+   "t": "2026-12-26"
+  }
+ },
+ "g47542": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=16611",
+   "n": "[입고완료] 넨도로이드 2478 엘든링 방랑기사",
+   "t": "2026-12-26"
+  }
+ },
+ "g54528": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20302",
+   "n": "[입고완료] 넨도로이드 2350DX 홀로라이브 니노마에이나니스 DX에디션 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g55198": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=18376",
+   "n": "[25년12월입하]굿스마일 넨도로이드 승리의여신니케 아니스(재판)",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69540",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 승리의 여신: 니케 아니스(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20123",
+   "n": "[입고완료] 넨도로이드 2397 승리의여신니케 아니스 재판 5883",
+   "t": "2026-12-26"
+  }
+ },
+ "g5554": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19445",
+   "n": "[26년3월입하]굿스마일 넨도로이드1040 카드캡터 사쿠라 클리어카드편 키노모토사쿠라CLEAR Ver.(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=5329",
+   "n": "[입고완료] 넨도로이드 \"카드캡터 사쿠라: 클리어 카드편\" 키노모토 사쿠라 CLEAR Ver.",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=19917",
+   "n": "굿스마일컴퍼니 넨도로이드 카드캡터 사쿠라 클리어카드편 키노모토 사쿠라 CLEAR Ver.",
+   "t": "2026-12-26"
+  }
+ },
+ "g55739": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=15269",
+   "n": "[입고완료] 넨도로이드 2340 투러브트러블다크니스 모모베리아데빌루크",
+   "t": "2026-12-26"
+  }
+ },
+ "g56026": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g56028": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19756",
+   "n": "[입고완료]굿스마일 넨도로이드 프로젝트세카이 컬러풀스테이지 요이사키 카나데",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21867",
+   "n": "[입고완료] 넨도로이드 2886 프로젝트세카이 요이사키카나데",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69649",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 프로젝트세카이 컬러풀스테이지 요이사키 카나데",
+   "t": "2026-12-26"
+  }
+ },
+ "g56036": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=15698",
+   "n": "[입고완료] 넨도로이드 투러브트러블다크니스 나나아스터데빌루크",
+   "t": "2026-12-26"
+  }
+ },
+ "g5625": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=17025",
+   "n": "[25년7월입하]굿스마일 넨도로이드 별의커비 빔커비(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=18681",
+   "n": "[입고완료] 넨도로이드 1055 별의커비 빔커비 재판",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=62840",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 별의커비 빔커비(재판)",
+   "t": "2026-12-26"
+  }
+ },
+ "g56329": {
+  "_tried": {
+   "히어로타임": "2026-12-26"
+  },
+  "_conflict": [
+   "2372",
+   "3061"
+  ]
+ },
+ "g56347": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20331",
+   "n": "[26년8월입하]굿스마일 넨도로이드 던전밥 센시(재판)",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=55006",
+   "n": "[입고완료]굿스마일 컴퍼니 넨도로이드 던전밥 이즈간다의 센시",
+   "t": "2026-12-26"
+  }
+ },
+ "g56834": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=24233",
+   "n": "[입고완료] 넨도로이드 2430 보컬로이드 하츠네미쿠 World Is Mine 2024 Ver. 재판",
+   "t": "2026-12-26"
+  }
+ },
+ "g56921": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g57502": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20328",
+   "n": "[26년8월입하]굿스마일 넨도로이드 던전밥 라이오스(재판)",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=22714",
+   "n": "[입고완료] 넨도로이드 2375 던전밥 라이오스 재판 3786",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=53743",
+   "n": "[입고완료]굿스마일 컴퍼니 넨도로이드 던전밥 라이오스 토덴",
+   "t": "2026-12-26"
+  }
+ },
+ "g57503": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=13739",
+   "n": "[입고완료]굿스마일 넨도로이드 던전밥 마르실 도나토",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=22715",
+   "n": "[입고완료] 넨도로이드 2385 던전밥 마르실 재판 3793",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g57521": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=20012",
+   "n": "[26년8월입하]굿스마일 넨도로이드2703 우마무스메프리티더비 타마모크로스(재판)",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=62896",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 우마무스메 프리티 더비 타마모 크로스",
+   "t": "2026-12-26"
+  }
+ },
+ "g57522": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g58669": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=14946",
+   "n": "[24년11월발매]굿스마일 넨도로이드 오버로드 아인즈 울 고운(2차 재판)",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g59292": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=545",
+   "n": "[입고완료] 넨도로이드 사쿠라미쿠 Bloomed in Japan",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=5380",
+   "n": "굿스마일 컴퍼니 넨도로이드 사쿠라 미쿠 Bloomed in Japan",
+   "t": "2026-12-26"
+  }
+ },
+ "g60285": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g60607": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g60611": {
+  "_conflict": [
+   "2625",
+   "2695"
+  ]
+ },
+ "g60706": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=17023",
+   "n": "[25년11월입하]굿스마일 figma(피그마) 늑대와 향신료 현랑호로",
+   "t": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=18678",
+   "n": "[입고완료] 피그마 647 늑대와향신료 호로",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=70274",
+   "n": "(입고완료)굿스마일컴퍼니 figma(피그마) 늑대와향신료 현랑호로",
+   "t": "2026-12-26"
+  }
+ },
+ "g60823": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g60966": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "매니아하우스": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  }
+ },
+ "g61202": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=17821",
+   "n": "[25년9월입하]굿스마일 넨도로이드 월드오브워크래프트 알레리아 윈드러너",
+   "t": "2026-12-26"
+  },
+  "_tried": {
+   "매니아하우스": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=65154",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 월드오브워크래프트 알레리아 윈드러너",
+   "t": "2026-12-26"
+  }
+ },
+ "g61210": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=20931",
+   "n": "[입고완료] 넨도로이드 2847 로젠메이든 신쿠 2.0",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=68111",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 로젠메이든 신쿠 2.0",
+   "t": "2026-12-26"
+  }
+ },
+ "g61233": {
+  "_tried": {
+   "호비랜드푸치": "2026-12-26",
+   "히어로타임": "2026-12-26"
+  },
+  "매니아하우스": {
+   "u": "https://www.maniahouse.co.kr/product/detail.html?product_no=21911",
+   "n": "[입고완료] 넨도로이드 2907 프로젝트세카이 텐마츠카사",
+   "t": "2026-12-26"
+  }
+ },
+ "g61234": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19864",
+   "n": "[26년6월입하]굿스마일 넨도로이드 2911 프로젝트세카이 컬러풀 스테이지 feat. 하츠네미쿠 아즈사와 코하네",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69808",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 프로젝트세카이 컬러풀스테이지 아즈사와 코하네",
+   "t": "2026-12-26"
+  }
+ },
+ "g61235": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19901",
+   "n": "[26년6월입하]굿스마일 넨도로이드 2931 프로젝트세카이 컬러풀 스테이지 feat.하츠네미쿠 하나사토미노리",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=69958",
+   "n": "굿스마일컴퍼니 넨도로이드 하츠네미쿠 컬러풀스테이지 하나사토 미노리",
+   "t": "2026-12-26"
+  }
+ },
+ "g61236": {
+  "호비랜드푸치": {
+   "u": "https://www.hobbylandpuch.com/product/detail.html?product_no=19963",
+   "n": "[26년6월입하]굿스마일 프로젝트세카이 feat. 하츠네미쿠 넨도로이드2934 호시노 이치카",
+   "t": "2026-12-26"
+  },
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=70019",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 하츠네미쿠 컬러풀스테이지 호시노 이치카",
+   "t": "2026-12-26"
+  }
+ },
+ "g61363": {
+  "히어로타임": {
+   "u": "https://www.herotime.co.kr/product/detail.html?product_no=67995",
+   "n": "(입고완료)굿스마일컴퍼니 넨도로이드 VSHOJO 젠트레야",
+   "t": "2026-12-26"
   }
  }
 }
