@@ -131,7 +131,7 @@ def nums(t):
     return set(re.findall(r'(?:넨도로이드|nendoroid|피그마|figma)\s*#?\s*(\d{3,4})', t, re.I))
 
 
-MAKERS = {'코토부키야': ('코토부키야', '고토부키야', 'kotobukiya'), '프라임1 스튜디오': ('프라임1', '프라임원', 'prime1'), '후류': ('후류', 'furyu', 'fnex', 'f:nex'), '미토스': ('미토스', 'myethos'), '유니온 크리에이티브': ('유니온', 'unioncreative'), '굿스마일컴퍼니': ('굿스마일', 'goodsmile', 'gsc', 'gs컬렉션'), '굿스마일 아츠 상하이': ('굿스마일', 'goodsmile'), '굿스마일 아츠': ('굿스마일', 'goodsmile'), 'GOODSMILE RACING': ('굿스마일', 'goodsmile'),
+MAKERS = {'PROOF': ('proof', '프루프'), '메가하우스': ('메가하우스', 'megahouse'), '스퀘어 에닉스': ('스퀘어에닉스', 'squareenix'), '코토부키야': ('코토부키야', '고토부키야', 'kotobukiya'), '프라임1 스튜디오': ('프라임1', '프라임원', 'prime1'), '후류': ('후류', 'furyu', 'fnex', 'f:nex'), '미토스': ('미토스', 'myethos'), '유니온 크리에이티브': ('유니온', 'unioncreative'), '굿스마일컴퍼니': ('굿스마일', 'goodsmile', 'gsc', 'gs컬렉션'), '굿스마일 아츠 상하이': ('굿스마일', 'goodsmile'), '굿스마일 아츠': ('굿스마일', 'goodsmile'), 'GOODSMILE RACING': ('굿스마일', 'goodsmile'),
           '맥스팩토리': ('맥스팩토리', '맥스펙토리', 'maxfactory'), 'Phat! Company': ('팻컴퍼니', '팟컴퍼니', '팻!', 'phat', '펫컴퍼니'), '카도카와': ('카도카와', 'kadokawa'), '애니플렉스': ('애니플렉스', 'aniplex'),
           '클레이넬': ('클레이넬', '크레넬', 'claynel'), '원더풀 웍스': ('원더풀웍스', '월더플웍스', '원더풀스', 'wonderfulworks'), '브로콜리': ('브로콜리', 'broccoli'), 'SSR FIGURE': ('ssr',), 'BROCCOLI': ('브로콜리', 'broccoli'),
           'DMM 팩토리': ('dmm',), '솔라레인': ('솔라레인', 'solarain'), '인피니티 스튜디오': ('인피니티스튜디오', 'infinitystudio'), '미유키': ('미유키', 'miyuki'), '클락웍스': ('클락웍스', 'klockworx'), '루미너스 박스': ('루미너스박스', 'luminousbox')}
