@@ -6,7 +6,8 @@
 지키는 것
 - 각 판매처 robots.txt를 먼저 읽고, 읽지 못하거나 막혀 있으면 그 판매처는 건너뛴다.
 - 요청 사이 10초 대기, 한 번 실행에 판매처마다 검색 MAX_Q회까지만.
-- 상품 페이지 본문, 이미지, 가격은 저장하지 않는다. 주소와 판매처 상품명만 저장한다.
+- 상품 페이지는 열지 않는다. 검색 결과에 나온 주소, 상품명, 판매가, 품절 여부만 저장하고 본문과 이미지는 저장하지 않는다.
+- 가격은 우리 상품과 같은 상품으로 연결된 것만 저장한다. 판매처의 전체 상품 목록이나 가격표를 모으지 않는다.
 - 제조사, 버전, 비율, 입고 시기가 맞는 후보가 하나로 좁혀지지 않으면 연결하지 않는다 (검색 결과 링크 유지).
 """
 import json, os, re, sys, threading, time, html, datetime, urllib.request, urllib.parse, urllib.robotparser
@@ -16,7 +17,8 @@ from kq import kq, query, P
 UA = 'FigureArchiveBot/0.1 (+' + json.load(open(P('data', 'site.json')))['base'] + '/)'
 DELAY = float(os.environ.get('SHOP_DELAY', '10'))
 MAX_Q = int(os.environ.get('SHOP_MAX_Q', '25'))
-RECHECK_DAYS = 28   # 연결된 것, 그리고 이미 발매돼 새로 올라올 일이 적은 것을 다시 찾는 간격
+# 다시 찾는 간격(일): (연결됨, 예약 중이거나 앞으로 나올 상품) → 일수. 연결된 것은 가격이 바뀌므로 더 자주 본다
+RECHECK = {(True, True): 4, (True, False): 8, (False, True): 7, (False, False): 28}
 # 오라오라피규어는 뺐다: 검색에 넨도로이드·미쿠가 하나도 나오지 않아 이 사이트의 상품을 취급하지 않는 것으로 보인다 (2026-12-25 확인)
 SHOPS = {
     '매니아하우스': 'https://www.maniahouse.co.kr',
@@ -83,6 +85,29 @@ def results(base, page):
         if len(name) > len(out.get(no, '')):
             out[no] = name
     return [(no, n) for no, n in out.items() if len(n) >= 4]
+
+
+def won(t):
+    m = re.search(r'(\d[\d,]{2,})\s*원', t)
+    return int(m[1].replace(',', '')) if m else None
+
+
+def prices(page):
+    """검색 결과의 상품 칸마다 판매가와 품절 여부: {상품번호: (가격 또는 None, 품절 여부)}"""
+    out = {}
+    page = re.sub(r'<!--.*?-->', ' ', page, flags=re.S)   # 화면에 보이지 않는 칸의 값은 읽지 않는다
+    for b in re.split(r'(?=<li[^>]+id="anchorBoxId_\d+")', page)[1:]:
+        no = re.match(r'<li[^>]+id="anchorBoxId_(\d+)"', b)[1]
+        rows = {}
+        for m in re.finditer(r'<strong class="title[^"]*">(.*?)</strong>(.*?)</li>', b, re.S):
+            rows[clean(m[1])] = clean(m[2])
+        p = won(rows.get('할인판매가', '')) or won(rows.get('판매가', ''))
+        if not p:   # 항목 이름 없이 가격만 굵게 적는 판매처. 할인가가 따로 있으면 낮은 쪽이 실제 판매가
+            v = [w for w in map(won, re.findall(r'<strong class="grid"\s*>(.*?)</strong>', b, re.S)) if w]
+            p = min(v) if v else None
+        so = bool(re.search(r'alt="[^"]*품절|<img[^>]+src="[^"]*sold_?out|>\s*(?:일시)?품절\s*<|promotion_soldout">\s*<a[^>]*>\s*<img', b, re.I))
+        out[no] = (p, so)
+    return out
 
 
 # 같은 뜻인데 판매처마다 다르게 적는 말을 하나로 맞춘다
