@@ -1,0 +1,13 @@
+name: 판매처 가격 읽기 확인
+on:
+  push:
+    branches: [price-probe]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 probe/probe.py
