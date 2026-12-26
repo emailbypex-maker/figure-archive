@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "items": {
 "10031": {
 "mk": "Good Smile Company",
@@ -51,6 +51,12 @@
 "re": 1,
 "t": "nendo"
 },
+"10248": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Persona3 Hero",
+"re": 1,
+"t": "nendo"
+},
 "10286": {
 "n": "Nendoroid Inugami Korone",
 "re": 1,
@@ -66,6 +72,18 @@
 "n": "Kaede Akamatsu",
 "re": 1,
 "t": "scale"
+},
+"10364": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Tatsuya Suou",
+"re": 1,
+"t": "nendo"
+},
+"10365": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Maya Amano",
+"re": 1,
+"t": "nendo"
 },
 "10367": {
 "n": "Nendoroid Astro",
@@ -108,6 +126,12 @@
 "n": "Nendoroid Junko Enoshima",
 "re": 1,
 "t": "nendo"
+},
+"10806": {
+"mk": "Good Smile Company",
+"n": "Umamusume: Pretty Derby Mejiro McQueen ~The Treasure of the Prestigious Mejiro Family~",
+"re": 1,
+"t": "scale"
 },
 "10824": {
 "n": "figma Raidou Kuzunoha",
@@ -457,6 +481,11 @@
 },
 "1136282": {
 "n": "Naori Jinguji: Bunny Ver.",
+"t": "scale"
+},
+"1136283": {
+"mk": "DMM Factory",
+"n": "Illustrator Collection Figure \"Toshiue Kanojo\" Illustration by wata",
 "t": "scale"
 },
 "1136286": {
@@ -1717,6 +1746,21 @@
 "n": "Karin Kakudate (Bunny Girl)",
 "t": "scale"
 },
+"1137961": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Plus: Joker Rubber Mascot",
+"t": "nendo"
+},
+"1137962": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Plus: Morgana Rubber Mascot",
+"t": "nendo"
+},
+"1137963": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Plus: Panther Rubber Mascot",
+"t": "nendo"
+},
 "1137970": {
 "n": "Nendoroid Doll Aventurine: Star Rail Live Ver.",
 "t": "nendo"
@@ -2144,6 +2188,11 @@
 "n": "Nendoroid Plus: Chuya Nakahara Rubber Mascot",
 "t": "nendo"
 },
+"1138402": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Doll Outfit Set: Simple Dress (White/Blue)",
+"t": "nendo"
+},
 "1138403": {
 "n": "Nendoroid Doll Outfit Set: Leather Jacket (Black/Ivory)",
 "t": "nendo"
@@ -2419,6 +2468,11 @@
 "1138688": {
 "n": "Nendoroid Hatsune Miku: Black Maneki Miku Ver. Dedicated Cat Zabuton Chara-Ani Special Set",
 "t": "nendo"
+},
+"1138732": {
+"mk": "Max Factory",
+"n": "A2",
+"t": "scale"
 },
 "1138733": {
 "n": "Nendoroid Doll Customizable Face Make Up!: Rena 01 (Peach/Cinnamon/Cream/Almond Milk)",
@@ -2842,6 +2896,11 @@
 "n": "Nendoroid Doll Outfit Set: Maomao",
 "t": "nendo"
 },
+"1139253": {
+"mk": "Good Smile Arts Shanghai",
+"n": "Mogador: Locker Room Lechery Ver.",
+"t": "scale"
+},
 "1139254": {
 "mk": "Good Smile Arts Shanghai",
 "n": "Bismarck: Unpacked Surprise Ver.",
@@ -3023,6 +3082,11 @@
 "n": "figma Atsu",
 "t": "figma"
 },
+"1139582": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Houshou Kumarine",
+"t": "nendo"
+},
 "1139584": {
 "mk": "Good Smile Company",
 "n": "Saber/Okita Souji: Final Ascension Ver.",
@@ -3084,6 +3148,11 @@
 },
 "1139621": {
 "n": "Mikoto Misaka Furisode Kimono ver.",
+"t": "scale"
+},
+"1139622": {
+"mk": "MEIFA (Solarain)",
+"n": "Yuyuko Saigyouji: Natural-Born Ghost Ver.",
 "t": "scale"
 },
 "1139625": {
@@ -3162,6 +3231,11 @@
 "n": "Nendoroid Hatsune Miku 3.0 [Basic]",
 "re": 1,
 "t": "nendo"
+},
+"1139933": {
+"mk": "S-FIRE",
+"n": "Rebuild of Evangelion Figure Asuka Langley",
+"t": "scale"
 },
 "1139934": {
 "n": "DR.",
@@ -3283,6 +3357,11 @@
 "n": "[Dance Dance Dance] Ranko Kanzaki +",
 "t": "scale"
 },
+"1140242": {
+"mk": "Aniplex",
+"n": "BOCCHI THE ROCK! Nijika Ijichi 1/7 Scale Figure",
+"t": "scale"
+},
 "1140245": {
 "n": "Joffre: Blessings' First Flight",
 "t": "scale"
@@ -3344,6 +3423,11 @@
 "1140320": {
 "n": "Nendoroid Hei Yanjing",
 "t": "nendo"
+},
+"1140322": {
+"mk": "FREEing",
+"n": "Alice: Wonderland Bunny",
+"t": "scale"
 },
 "1140332": {
 "mk": "Good Smile Arts Shanghai",
@@ -3449,6 +3533,16 @@
 "n": "Cheshire Cat Mika: Swimsuit Ver.",
 "t": "scale"
 },
+"1140431": {
+"mk": "SSR FIGURE",
+"n": "SSR FIGURE Caffeine-chan: Summer Ver. 1/7 Scale Completed Figure",
+"t": "scale"
+},
+"1140432": {
+"mk": "SSR FIGURE",
+"n": "SSR FIGURE Dark Elf Dancer: Summer Ver. 1/7 Scale Completed Figure",
+"t": "scale"
+},
 "1140434": {
 "n": "Eli Ayase LoveLive!Days 5th Anniversary ver.",
 "t": "scale"
@@ -3485,6 +3579,11 @@
 "1140455": {
 "mk": "ORANGE ROUGE",
 "n": "Nendoroid Joo Jaekyung",
+"t": "nendo"
+},
+"1140456": {
+"mk": "Good Smile Arts Shanghai",
+"n": "Nendoroid Tomie",
 "t": "nendo"
 },
 "1140459": {
@@ -4156,6 +4255,11 @@
 "n": "Nendoroid LUDENS",
 "t": "nendo"
 },
+"1141578": {
+"mk": "Good Smile Company",
+"n": "Nendoroid LUDENS EXPLORING BOX",
+"t": "nendo"
+},
 "1141653": {
 "mk": "Good Smile Company",
 "n": "Nendoroid Blue-Eyes White Dragon",
@@ -4199,6 +4303,11 @@
 "n": "Rinami Himesaki: Bunny Ver.",
 "t": "scale"
 },
+"1141726": {
+"mk": "FREEing",
+"n": "Sword Maiden: Bunny Ver.",
+"t": "scale"
+},
 "1141743": {
 "n": "Nendoroid Black Jack: Anime Color Ver.",
 "t": "nendo"
@@ -4236,6 +4345,11 @@
 "n": "Nendoroid Doll Outfit Set: Reze",
 "t": "nendo"
 },
+"1141786": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Doll Sneaker Set",
+"t": "nendo"
+},
 "1141787": {
 "mk": "Good Smile Arts Shanghai",
 "n": "Asuna (School): Memorial Lobby Ver.",
@@ -4244,6 +4358,11 @@
 "1141788": {
 "mk": "Good Smile Arts Shanghai",
 "n": "Kurisu Makise: Lab Coat Bunny Ver.",
+"t": "scale"
+},
+"1141802": {
+"mk": "KADOKAWA",
+"n": "Anastasia & Viy (Archer)",
 "t": "scale"
 },
 "1141803": {
@@ -4732,6 +4851,11 @@
 "n": "Nendoroid Doll Outfit Set: Makima",
 "t": "nendo"
 },
+"1142599": {
+"mk": "FREEing",
+"n": "Tohru: Bare Leg Bunny Ver.",
+"t": "scale"
+},
 "1142606": {
 "mk": "DMM Factory",
 "n": "GODDESS OF VICTORY: NIKKE Privaty: Banquet Princess 1/7 Scale Figure",
@@ -4759,6 +4883,11 @@
 },
 "1142654": {
 "n": "Lucoa: Bare Leg Bunny Ver.",
+"t": "scale"
+},
+"1142655": {
+"mk": "FREEing",
+"n": "Kanna: Bare Leg Bunny Ver.",
 "t": "scale"
 },
 "1142666": {
@@ -6893,6 +7022,12 @@
 "re": 1,
 "t": "nendo"
 },
+"12653": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Hatsune Miku: The Vampire Ver.",
+"re": 1,
+"t": "nendo"
+},
 "12697": {
 "n": "Nendoroid More: Face Swap Bocchi Selection",
 "re": 1,
@@ -7282,6 +7417,12 @@
 "n": "Nendoroid Soshi Miketsukami",
 "t": "nendo"
 },
+"34672": {
+"mk": "Good Smile Company",
+"n": "Nendoroid P5R Hero: School Uniform Ver.",
+"re": 1,
+"t": "nendo"
+},
 "34674": {
 "n": "Nendoroid Kirby: Kirby Café Ver.",
 "t": "nendo"
@@ -7575,6 +7716,12 @@
 "n": "Anis",
 "t": "scale"
 },
+"3591": {
+"mk": "FREEing",
+"n": "Angela Balzac",
+"re": 1,
+"t": "scale"
+},
 "36002": {
 "n": "Nendoroid Doll Tanuki Miko: Yui",
 "t": "nendo"
@@ -7771,6 +7918,12 @@
 "36234": {
 "n": "Cheshire: Cait Sith Crooner",
 "t": "scale"
+},
+"3625": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Meta Knight",
+"re": 1,
+"t": "nendo"
 },
 "36282": {
 "mk": "Good Smile Company",
@@ -8124,6 +8277,12 @@
 "n": "Shinpei Ajiro",
 "t": "scale"
 },
+"4639": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Beatrice",
+"re": 1,
+"t": "nendo"
+},
 "4662": {
 "n": "Lancer/Kiyohime",
 "re": 1,
@@ -8183,6 +8342,12 @@
 "re": 1,
 "t": "figma"
 },
+"4997": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Saber/Miyamoto Musashi",
+"re": 1,
+"t": "nendo"
+},
 "5006": {
 "n": "Nendoroid Reinhard von Lohengramm",
 "re": 1,
@@ -8191,6 +8356,12 @@
 "5017": {
 "mk": "ORANGE ROUGE",
 "n": "Nendoroid Kasen Kanesada",
+"re": 1,
+"t": "nendo"
+},
+"5026": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Sakura Kinomoto: Tomoeda Junior High Uniform Ver.",
 "re": 1,
 "t": "nendo"
 },
@@ -8343,6 +8514,12 @@
 "55267": {
 "n": "Megumin",
 "t": "scale"
+},
+"55273": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Mika Misono",
+"re": 1,
+"t": "nendo"
 },
 "55280": {
 "mk": "Good Smile Arts Shanghai",
@@ -10807,6 +10984,12 @@
 "re": 1,
 "t": "nendo"
 },
+"7867": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Yuji Itadori",
+"re": 1,
+"t": "nendo"
+},
 "7943": {
 "mk": "Good Smile Company",
 "n": "Nendoroid Crash Bandicoot",
@@ -10822,6 +11005,12 @@
 "n": "figma Off the Hook",
 "re": 1,
 "t": "figma"
+},
+"8107": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Megumi Fushiguro",
+"re": 1,
+"t": "nendo"
 },
 "8185": {
 "n": "Nendoroid Satoru Gojo",
@@ -10903,8 +11092,19 @@
 "re": 1,
 "t": "nendo"
 },
+"8739": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Doll archetype 1.1: Man (Almond Milk)",
+"t": "nendo"
+},
 "8746": {
 "n": "Nendoroid Doll archetype 1.1: Boy (Cream)",
+"t": "nendo"
+},
+"8781": {
+"mk": "Good Smile Company",
+"n": "Nendoroid P4G Hero",
+"re": 1,
 "t": "nendo"
 },
 "8791": {
@@ -11001,6 +11201,12 @@
 },
 "9648": {
 "n": "Nendoroid Roxy Migurdia",
+"re": 1,
+"t": "nendo"
+},
+"9667": {
+"mk": "Good Smile Company",
+"n": "Nendoroid Toge Inumaki",
 "re": 1,
 "t": "nendo"
 },
@@ -16509,6 +16715,84 @@
 "1147582",
 "1147682",
 "1148106"
+]
+},
+"partial": {
+"2026-07": [
+"3591",
+"3625",
+"4639",
+"4997",
+"5026",
+"7867",
+"8107",
+"8739",
+"8781",
+"9571",
+"9667",
+"9913",
+"10248",
+"10364",
+"10365",
+"10713",
+"10806",
+"12653",
+"34672",
+"42196",
+"55273",
+"1136283",
+"1137961",
+"1137962",
+"1137963",
+"1138402",
+"1138732",
+"1139045",
+"1139253",
+"1139582",
+"1139622",
+"1139869",
+"1139933",
+"1140242",
+"1140322",
+"1140431",
+"1140432",
+"1140456",
+"1141578",
+"1141726",
+"1141786",
+"1141802",
+"1142124",
+"1142240",
+"1142292",
+"1142293",
+"1142294",
+"1142342",
+"1142526",
+"1142599",
+"1142655",
+"1142820",
+"1142849",
+"1142850",
+"1142851",
+"1142852",
+"1142859",
+"1142860",
+"1142861",
+"1143601",
+"1143818",
+"1143892",
+"1144166",
+"1144615",
+"1144616",
+"1144617",
+"1144618",
+"1144619",
+"1144620",
+"1144997",
+"1145221",
+"1145222",
+"1145223",
+"1145224"
 ]
 }
 }
