@@ -717,10 +717,10 @@ const SHL={'scale':x=>x.sl.replace(' 스케일','').replace('비율 미표기','
 const pc=x=>{const[c,l]=st(x);const s=STAT(x);const lb=(SHL[x.t]||(()=>'figma'))(x);return `<a class="pc s-${s}" href="p/${x.id}.html" data-id="${x.id}" title="${esc(x.n)}\n${esc(x.mk)} · ${esc(x.sl)}"><div class="th" style="${bgc(W[x.w].c)}">${art(x)}${fcx(x)}<div class="bd"><span class="bdg ${c}">${l}</span>${hot(x)?'<span class="bdg hot">인기</span>':''}</div></div><span class="wk">${esc(W[x.w].n)}</span><span class="nm">${esc(x.n)}</span><span class="ms"><b>${esc(lb)}</b>${esc(x.mks||x.mk)}</span>${x.y?`<span class="pr">${won(x)}</span>`:'<span class="pr no">가격 미정</span>'}<span class="sub">${esc(when(x))}</span></a>`};
 const MAIN=x=>x.t==='nendo'||x.t==='scale';
 const B=D.filter(MAIN);
-const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0]));
+const ups=()=>B.filter(x=>isUp(x)&&last(x)).sort((a,b)=>ym(last(a)[0])-ym(last(b)[0])||!a.img-!b.img);
 
 /* 배너 슬라이드 */
-const wmk=f=>(f.o||'').replace(/^Rerelease \[(.*)\]$/i,'$1').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
+const wmk=f=>(f.o||'').replace(/^Rerelease \[(.*)\]$/i,'$1').replace(/\[[^\]]*\]|G\.S\. Collection|Nendoroid|figma|Gift\+|\bver\b|\b(ADK|UC)\d+/gi,'').split(':')[0].match(/[A-Za-z]+/g)?.slice(0,2).join(' ')||TN[f.t];
 /* 넨도로이드와 가격 미정 상품은 배너에 넣지 않는다 */
 const SL=[...ups().filter(x=>x.img&&x.y&&x.t!=='nendo').slice(0,3),...B.filter(x=>x.img&&x.t==='scale'&&!isUp(x)).sort((a,b)=>ym(last(b)[0])-ym(last(a)[0]))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
 $('slides').innerHTML=SL.map((f,i)=>{const w=W[f.w],u=isUp(f),m=mleft(last(f)[0]);return `<button class="ban${i%2?' flip':''}" data-id="${f.id}" style="background:linear-gradient(${i%2?250:110}deg,color-mix(in oklab,${w.c} 26%,#141519),color-mix(in oklab,${w.c} 38%,#191a1f) 60%,color-mix(in oklab,${w.c} 50%,#191a1f))"><span class="wm" aria-hidden="true">${esc(wmk(f))}</span><span class="lt" aria-hidden="true"></span><div class="fig">${f.img?`<div class="fr">${fcx(f,2.6)}</div>`:art(f)}</div><div class="tx"><span class="dday">${u?(m>0?m+'개월 남음':'이번 달 발매'):'지난 발매 기록'}</span><small>${esc(w.n)} · ${esc(fmk(last(f)[0]))} ${u?'발매 예정':'발매'}</small><h2>${esc(f.n)}</h2><span>${esc(f.mk)} · ${esc(f.sl)}${f.h?' · '+esc(f.h):''}</span><span class="pr">${f.y?won(f):'가격 미정'}</span></div></button>`}).join('');
