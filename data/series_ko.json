@@ -123,7 +123,7 @@
   "key": "voca"
  },
  "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising": {
-  "n": "마법소녀 마도카☆마기카 극장판: 발푸르기스의 밤"
+  "n": "마법소녀 마도카☆마기카 극장판: 발푸르기스의 회천"
  },
  "Rebuild of Evangelion": {
   "n": "에반게리온 신극장판"
@@ -150,7 +150,7 @@
   "n": "엘든 링"
  },
  "Expelled from Paradise: Resonance": {
-  "n": "낙원추방 레조넌스"
+  "n": "낙원추방 마음의 레조넌스"
  },
  "Fate/stay night": {
   "n": "Fate/stay night"
@@ -312,7 +312,7 @@
   "n": "스즈미야 하루히의 우울"
  },
  "Scum of the Brave": {
-  "n": "용사 쓰레기"
+  "n": "쓰레기 용사"
  },
  "LoveLive! Hasunosora Girls' High School Idol Club": {
   "n": "러브라이브! 하스노소라 여학원 스쿨 아이돌 클럽"
@@ -753,9 +753,18 @@
  "Oreimo": {
   "n": "내 여동생이 이렇게 귀여울 리가 없어"
  },
- "Date A Live V": {"n": "데이트 어 라이브", "key": "s-6ac94d6c"},
- "Hatsune Miku": {"n": "하츠네 미쿠", "key": "miku"},
- "Haruhi Suzumiya Series": {"n": "스즈미야 하루히의 우울", "key": "s-991821bf"},
+ "Date A Live V": {
+  "n": "데이트 어 라이브",
+  "key": "s-6ac94d6c"
+ },
+ "Hatsune Miku": {
+  "n": "하츠네 미쿠",
+  "key": "miku"
+ },
+ "Haruhi Suzumiya Series": {
+  "n": "스즈미야 하루히의 우울",
+  "key": "s-991821bf"
+ },
  "Puella Magi Madoka Magica": {
   "n": "마법소녀 마도카☆마기카"
  },
@@ -789,6 +798,12 @@
  "The Demon Sword Master of Excalibur Academy": {
   "n": "성검학원의 마검사"
  },
- "KONO SUBARASHII SEKAI NI SYUKUFUKU WO! LEGEND OF CRIMSON": {"n": "이 멋진 세계에 축복을!", "key": "s-2b7b1ce4"},
- "Atelier Ryza: Ever Darkness & the Secret Hideout The Animation": {"n": "라이자의 아틀리에", "key": "s-db24830f"}
+ "KONO SUBARASHII SEKAI NI SYUKUFUKU WO! LEGEND OF CRIMSON": {
+  "n": "이 멋진 세계에 축복을!",
+  "key": "s-2b7b1ce4"
+ },
+ "Atelier Ryza: Ever Darkness & the Secret Hideout The Animation": {
+  "n": "라이자의 아틀리에",
+  "key": "s-db24830f"
+ }
 }

@@ -689,7 +689,9 @@ const isOut=x=>{const l=last(x);return !!l&&(x.sd||[]).some(d=>d.slice(0,7)===l[
 const isUp=x=>{const l=last(x);return !l||(ym(l[0])>=cur&&!isOut(x))};
 const mleft=s=>{const[y,m]=s.split('-').map(Number);return (y-now.getFullYear())*12+m-(now.getMonth()+1)};
 const st=x=>{if(isOpen(x))return isRe(x)?['re','재판 예약 중']:['up','예약 중'];const l=last(x);if(!l)return['unk','일정 미정'];if(isUp(x))return isRe(x)?['rp','재판 예정']:['so','발매 예정'];return['done','발매됨']};
-const when=x=>{const l=last(x);if(!l)return isOpen(x)?`${md(x.dl)} 예약 마감`:'발매월 미확인';return isUp(x)?fm(l[0])+' 발매 예정':fm(l[0])+(x.r.length>1?' 재발매':' 발매')};
+const when=x=>{const l=last(x);if(!l)return isOpen(x)?`${md(x.dl)} 예약 마감`:'발매월 미확인';return isUp(x)?fm(l[0])+' 발매 예정':fm(l[0])+(isRe(x)?' 재판':' 발매')};
+/* 재판 기록 한 줄 (tools/build.py 의 retext 와 같은 말) */
+const reTx=x=>{const n=x.rn,r=x.r;if(!r.length)return'';if(n===undefined)return/재판/.test(last(x)[1])?'재판 상품 (몇 번째인지는 공식 표기 없음)':'';if(!n)return'재판 기록 없음 (굿스마일 공식 목록 기준)';const up=isUp(x);let t=(up?fmk(last(x)[0])+' 발매분이 ':'')+(n>1?n+'번째 재판':'첫 재판')+(up?'입니다':n>1?'까지 나왔습니다':'이 나왔습니다');if(r.length===n+1){const a=r[r.length-2][0],b=last(x)[0],g=(b.slice(0,4)-a.slice(0,4))*12+(+b.slice(5))-a.slice(5);t+='. 직전 발매와의 간격은 '+[g>=12?Math.floor(g/12)+'년':'',g%12?g%12+'개월':''].filter(Boolean).join(' ')+'입니다'}else if(r.length<n+1)t+='. 일부 발매월은 확인되지 않았습니다';return t+'.'};
 const hot=x=>false;
 const $=i=>document.getElementById(i);
 const SV={
@@ -1050,15 +1052,17 @@ new ResizeObserver(()=>requestAnimationFrame(sFit)).observe($('s-look'));
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>grid(),200)});
 /* 상세 검색 */
 const PR=[['p1','1만원 미만',v=>v<10000],['p2','1만~5만원',v=>v>=10000&&v<50000],['p3','5만~10만원',v=>v>=50000&&v<100000],['p4','10만~20만원',v=>v>=100000&&v<200000],['p5','20만원 이상',v=>v>=200000]];
+const y0=x=>x.r.length&&!/재판|이전/.test(x.r[0][1])?x.r[0][0].slice(0,4):'';   /* 첫 발매가 확인된 상품만 */
 const FS=[
  ['st','발매 상태',[['up','예약 중'],['re','재판 예약 중'],['so','발매 예정'],['rp','재판 예정'],['done','발매됨'],['unk','일정 미정']],x=>st(x)[0]],
+ ['rn','재판 기록',[['1','재판 1번'],['2','재판 2번'],['3','재판 3번 이상'],['0','재판 기록 없음']],x=>x.rn===undefined?'':x.rn>2?'3':''+x.rn],
  ['t','라인업',Object.entries(TN),x=>x.t],
  ['w','원작',Object.keys(W).map(k=>[k,W[k].n]),x=>x.w],
  ['sl','스케일',[...new Set(D.map(x=>x.sl))].sort().map(v=>[v,v]),x=>x.sl],
  ['hb','높이 (공식 사양)',[['h1','15cm 미만'],['h2','15~20cm'],['h3','20~25cm'],['h4','25~30cm'],['h5','30cm 이상'],['h0','높이 미확인']],x=>{const m=(x.h||'').match(/(\d{2,4})\s*mm/);if(!m)return'h0';const v=+m[1];return v<150?'h1':v<200?'h2':v<250?'h3':v<300?'h4':'h5'}],
  ['mk','제조사',[...new Set(D.map(x=>x.mk))].map(m=>[m,m]),x=>x.mk],
  ['p','예상 가격대',[...PR.map(p=>[p[0],p[1]]),['p0','가격 미정']],x=>x.y?PR.find(p=>p[2](krw(x)))[0]:'p0'],
- ['yr','첫 발매 연도',[...new Set(D.filter(x=>x.r.length).map(x=>x.r[0][0].slice(0,4)))].sort((a,b)=>b-a).map(y=>[y,y+'년']),x=>x.r.length?x.r[0][0].slice(0,4):'']
+ ['yr','첫 발매 연도',[...new Set(D.map(y0).filter(Boolean))].sort((a,b)=>b-a).map(y=>[y,y+'년']),y0]
 ];
 const SEL={};FS.forEach(f=>SEL[f[0]]=new Set());
 const SORTS=[['soon','발매 임박순'],['new','최근 발매순'],['lo','낮은 가격순'],['hi','높은 가격순'],['nm','이름순']];
@@ -1127,7 +1131,7 @@ function drawD(){
   info:()=>`<div class="two2"><div><div class="bx-i" style="${bgc(w.c)}">${art(x)}${fcx(x,2.6)}${x.fc&&x.t==='scale'&&!x.vf?'<button class="vw" id="vw" aria-pressed="false">전체 모습 보기</button>':''}</div>${g.length>1?`<div class="gal" id="gal">${g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
    <div><span class="bdg ${c}">${l}</span><h3 id="d-t">${esc(x.n)}</h3><p class="o">${esc(x.o)}</p>
    <div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b><span>공식 페이지에 표기 없음</span>'}<button class="cmb" id="cmk" aria-pressed="${cmAll().includes(x.id)}">${cmAll().includes(x.id)?'✓ 비교함에 담김':'비교 담기'}</button></div>
-   <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/재판|최초/.test(r[1])?' '+r[1]:''))).join('<br>'):'미확인'}</dd>${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.sd?`<dt>출하일</dt><dd>${esc(x.sd[x.sd.length-1])} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd>${lookOf(x).length?`<dt>외형</dt><dd><div class="lkt">${lookOf(x).map(([k,v])=>`<button data-lk="${k}" data-v="${esc(v)}" title="이 외형으로 찾기">${esc(LKN(k,v))}</button>`).join('')}</div></dd>`:''}</dl></div></div>`,
+   <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/재판|최초|이전/.test(r[1])?' '+r[1]:''))).join('<br>'):'미확인'}</dd>${reTx(x)?`<dt>재판 기록</dt><dd>${esc(reTx(x))}</dd>`:''}${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.sd?`<dt>출하일</dt><dd>${esc(x.sd[x.sd.length-1])} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd>${lookOf(x).length?`<dt>외형</dt><dd><div class="lkt">${lookOf(x).map(([k,v])=>`<button data-lk="${k}" data-v="${esc(v)}" title="이 외형으로 찾기">${esc(LKN(k,v))}</button>`).join('')}</div></dd>`:''}</dl></div></div>`,
   buy:()=>`<h3 id="d-t">${esc(x.n)}</h3><div class="bp">${x.y?`<b>${won(x)}</b><span>국내 판매 예측가</span>`:'<b style="font-size:20px">가격 미정</b>'}</div>${shopsOf(x)}<p class="fine">판매처 링크는 대가를 받지 않는 일반 링크입니다. 재고와 가격은 판매처에서 확인하세요.</p>`,
   ph:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(x.n)}</h3><div class="phs">${g.map((u,i)=>`<img src="${esc(u)}" alt="${esc(x.n)} 사진 ${i+1}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div><p class="fine">사진 출처: 제조사 또는 공식 유통사 페이지</p>`,
   sim:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(w.n)}</h3><div class="grid">${sim.map(pc).join('')}</div>`,

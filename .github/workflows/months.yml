@@ -29,6 +29,8 @@ jobs:
         run: python tools/months.py
         env:
           MONTHS_BACK: ${{ inputs.back || (github.event_name == 'push' && '24') || '2' }}
+      - name: 일본어 목록에서 재판 횟수 읽기 (요청 간 3초)
+        run: python tools/reissue.py
       - run: python tools/build.py
       - name: 바뀐 내용 저장
         run: |

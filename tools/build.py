@@ -1,6 +1,6 @@
 """data/*.json 으로 사이트 파일(index.html, p/*.html, w/*.html, m/*.html, sitemap.xml, robots.txt, privacy.html, about.html)을 만든다.
 curated(검수된 데이터)가 우선이고, collected(자동 수집)는 curated에 없는 상품만 '원문 정보'로 붙는다."""
-import json, html, re, hashlib, os, sys
+import bisect, json, html, re, hashlib, os, sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P=lambda *a: os.path.join(ROOT,*a)
@@ -31,25 +31,44 @@ except Exception: MO={'months':{},'items':{}}
 MOF={}
 for _m,_ids in [*MO['months'].items(),*MO.get('partial',{}).items()]:
     for _i in _ids: MOF.setdefault(_i,[]).append(_m)
+try: JA=json.load(open(P('data','reissue.json')))['items']   # 일본어 공식 목록: 최근 발매월 m, 몇 번째 재판인지 n, 예전 달 h
+except Exception: JA={}
+_cal=sorted((int(i),v['m']) for i,v in JA.items() if not v.get('n'))   # 재판이 없는 상품의 번호와 발매월
+def first_ok(pid,m,lim=18):
+    """상품 페이지의 가장 이른 달이 정말 첫 발매인지: 번호가 비슷한 상품들보다 1년 반 넘게 늦으면 예전 재판의 달로 본다"""
+    if not _cal: return False
+    i=bisect.bisect(_cal,(int(pid),'')); near=sorted(v for _,v in _cal[max(0,i-20):i+20]); y,k=map(int,near[len(near)//2].split('-'))
+    return int(m[:4])*12+int(m[5:7])<=y*12+k+lim
 def rel_of(pid,page,name=''):
-    """공식 월별 목록의 달을 우선한다. 목록에 있는 상품이면 목록이 다루는 기간의 옛 날짜(연기 전)는 버린다."""
+    """공식 월별 목록의 달을 최근 발매월로 쓰고, 상품 페이지에 남은 그 이전 달을 지난 발매로 붙인다.
+    종류: 최초, 재판, 일반 예약분, 이전 발매(첫 발매인지 확인되지 않은 옛 발매)"""
     base=[list(r) for r in (page or RL.get(pid) or [])]
-    ms=sorted(MOF.get(pid,[]))
+    ja=JA.get(pid); ms=MOF.get(pid,[])+([ja['m']] if ja else [])
     if not ms:
         o=[list(r) for r in (RL.get(pid) or page or [])]
         if len(o)>1 and 'rerelease' in name.lower(): o[-1][1]='재판'
         return o
-    kind={r[0]:r[1] for r in base}
-    old=[r for r in base if r[0] not in MO['months'] and r[0] not in ms]   # 읽지 못한 달과 그 이전은 상품 페이지 값을 남긴다
-    re_=bool(old) or bool(MO['items'].get(pid,{}).get('re')) or 'rerelease' in name.lower()
-    out=old+[[m,kind.get(m) or ('재판' if (re_ or i) else '최초')] for i,m in enumerate(ms)]
-    if re_ and out: out[-1][1]='재판'   # 재판 상품의 마지막 발매는 '재판'으로 통일
-    return out
+    cur=max(ms); n=ja.get('n',0) if ja else 0; kind={r[0]:r[1] for r in base}
+    re_=bool(n) or bool(re.search('rerelease|renewal',name,re.I))  # 리뉴얼 패키지판도 다시 낸 상품이다
+    re_=re_ or (not ja and bool(MO['items'].get(pid,{}).get('re')))
+    old=sorted({r[0] for r in base if r[0]<cur}|{m for m in (ja or {}).get('h',[]) if m<cur})
+    more='일반 예약분' if 'preorder' in name.lower() else '추가 발매'   # 재판 표시 없이 나뉘어 나온 물량(행사 선행 뒤 온라인 예약분 등)
+    if not re_: return [[m,kind.get(m) or '최초'] for m in old]+[[cur,more if old else '최초' if not ja or first_ok(pid,cur,60) else '공식 표기 발매월']]   # 번호보다 5년 넘게 늦으면 첫 발매로 단정하지 않는다
+    out=[]
+    for i,m in enumerate(old):
+        if i==0: k='최초' if len(old)>=max(n,1) or first_ok(pid,m) else '이전 발매'
+        else: k='재판' if len(old)<=max(n,1) else more   # 재판 횟수보다 달이 많으면 나눠 보낸 물량
+        out.append([m,k])
+    return out+[[cur,'재판']]
+def count_re(x,pid):
+    """재판 기록: rn=몇 번째 재판까지 나왔는지(0=공식 목록에 재판 표시 없음). 공식 목록에 없거나, 목록에 재판 표시가 거의 없던 2023년 이전 상품은 적지 않는다"""
+    if pid in JA and (JA[pid].get('n') or len(x['r'])==1 and x['r'][0][1]=='최초' and x['r'][0][0]>='2024'): x['rn']=JA[pid].get('n',0)
 for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
     it=byurl.get(x.get('u','').rstrip('/'))
     if it and it.get('images'): x['g']=pick_photos(it['images'],x.get('img',''))
     _p=re.search(r'/product/(\d+)',x.get('u',''))
-    if _p and MOF.get(_p[1]): x['r']=rel_of(_p[1],x.get('r'),x.get('o',''))
+    if _p and (MOF.get(_p[1]) or _p[1] in JA):
+        x['r']=rel_of(_p[1],(it or {}).get('releases') or x.get('r'),x.get('o','')); count_re(x,_p[1])
     if it:
         for f,g in (('h','height'),('sc','sculptor'),('pt','paint'),('dl','deadline'),('y','price')):
             if not x.get(f) and it.get(g): x[f]=it[g]
@@ -77,7 +96,7 @@ for pid,it in sorted(COL['items'].items()):
     if it.get('tax'): x['tx']=it['tax']
     if it.get('deadline'): x['dl']=it['deadline']
     if it.get('images'): x['g']=pick_photos(it['images'],it.get('image',''))
-    D.append(x)
+    count_re(x,pid); D.append(x)
 
 # 굿스마일 밖의 상품: 공식 사진이 있는 것만 직접 확인해 적은 목록. 사진 사용을 막은 제조사(코토부키야·후류·프라임1 스튜디오·알터·애니플렉스 온라인몰)의 상품은 싣지 않는다
 for _f in ('manual_photo.json',):
@@ -224,6 +243,19 @@ t=t.replace('/*MUL*/{}',j(MUL)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
 t=t.replace('<!--AD:top-->',' <div class="adb top">광고</div>' if ADS else '').replace('<!--AD:mid-->','<div class="wrap"><div class="adb" style="margin-top:22px">광고</div></div>' if ADS else '')
 t=t.replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
 shops=re.findall(r"\['([^']+)','(https?://[^']+)','([^']+)','([^']*)'\]",t)
+def retext(x):
+    """재판 기록 한 줄. templates/index.html 의 reTx 와 같은 말을 쓴다"""
+    n,r=x.get('rn'),x['r']
+    if not r: return ''
+    if n is None: return '재판 상품 (몇 번째인지는 공식 표기 없음)' if '재판' in r[-1][1] else ''
+    if not n: return '재판 기록 없음 (굿스마일 공식 목록 기준)'
+    m=r[-1][0]; up=m>=TODAY.isoformat()[:7] and not any(d[:7]==m and d<=TODAY.isoformat() for d in x.get('sd',[]))   # 화면의 isUp 과 같은 기준
+    t=(f'{fmk(r[-1][0])} 발매분이 ' if up else '')+(f'{n}번째 재판' if n>1 else '첫 재판')+('입니다' if up else f'까지 나왔습니다' if n>1 else '이 나왔습니다')
+    if len(r)==n+1:   # 모든 발매월을 아는 상품만 간격을 적는다
+        g=(int(r[-1][0][:4])-int(r[-2][0][:4]))*12+int(r[-1][0][5:])-int(r[-2][0][5:])
+        t+=f". 직전 발매와의 간격은 {' '.join(v for v in (f'{g//12}년' if g>=12 else '',f'{g%12}개월' if g%12 else '') if v)}입니다"
+    elif len(r)<n+1: t+='. 일부 발매월은 확인되지 않았습니다'
+    return t+'.'
 def won(x): return f"약 {round(x['y']*MUL[x['t']]/1000)*1000:,}원"
 def fmk(v): y,m=v.split('-'); return f"{y}년 {int(m)}월"
 def jo(w,a,b_):   # 받침에 맞는 조사
@@ -290,7 +322,7 @@ for x in D:
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 <section class="sum" id="buy"><h2>{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">{f'<b>상품 페이지</b> 표시가 있는 {npg}곳은 판매처의 이 상품 페이지로 바로 열립니다. ' if npg else ''}“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div></section>
 <p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">공식 상품 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>
-<div class="gb">{summ}<section class="sum"><h2>발매 이력</h2><ul class="rl">{rel}</ul></section>{'<section class="sum"><h2>구성과 특징</h2><ul>'+feat+'</ul></section>' if feat else ''}</div></main>
+<div class="gb">{summ}<section class="sum"><h2>발매 이력</h2><ul class="rl">{rel}</ul>{f'<p>{e(retext(x))}</p>' if retext(x) else ''}</section>{'<section class="sum"><h2>구성과 특징</h2><ul>'+feat+'</ul></section>' if feat else ''}</div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}{'<a href="#alike">비슷한 외형</a>' if lkh else ''}</nav>
 <section class="w det" id="det"><h2>상세 사진 <small>공식 사진 {nimg}장</small></h2><div class="stack">{det}</div></section>
 {f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div><p class="f"><a href="../w/{e(x["w"])}.html">{e(w["n"])} 피규어 {nsim+1}개 모두 보기</a></p></section>' if simh else ''}
