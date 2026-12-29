@@ -529,10 +529,50 @@
   "series": "",
   "type": "scale"
  },
+ "60280": {
+  "name": "Nendoroid Denki Kaminari",
+  "series": "My Hero Academia",
+  "type": "nendo"
+ },
+ "60282": {
+  "name": "Nendoroid Izuku Midoriya: Jukketsu Costume Ver.",
+  "series": "My Hero Academia",
+  "type": "nendo"
+ },
+ "60283": {
+  "name": "Nendoroid Katsuki Bakugo: Jukketsu Costume Ver.",
+  "series": "My Hero Academia",
+  "type": "nendo"
+ },
  "6029": {
   "name": "Rerelease [Nendoroid Mai Sakurajima]",
   "series": "Rascal Does Not Dream of Bunny Girl Senpai",
   "type": "nendo"
+ },
+ "60319": {
+  "name": "Nendoroid Bravern",
+  "series": "Bang Brave Bang Bravern",
+  "type": "nendo"
+ },
+ "60395": {
+  "name": "Nendoroid Light Kaori Miyazono: Spring of Beginning Ver.",
+  "series": "Your Lie in April",
+  "type": "nendo"
+ },
+ "60403": {
+  "name": "Shinobu Oshino: TRICK OR TREAT",
+  "series": "Monogatari Series",
+  "type": "scale"
+ },
+ "60407": {
+  "name": "Kanna: Holiday Ver.",
+  "series": "Miss Kobayashi's Dragon Maid",
+  "type": "scale"
+ },
+ "60412": {
+  "name": "Tamaki Kousaka: 20th Anniversary Ver.",
+  "series": "ToHeart2",
+  "type": "scale"
  },
  "60608": {
   "name": "Nendoroid Ame",
