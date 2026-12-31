@@ -39,6 +39,11 @@
   "series": "Umamusume: Cinderella Gray",
   "type": "nendo"
  },
+ "1136995": {
+  "name": "Nendoroid Ryza: Atelier Ryza 2 Ver.",
+  "series": "Atelier Ryza 2: Lost Legends & the Secret Fairy",
+  "type": "nendo"
+ },
  "1137058": {
   "name": "Nendoroid Shinobu Oshino 2.0",
   "series": "Monogatari Series",
@@ -514,14 +519,44 @@
   "series": "Dandadan",
   "type": "nendo"
  },
+ "55725": {
+  "name": "Nendoroid Ryuko Matoi: Kamui Senketsu Ver.",
+  "series": "KILL la KILL",
+  "type": "nendo"
+ },
+ "55732": {
+  "name": "Nendoroid Lady Nagant",
+  "series": "My Hero Academia",
+  "type": "nendo"
+ },
+ "56024": {
+  "name": "Nendoroid Satsuki Kiryuin: Kamui Junketsu Ver.",
+  "series": "KILL la KILL",
+  "type": "nendo"
+ },
  "5612": {
   "name": "Rerelease [Nendoroid Reg]",
   "series": "Made in Abyss",
   "type": "nendo"
  },
+ "56667": {
+  "name": "Nendoroid Griffith",
+  "series": "Berserk",
+  "type": "nendo"
+ },
+ "56672": {
+  "name": "Nendoroid Bulborb",
+  "series": "Pikmin",
+  "type": "nendo"
+ },
  "56810": {
   "name": "Rerelease [Nendoroid Nanami Arihara]",
   "series": "RIDDLE JOKER",
+  "type": "nendo"
+ },
+ "56835": {
+  "name": "Nendoroid Izuna",
+  "series": "No Game No Life",
   "type": "nendo"
  },
  "56918": {
