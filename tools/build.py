@@ -115,14 +115,14 @@ D=[x for x in D if x.get('img')]
 
 json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
 if PENDING: print('번역 대기(사이트 미게시):',len(PENDING))
-MKKO={'Sentinel':'센티넬','Kyoto Figure':'교토 피규어','Bandai Namco Filmworks':'반다이남코 필름웍스','GOODSMILE RACING':'굿스마일 레이싱','PONY CANYON':'포니캐년','ENSOUTOYS':'엔소토이즈','ABC ANIMATION':'ABC 애니메이션','Phat! Company':'팻 컴퍼니','グッドスマイルアーツ上海':'굿스마일 아츠 상하이','マックスファクトリー':'맥스팩토리','Myethos':'미토스','UNION CREATIVE':'유니온 크리에이티브','KOTOBUKIYA':'코토부키야','PRIME 1 STUDIO':'프라임1 스튜디오','FuRyu':'후류','KADOKAWA':'카도카와','Aniplex':'애니플렉스','MegaHouse':'메가하우스','SQUARE ENIX':'스퀘어 에닉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻 컴퍼니','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
+MKKO={'ORANGE ROUGE':'오랑주 루즈','SEGA':'세가','Sentinel':'센티넬','Kyoto Figure':'교토 피규어','Bandai Namco Filmworks':'반다이남코 필름웍스','GOODSMILE RACING':'굿스마일 레이싱','PONY CANYON':'포니캐년','ENSOUTOYS':'엔소토이즈','ABC ANIMATION':'ABC 애니메이션','Phat! Company':'팻 컴퍼니','グッドスマイルアーツ上海':'굿스마일 아츠 상하이','マックスファクトリー':'맥스팩토리','Myethos':'미토스','UNION CREATIVE':'유니온 크리에이티브','KOTOBUKIYA':'코토부키야','PRIME 1 STUDIO':'프라임1 스튜디오','FuRyu':'후류','KADOKAWA':'카도카와','Aniplex':'애니플렉스','MegaHouse':'메가하우스','SQUARE ENIX':'스퀘어 에닉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻 컴퍼니','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
  'DMM Factory':'DMM 팩토리','MEIFA (Solarain)':'솔라레인','Infinity Studio':'인피니티 스튜디오','Miyuki':'미유키','KLOCKWORX':'클락웍스','Luminous Box':'루미너스 박스','WAVE':'웨이브','WING':'윙','Yostar Shop':'요스타 샵','INTELLIGENT SYSTEMS':'인텔리전트 시스템즈'}
 def tidy(x):
     x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')
     ln=x.get('ln') or ''
-    ln=re.sub(r'(?i)^nendoroid','넨도로이드',ln); ln=re.sub(r'(?i)(1/\d+)\s*scale',r'\1 스케일',ln); ln=re.sub(r'(?i)^scale figure$','스케일 피규어',ln)
+    ln=re.sub(r'(?i)^nendoroid','넨도로이드',ln); ln=re.sub(r'(?i)(1/\d+(?:\.\d+)?)\s*scale',r'\1 스케일',ln); ln=re.sub(r'(?i)^scale figure$','스케일 피규어',ln)
     x['ln']=ln
-    m=re.search(r'1/\d+',ln+' '+(x.get('o') or ''))
+    m=re.search(r'1/\d+(?:\.\d+)?',ln+' '+(x.get('o') or ''))
     if m: x['sl']=m.group(0)+' 스케일'
     elif x['t']=='nendo': x['sl']='논스케일'
     elif x['t']=='figma': x['sl']='논스케일 가동'

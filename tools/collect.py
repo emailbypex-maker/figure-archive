@@ -152,7 +152,7 @@ def classify(name, spec):
         return 'nendo', 'Nendoroid' + (f' #{num.group(1)}' if num else '')
     if n.startswith('figma'):
         return 'figma', 'figma'
-    m = re.search(r'1/(\d+)\s*scale', spec, re.I)
+    m = re.search(r'1/(\d+(?:\.\d+)?)\s*scale', spec, re.I)
     if m:
         return 'scale', f'1/{m.group(1)} scale'
     return None, ''
@@ -211,13 +211,13 @@ def parse(pid, url, h):
     spec = field(t, 'Specifications')
     if typ == 'scale' and not re.search(r'painted', spec, re.I):
         typ = None   # 무도색 조립 키트 제외
-    if not typ and pid in ADD and re.search(r'painted', spec, re.I) and re.search(r'1/\d+\s*scale', spec, re.I):
+    if not typ and pid in ADD and re.search(r'painted', spec, re.I) and re.search(r'1/\d+(?:\.\d+)?\s*scale', spec, re.I):
         typ = 'scale'   # 공식 분류가 그냥 Figure 인 도색 완성품
     if not typ:
         return {'ok': False, 'why': 'out-of-scope', 'name': name, 'cat': cat or cat2}
     line = {'figma': 'figma', 'nendo': 'Nendoroid'}.get(typ, '')
     if typ == 'scale':
-        m = re.search(r'1/(\d+)\s*scale', spec, re.I)
+        m = re.search(r'1/(\d+(?:\.\d+)?)\s*scale', spec, re.I)
         line = f'1/{m.group(1)} scale' if m else 'Scale figure'
     num = re.search(r'"item_name":"[^"]*","item_brand"', h)
     price = 0
