@@ -459,6 +459,36 @@
   "series": "Gintama",
   "type": "nendo"
  },
+ "36001": {
+  "name": "Nendoroid Kurisu Makise 2.0",
+  "series": "STEINS;GATE",
+  "type": "nendo"
+ },
+ "36006": {
+  "name": "Nendoroid Toshiro Hijikata",
+  "series": "Gintama",
+  "type": "nendo"
+ },
+ "36007": {
+  "name": "Nendoroid Sogo Okita",
+  "series": "Gintama",
+  "type": "nendo"
+ },
+ "36018": {
+  "name": "Nendoroid FrostNova(Rerelease)",
+  "series": "Arknights",
+  "type": "nendo"
+ },
+ "36078": {
+  "name": "Nendoroid Kenmochi Toya",
+  "series": "NIJISANJI",
+  "type": "nendo"
+ },
+ "36109": {
+  "name": "Nendoroid Inui Toko",
+  "series": "NIJISANJI",
+  "type": "nendo"
+ },
  "36226": {
   "name": "Rerelease [Nendoroid Nanachi: New Outfit Ver.]",
   "series": "Made in Abyss: The Golden City of the Scorching Sun",
@@ -473,6 +503,16 @@
   "name": "Rerelease [Nendoroid Momo]",
   "series": "Dandadan",
   "type": "nendo"
+ },
+ "44489": {
+  "name": "Ryza (Reisalin Stout)",
+  "series": "Atelier Ryza: Ever Darkness & the Secret Hideout",
+  "type": "scale"
+ },
+ "45331": {
+  "name": "Kurisu Makise: Wedding Dress Ver.",
+  "series": "STEINS;GATE",
+  "type": "scale"
  },
  "55725": {
   "name": "Nendoroid Ryuko Matoi: Kamui Senketsu Ver.",
