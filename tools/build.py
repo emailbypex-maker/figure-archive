@@ -289,7 +289,7 @@ def alike(x):
         s=(3 if sh(A,B,'h') else 0)+eq(B,'l',1)+eq(B,'m',1)+(2 if set(A.get('s',[]))&set(B.get('s',[]))-{'생머리'} else 0)+eq(B,'o',3)+(2 if sh(A,B,'c') else 0)+min(4,2*(sh(A,B,'f')+sh(A,B,'i')))+eq(B,'p',.5)+eq(B,'b',.5)+(1 if x['t']==y['t'] else 0)
         if s>=8: r.append((-s,y['id'],y))
     return [y for _,_,y in sorted(r,key=lambda v:v[:2])[:8]]
-HN='''<nav class="hn" aria-label="바로가기"><a href="../w/index.html">원작별</a><a href="../c/index.html">캐릭터별</a><a href="../k/index.html">제조사별</a><a href="../m/index.html">월별 발매</a></nav><form class="hs" role="search" onsubmit="location.href='../index.html#q='+encodeURIComponent(this.q.value.trim());return false"><input name="q" type="search" required placeholder="피규어, 원작 이름 검색" aria-label="피규어 검색"><button>검색</button></form>'''
+HN='''<nav class="hn" aria-label="바로가기"><a href="../w/index.html">원작별</a><a href="../c/index.html">캐릭터별</a><a href="../k/index.html">제조사별</a><a href="../m/index.html">월별 발매</a><a href="../stats/index.html">통계</a></nav><form class="hs" role="search" onsubmit="location.href='../index.html#q='+encodeURIComponent(this.q.value.trim());return false"><input name="q" type="search" required placeholder="피규어, 원작 이름 검색" aria-label="피규어 검색"><button>검색</button></form>'''
 def crumbs(*a):
     """검색 결과에 '피규어리 > 원작 > 상품' 경로가 보이게 하는 표시. a: (이름, 사이트 안 주소)"""
     return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':f"{cfg['base']}/{u}"} for i,(n,u) in enumerate((('피규어리',''),)+a)]},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script>'
@@ -530,7 +530,14 @@ shell('c/index.html','캐릭터별 피규어 목록',f'피규어가 {MINC}개 �
 shell('k/index.html','제조사별 피규어 목록',f'피규어 제조사 {len(BK)}곳의 상품을 모았습니다.','제조사별 피규어',f'<div class="w"><p class="f">이 사이트에 상품이 {MINC}개 이상 등록된 제조사를 많은 순서로 보여 줍니다. 제조사가 낸 모든 상품은 아닙니다.</p><div class="ls">'+''.join(row(KS[m]+'.html',m,kinds(BK[m])) for m in sorted(BK,key=lambda m:(-len(BK[m]),m)))+'</div></div>')
 ml=[('발매 예정',[m for m in MS if m>=THIS]),('지난 발매',[m for m in reversed(MS) if m<THIS])]
 shell('m/index.html','월별 피규어 발매 일정',f'{fmk(MS[0])}부터 {fmk(MS[-1])}까지 달마다 발매되는 피규어를 정리했습니다.' if MS else '월별 발매 일정','월별 발매 일정',''.join(f'<section class="w"><h2>{a}</h2><div class="ls">'+''.join(row(m+'.html',fmk(m),kinds(BM[m])) for m in l)+'</div></section>' for a,l in ml if l))
-extra=['w/index.html','c/index.html','k/index.html','m/index.html']+extra
+# 데이터로 보는 피규어: 계산과 문장은 tools/stats.py
+import stats
+os.makedirs(P('stats'),exist_ok=True)
+try:
+    _ds,_body=stats.page(D,W,BW,BM,BC,MS,vol,jo,out,TODAY,PM['checked'],clink,klink)
+    shell('stats/index.html','피규어 가격대, 크기, 발매 통계',_ds,'데이터로 보는 피규어',_body)
+except Exception as _x: print('::warning::통계 페이지를 만들지 못해 이전 것을 그대로 둠:',repr(_x))   # 통계 하나 때문에 매일 갱신이 멈추지 않게 한다
+extra=['w/index.html','c/index.html','k/index.html','m/index.html','stats/index.html']+extra
 urls=[cfg['base']+'/',cfg['base']+'/about.html']+[f"{cfg['base']}/{u}" for u in extra]+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 nf=open(P('templates','404.html')).read().replace('{BASE}',cfg['base']).replace('{LOGO}',LOGO)
