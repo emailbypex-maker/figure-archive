@@ -1,4 +1,4 @@
-"""data/*.json 으로 사이트 파일(index.html, p/*.html, w/*.html, m/*.html, sitemap.xml, robots.txt, privacy.html, about.html)을 만든다.
+"""data/*.json 으로 사이트 파일(index.html, p/*.html, w/*.html, m/*.html, c/*.html, k/*.html, sitemap.xml, robots.txt, privacy.html, about.html)을 만든다.
 curated(검수된 데이터)가 우선이고, collected(자동 수집)는 curated에 없는 상품만 '원문 정보'로 붙는다."""
 import bisect, json, html, re, hashlib, os, sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -74,6 +74,7 @@ for x in D:   # 검수 상품에도 공식 사진 목록을 붙인다
 try: SHIP=json.load(open(P('data','ship.json')))['items']   # 공식 출하 일정표의 날짜
 except Exception: SHIP={}
 def slug(t): return 's-'+hashlib.md5(t.encode()).hexdigest()[:8]
+def mkslug(raw): return re.sub(r'[^a-z0-9]+','-',raw.lower()).strip('-') or 'k-'+hashlib.md5(raw.encode()).hexdigest()[:8]
 def color(t): h=int(hashlib.md5(t.encode()).hexdigest()[:6],16); return '#%02x%02x%02x'%(60+h%120,60+(h>>8)%120,60+(h>>16)%120)
 PENDING={}
 for pid,it in sorted(COL['items'].items()):
@@ -114,7 +115,7 @@ D=[x for x in D if x.get('img')]
 
 json.dump(PENDING,open(P('data','pending_ko.json'),'w'),ensure_ascii=False,indent=1)
 if PENDING: print('번역 대기(사이트 미게시):',len(PENDING))
-MKKO={'Sentinel':'센티넬','Kyoto Figure':'교토 피규어','Bandai Namco Filmworks':'반다이남코 필름웍스','GOODSMILE RACING':'굿스마일 레이싱','PONY CANYON':'포니캐년','ENSOUTOYS':'엔소토이즈','ABC ANIMATION':'ABC 애니메이션','Phat! Company':'팻 컴퍼니','Myethos':'미토스','UNION CREATIVE':'유니온 크리에이티브','KOTOBUKIYA':'코토부키야','PRIME 1 STUDIO':'프라임1 스튜디오','FuRyu':'후류','KADOKAWA':'카도카와','Aniplex':'애니플렉스','MegaHouse':'메가하우스','SQUARE ENIX':'스퀘어 에닉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻!','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
+MKKO={'Sentinel':'센티넬','Kyoto Figure':'교토 피규어','Bandai Namco Filmworks':'반다이남코 필름웍스','GOODSMILE RACING':'굿스마일 레이싱','PONY CANYON':'포니캐년','ENSOUTOYS':'엔소토이즈','ABC ANIMATION':'ABC 애니메이션','Phat! Company':'팻 컴퍼니','グッドスマイルアーツ上海':'굿스마일 아츠 상하이','マックスファクトリー':'맥스팩토리','Myethos':'미토스','UNION CREATIVE':'유니온 크리에이티브','KOTOBUKIYA':'코토부키야','PRIME 1 STUDIO':'프라임1 스튜디오','FuRyu':'후류','KADOKAWA':'카도카와','Aniplex':'애니플렉스','MegaHouse':'메가하우스','SQUARE ENIX':'스퀘어 에닉스','Wonderful Works':'원더풀 웍스','Sushing':'수싱','Phat!':'팻 컴퍼니','Good Smile Company':'굿스마일컴퍼니','Max Factory':'맥스팩토리','Good Smile Arts Shanghai':'굿스마일 아츠 상하이','Good Smile Arts':'굿스마일 아츠','Claynel':'클레이넬',
  'DMM Factory':'DMM 팩토리','MEIFA (Solarain)':'솔라레인','Infinity Studio':'인피니티 스튜디오','Miyuki':'미유키','KLOCKWORX':'클락웍스','Luminous Box':'루미너스 박스','WAVE':'웨이브','WING':'윙','Yostar Shop':'요스타 샵','INTELLIGENT SYSTEMS':'인텔리전트 시스템즈'}
 def tidy(x):
     x['mk']=MKKO.get(x.get('mk'),x.get('mk') or '제조사 미확인')
@@ -131,12 +132,46 @@ def tidy(x):
     x['mks']={'굿스마일컴퍼니':'굿스마일','굿스마일 아츠 상하이':'굿스마일 상하이','굿스마일 아츠':'굿스마일 아츠'}.get(x['mk'],x['mk'])
     return x
 D=[tidy(x) for x in D]
+# ---- 캐릭터별(c/)·제조사별(k/) 묶음. 이름 정리 규칙은 data/chars.json ----
+CH=json.load(open(P('data','chars.json')))
+_grp={o:m for m,v in CH['works'].items() for o in v}
+def cgroup(x): n=W[x['w']]['n']; return _grp.get(n,n)   # 같은 캐릭터로 볼 원작 묶음. 묶음이 다르면 이름이 같아도 섞지 않는다
+for x in D:
+    new=CH['spell'].get(cgroup(x),{}).get(x.get('c'))
+    if new: x['k']=(x.get('k','')+' '+x['c']).strip(); x['c']=new   # 예전 표기로도 검색되게 남긴다
+def charsof(x):
+    a=CH['also'].get(cgroup(x),{}); o=[]
+    for c in (x.get('c') or '').split(' · '):
+        c=next((k for k,v in a.items() if k!=c and c in v and k in x['n']),c)   # 캐릭터는 '하츠네 미쿠', 상품 이름은 '레이싱 미쿠'인 경우
+        o+=a.get(c,[c])
+    return [c for c in dict.fromkeys(o) if c and c not in CH['skip']]
 # 권리자 요청 처리: data/hide.json 에 적은 상품·제조사는 사진이나 페이지 전체를 내린다
 HD=json.load(open(P('data','hide.json'))) if os.path.exists(P('data','hide.json')) else {}
 D=[x for x in D if x['id'] not in HD.get('items',[])]
 for x in D:
     if HD.get('all_photos') or x['id'] in HD.get('photos',[]) or x['mk'] in HD.get('maker_photos',[]):
         x.pop('img',None); x.pop('g',None)
+MINC=2   # 상품이 이보다 적은 캐릭터·제조사는 페이지를 만들지 않는다
+BC,BK={},{}
+for x in D:
+    for c in charsof(x): BC.setdefault((cgroup(x),c),[]).append(x)
+    if x['mk']!='제조사 미확인': BK.setdefault(x['mk'],[]).append(x)
+BC={k:v for k,v in BC.items() if len(v)>=MINC}; BK={k:v for k,v in BK.items() if len(v)>=MINC}
+CS={k:'c-'+hashlib.md5('|'.join(k).encode()).hexdigest()[:8] for k in BC}
+_raw={}
+for a,b in sorted(MKKO.items(),key=lambda v:not v[0].isascii()): _raw.setdefault(b,a)   # 주소는 영어 이름으로
+KS={m:mkslug(_raw.get(m,m)) for m in BK}
+assert len(set(CS.values()))==len(CS) and len(set(KS.values()))==len(KS),'캐릭터·제조사 주소가 겹침'
+for x in D:
+    cp=[[CS[k],k[1]] for c in charsof(x) if (k:=(cgroup(x),c)) in CS]
+    if cp: x['cp']=cp
+# 사람이 볼 것: 다른 원작에 같은 이름이 있거나, 한 묶음 안에 순서만 다르거나 한 글자만 다른 이름
+_all={(cgroup(x),c) for x in D for c in charsof(x)}; _by={}
+for g_,c in _all: _by.setdefault(c,set()).add(g_)
+_dup=sorted((c,sorted(v)) for c,v in _by.items() if len(v)>1)
+if _dup: print('이름은 같고 원작이 달라 나눈 캐릭터:',_dup)
+_near=sorted((g_,a,b) for g_,a in _all for h_,b in _all if g_==h_ and a<b and len(a)>3 and (sorted(a.split())==sorted(b.split()) or len(a)==len(b) and sum(p!=q for p,q in zip(a,b))==1))
+if _near: print('같은 캐릭터인지 확인할 이름(같으면 chars.json 의 spell 에 추가):',_near)
 # 예약 마감일 정리: 2100년은 '정해지지 않음' 표시값, 재판 상품에 남은 옛 마감일은 첫 판매 때 것이라 둘 다 뺀다
 for x in D:
     if x.get('dl') and (x['dl']>='2099' or ('(재판)' in x['n'] and x['dl']<TODAY.isoformat())): x.pop('dl')
@@ -254,7 +289,7 @@ def alike(x):
         s=(3 if sh(A,B,'h') else 0)+eq(B,'l',1)+eq(B,'m',1)+(2 if set(A.get('s',[]))&set(B.get('s',[]))-{'생머리'} else 0)+eq(B,'o',3)+(2 if sh(A,B,'c') else 0)+min(4,2*(sh(A,B,'f')+sh(A,B,'i')))+eq(B,'p',.5)+eq(B,'b',.5)+(1 if x['t']==y['t'] else 0)
         if s>=8: r.append((-s,y['id'],y))
     return [y for _,_,y in sorted(r,key=lambda v:v[:2])[:8]]
-HN='''<nav class="hn" aria-label="바로가기"><a href="../w/index.html">원작별</a><a href="../m/index.html">월별 발매</a></nav><form class="hs" role="search" onsubmit="location.href='../index.html#q='+encodeURIComponent(this.q.value.trim());return false"><input name="q" type="search" required placeholder="피규어, 원작 이름 검색" aria-label="피규어 검색"><button>검색</button></form>'''
+HN='''<nav class="hn" aria-label="바로가기"><a href="../w/index.html">원작별</a><a href="../c/index.html">캐릭터별</a><a href="../k/index.html">제조사별</a><a href="../m/index.html">월별 발매</a></nav><form class="hs" role="search" onsubmit="location.href='../index.html#q='+encodeURIComponent(this.q.value.trim());return false"><input name="q" type="search" required placeholder="피규어, 원작 이름 검색" aria-label="피규어 검색"><button>검색</button></form>'''
 def crumbs(*a):
     """검색 결과에 '피규어리 > 원작 > 상품' 경로가 보이게 하는 표시. a: (이름, 사이트 안 주소)"""
     return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':f"{cfg['base']}/{u}"} for i,(n,u) in enumerate((('피규어리',''),)+a)]},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script>'
@@ -270,7 +305,7 @@ AL=json.load(open(P('data','alias.json'))); _wn={v['n']:v for v in W.values()}
 for n,a in AL.items():
     if n in _wn: _wn[n]['k']=(_wn[n].get('k','')+' '+a).strip()
 if set(AL)-set(_wn): print('줄임말의 원작을 찾지 못함:',sorted(set(AL)-set(_wn)))
-t=t.replace('/*MUL*/{}',j(MUL)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
+t=t.replace('/*KS*/{}',j(KS)).replace('/*MUL*/{}',j(MUL)).replace('/*W*/{}',j(W)).replace('/*D*/[]',j(D))
 t=t.replace('<!--AD:top-->',' <div class="adb top">광고</div>' if ADS else '').replace('<!--AD:mid-->','<div class="wrap"><div class="adb" style="margin-top:22px">광고</div></div>' if ADS else '')
 t=t.replace("/*MAIL_U*/''",j(cfg.get('contact_user',''))).replace("/*MAIL_H*/''",j(cfg.get('contact_host','')))
 shops=re.findall(r"\['([^']+)','(https?://[^']+)','([^']+)','([^']*)'\]",t)
@@ -375,14 +410,14 @@ for x in D:
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리로 돌아가기"><span aria-hidden="true">←</span>{LOGO}</a>{HN}</div></header>
 <main class="w g"><div><div class="im" id="im">{img}</div>{f'<div class="gal" id="gal">{gal}</div><p class="f">사진 출처: 제조사 또는 공식 유통사 페이지</p>' if gal else ''}</div>
-<div><small><a href="../w/{e(x['w'])}.html">{e(w['n'])}</a> · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에서 일정 보기</a><p class="ms"><span>{e(x['mk'])}</span><span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
+<div><small><a href="../w/{e(x['w'])}.html">{e(w['n'])}</a> · {e(x['ln'])}</small><h1>{e(x['n'])}</h1><button class="fav" id="fav" data-id="{e(x['id'])}">☆ 찜하기</button> <a class="fav" style="text-decoration:none;display:inline-flex;align-items:center" href="../index.html#diary-{e(x['id'])}">다이어리에서 일정 보기</a><p class="ms">{''.join(f'<a href="../c/{s_}.html">{e(c)}</a>' for s_,c in x.get('cp',[]))}{f'<a href="../k/{KS[x["mk"]]}.html">{e(x["mk"])}</a>' if x['mk'] in KS else f"<span>{e(x['mk'])}</span>"}<span>{e(x['sl'])}</span></p><p class="o">{e(x['o'])}</p><div class="p">{price}</div>
 <dl>{''.join(f'<dt>{a}</dt><dd>{e(str(b))}</dd>' for a,b in rows)}</dl>
 <section class="sum" id="buy"><h2>{"과거 판매품 · 재고와 중고 확인" if past else "국내 구매처"}</h2>{plist}{'<p class="f old">발매 후 18개월이 지난 상품입니다. 정식 유통이 끝났을 수 있어 판매처에 재고가 없거나 중고로만 구할 수 있습니다.</p>' if past else ""}<p class="f">“에서 찾기” 버튼은 “{e(kw)}” 검색 결과를 새 창으로 엽니다. 취급하지 않는 판매처에서는 결과가 없을 수 있습니다.</p><div class="sh">{shop}</div></section>
 <p class="f">“약”이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 평균 비율로 계산한 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 제조사와 권리자에게 있습니다. 판매처 링크는 대가를 받지 않는 일반 링크입니다. <a href="{e(x['u'])}" rel="noopener">공식 상품 정보</a> · <a href="../privacy.html">개인정보처리방침</a></p></div>
 <div class="gb">{summ}<section class="sum"><h2>발매 이력</h2><ul class="rl">{rel}</ul>{f'<p>{e(retext(x))}</p>' if retext(x) else ''}</section>{'<section class="sum"><h2>구성과 특징</h2><ul>'+feat+'</ul></section>' if feat else ''}</div></main>
 <nav class="w tabs" aria-label="상품 정보 바로가기"><a href="#det">상세 사진</a><a href="#buy">구매처</a>{'<a href="#sim">같은 원작</a>' if simh else ''}{'<a href="#alike">비슷한 외형</a>' if lkh else ''}</nav>
 <section class="w det" id="det"><h2>상세 사진 <small>공식 사진 {nimg}장</small></h2><div class="stack">{det}</div></section>
-{f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div><p class="f"><a href="../w/{e(x["w"])}.html">{e(w["n"])} 피규어 {nsim+1}개 모두 보기</a></p></section>' if simh else ''}
+{f'<section class="w" id="sim"><h2>같은 원작의 다른 피규어 <small>{e(w["n"])}</small></h2><div class="cds">{simh}</div><p class="f"><a href="../w/{e(x["w"])}.html">{e(w["n"])} 피규어 {nsim+1}개 모두 보기</a>{''.join(f' · <a href="../c/{s_}.html">{e(c)} 피규어 {len(BC[(cgroup(x),c)])}개</a>' for s_,c in x.get('cp',[]) if len(BC[(cgroup(x),c)])!=nsim+1)}</p></section>' if simh else ''}
 {f'<section class="w" id="alike"><h2>비슷한 외형의 피규어 <small>머리색·의상·특징 기준</small></h2><div class="cds">{lkh}</div></section>' if lkh else ''}
 {'<div class="w ads"><div class="adb">광고</div><div class="adb">광고</div></div>' if ADS else ''}
 <footer class="w f" style="padding:24px 16px 40px">피규어리 · 비공식 정보 사이트 · 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다. <a href="../about.html">사이트 소개</a> · <a href="../privacy.html">개인정보처리방침</a></footer><script>{{const id='{x['id']}';document.getElementById('bk').onclick=ev=>{{if(document.referrer.startsWith(location.origin)&&history.length>1&&!document.referrer.includes('/p/')){{ev.preventDefault();history.back()}}}};const L=k=>{{try{{return JSON.parse(localStorage.getItem(k)||'[]')}}catch(e){{return[]}}}},S=(k,v)=>{{try{{localStorage.setItem(k,JSON.stringify(v))}}catch(e){{}}}};S('fa_recent',[id,...L('fa_recent').filter(i=>i!==id)].slice(0,20));const f=document.getElementById('fav'),paint=()=>{{const on=L('fa_fav').includes(id);f.textContent=on?'★ 찜함':'☆ 찜하기';f.classList.toggle('on',on)}};paint();f.onclick=()=>{{const v=L('fa_fav');S('fa_fav',v.includes(id)?v.filter(i=>i!==id):[id,...v]);paint()}}}}{{const g=document.getElementById('gal'),b=document.getElementById('im'),v=document.getElementById('vw'),f=b&&b.querySelector('.fcw,.nfw,.ph');
@@ -410,7 +445,10 @@ def prange(v):
 def kinds(v): return ', '.join(f"{n} {c}개" for t_,n in TN if (c:=sum(1 for x in v if x['t']==t_)))
 def card(x,sub):
     return f'<a class="cd" href="../p/{e(x["id"])}.html"><span class="ci">{face(x) if x.get("img") else ""}</span><b>{e(x["n"])}</b><small>{e(sub)}</small><span>{won(x) if x.get("y") else "가격 미정"}</span></a>'
-def block(title,v,sub,note=''):
+def block(title,v,sub,note='',cut=0):
+    """cut: 이보다 많으면 나머지를 접어 둔다(펼치기 전에는 사진을 받지 않는다)"""
+    if cut and len(v)>cut+12:
+        return block(title,v[:cut],sub,note).replace(f'<small>{cut}개</small>',f'<small>{len(v)}개</small>',1).removesuffix('</section>')+f'<details class="more"><summary>나머지 {len(v)-cut}개 더 보기</summary><div class="cds">{"".join(card(x,sub(x)) for x in v[cut:])}</div></details></section>'
     return f'<section class="w"><h2>{e(title)} <small>{len(v)}개</small></h2>{f"<p class=f>{e(note)}</p>" if note else ""}<div class="cds">{"".join(card(x,sub(x)) for x in v)}</div></section>' if v else ''
 def facts(rows): return '<div class="sum facts"><dl>'+''.join(f'<dt>{e(a)}</dt><dd>{b}</dd>' for a,b in rows if b)+'</dl></div>'
 def shell(path,title,desc,h1,body,index=True,img='',up=()):
@@ -422,7 +460,7 @@ def shell(path,title,desc,h1,body,index=True,img='',up=()):
 <header class="hd"><div class="w"><a href="../index.html" id="bk" aria-label="피규어리 첫 화면">{LOGO}</a>{HN}</div></header>
 <main><div class="w"><h1 class="lt">{e(h1)}</h1></div>{body}</main>
 <footer class="w f" style="padding:24px 16px 40px">"약"이 붙은 가격은 국내 판매 예측가이며 실제 판매가와 다를 수 있습니다. 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있습니다. <a href="../about.html">사이트 소개</a> · <a href="../privacy.html">개인정보처리방침</a></footer></body></html>''')
-for d in ('w','m'):
+for d in ('w','m','c','k'):
     os.makedirs(P(d),exist_ok=True)
     for f in os.listdir(P(d)): os.remove(P(d,f))
 BW=collections.defaultdict(list); BM=collections.defaultdict(list)
@@ -439,22 +477,35 @@ def rsub(x):
     if not x['r']: return '발매월 미확인'
     d=shipday(x)
     return (md(d) if d and d[:4]==str(TODAY.year) else f"{d[:4]}년 {md(d)}" if d else fmk(last(x)))+(' 재판' if '재판' in x['r'][-1][1] else '')
-for k,v in BW.items():
-    n=W[k]['n']
+def listing(path,n,v,more,up_,lead='',cut=0):
+    """원작별·캐릭터별·제조사별 페이지가 함께 쓰는 본문: 예약 중 → 발매 예정 → 발매된 상품 → 발매월 미확인. more: 그 페이지에만 있는 정보 줄"""
     op=sorted((x for x in v if opened(x)),key=lambda x:(x['dl'],x['id']))
     up=sorted((x for x in v if not opened(x) and x['r'] and not out(x)),key=lambda x:(last(x),shipday(x) or '9',x['id']))
     old=sorted((x for x in v if not opened(x) and out(x)),key=lambda x:(last(x),x['id']),reverse=True)
     un=[x for x in v if not opened(x) and not x['r']]
     nx=sorted({last(x) for x in v if x['r'] and not out(x)})
-    ch=collections.Counter(x['c'] for x in v if x.get('c') and x['c']!=n)
     rows=[('상품',e(kinds(v)))]+[(f'{a.split()[0]} 예측가',prange([x for x in v if x['t']==t_])) for t_,a in TN]+[
         ('다음 발매',f"{mlink(nx[0])} · {sum(1 for x in v if last(x)==nx[0] and not out(x))}개" if nx else ''),
-        ('예약 중',f"{len(op)}개, 가장 빠른 마감 {md(op[0]['dl'])}" if op else ''),
-        ('캐릭터',e(', '.join(c for c,_ in ch.most_common(12))+(f' 외 {len(ch)-12}' if len(ch)>12 else '')) if len(ch)>1 else '')]
-    ds=f"{n} 피규어 {len(v)}개를 발매 시기와 가격으로 정리했습니다. {kinds(v)}."+(f" 다음 발매는 {fmk(nx[0])}입니다." if nx else '')
-    body=f'<div class="w"><p class="f">{e(ds)}</p>{facts(rows)}</div>'+block('예약 중',op,lambda x:f"{md(x['dl'])} 마감 · {rsub(x)}",'마감일은 제조사 기준이며 판매처마다 다를 수 있습니다.')+block('발매 예정',up,rsub)+block('발매된 상품',old,rsub)+block('발매월 미확인',un,rsub)
-    ok=len(v)>=MINP; shell(f'w/{k}.html',f'{n} 피규어 목록과 발매 일정',ds,f'{n} 피규어',body,ok,next((x['img'] for x in op+up+old+un if x['t']=='scale'),v[0]['img'] if v[0].get('img') else ''),(('원작별 피규어','w/index.html'),))
-    if ok: extra.append(f'w/{k}.html')
+        ('예약 중',f"{len(op)}개, 가장 빠른 마감 {md(op[0]['dl'])}" if op else '')]+more
+    ds=f"{lead or n} 피규어 {len(v)}개를 발매 시기와 가격으로 정리했습니다. {kinds(v)}."+(f" 다음 발매는 {fmk(nx[0])}입니다." if nx else '')
+    body=f'<div class="w"><p class="f">{e(ds)}</p>{facts(rows)}</div>'+block('예약 중',op,lambda x:f"{md(x['dl'])} 마감 · {rsub(x)}",'마감일은 제조사 기준이며 판매처마다 다를 수 있습니다.',cut=cut)+block('발매 예정',up,rsub,cut=cut)+block('발매된 상품',old,rsub,cut=cut)+block('발매월 미확인',un,rsub,cut=cut)
+    ok=len(v)>=MINP; shell(path,f'{lead or n} 피규어 목록과 발매 일정',ds,f'{n} 피규어',body,ok,next((x['img'] for x in op+up+old+un if x['t']=='scale' and x.get('img')),v[0].get('img','')),(up_,))
+    if ok: extra.append(path)
+clink=lambda k: f'<a href="../c/{CS[k]}.html">{e(k[1])}</a>'
+klink=lambda m: f'<a href="../k/{KS[m]}.html">{e(m)}</a>' if m in KS else e(m)
+def tops(c,link,n,unit):   # 많은 순으로 n개까지 잇고 나머지는 수만 적는다
+    c=sorted(c.items(),key=lambda a:-a[1]); return ', '.join(f'{link(k)} {v}' for k,v in c[:n])+(f' 외 {len(c)-n}{unit}' if len(c)>n else '')
+def chline(v,n):   # 원작의 캐릭터 줄: 페이지가 있는 캐릭터는 잇는다
+    ch=collections.Counter((cgroup(x),c) for x in v for c in charsof(x) if c!=n)
+    return ', '.join(clink(k) if k in CS else e(k[1]) for k,_ in ch.most_common(12))+(f' 외 {len(ch)-12}' if len(ch)>12 else '') if len(ch)>1 or any(k in CS for k in ch) else ''
+for k,v in BW.items(): listing(f'w/{k}.html',W[k]['n'],v,[('캐릭터',chline(v,W[k]['n']))],('원작별 피규어','w/index.html'))
+for k,v in BC.items():
+    g_,c=k; sib=sorted((q for q in BC if q[0]==g_ and q!=k),key=lambda q:-len(BC[q]))
+    listing(f'c/{CS[k]}.html',c,v,[('원작',tops(collections.Counter(x['w'] for x in v),wlink,6,'개 원작')),('제조사',tops(collections.Counter(x['mk'] for x in v),klink,6,'곳')),
+        ('같은 원작',', '.join(clink(q) for q in sib[:12])+(f' 외 {len(sib)-12}' if len(sib)>12 else ''))],('캐릭터별 피규어','c/index.html'),c if c==g_ else f'{c} ({g_})',60)
+for m,v in BK.items():
+    listing(f'k/{KS[m]}.html',m,v,[('원작',tops(collections.Counter(x['w'] for x in v),wlink,10,'개 원작')),
+        ('캐릭터',tops({q:n_ for q in BC if (n_:=sum(1 for x in BC[q] if x['mk']==m))>1},clink,10,'명'))],('제조사별 피규어','k/index.html'),'',60)
 BAND=[(0,50000,'5만 원 미만'),(50000,100000,'5만~10만 원'),(100000,200000,'10만~20만 원'),(200000,300000,'20만~30만 원'),(300000,10**9,'30만 원 이상')]
 for i,m in enumerate(MS):
     v=BM[m]; kd=lambda x:next(r[1] for r in reversed(x['r']) if r[0]==m)
@@ -475,9 +526,11 @@ for i,m in enumerate(MS):
 row=lambda u,a,b: f'<a href="{e(u)}"><b>{e(a)}</b><small>{e(b)}</small></a>'
 wl=sorted(BW,key=lambda k:(-len(BW[k]),W[k]['n']))
 shell('w/index.html','원작별 피규어 목록',f'원작 {len(BW)}개의 피규어를 작품별로 모았습니다.','원작별 피규어',f'<div class="w"><p class="f">상품이 많은 원작부터 보여 줍니다.</p><div class="ls">'+''.join(row(k+'.html',W[k]['n'],kinds(BW[k])) for k in wl)+'</div></div>')
+shell('c/index.html','캐릭터별 피규어 목록',f'피규어가 {MINC}개 이상 나온 캐릭터 {len(BC)}명을 모았습니다.','캐릭터별 피규어',f'<div class="w"><p class="f">피규어가 {MINC}개 이상 등록된 캐릭터를 많은 순서로 보여 줍니다. 이름이 같아도 원작이 다르면 따로 모읍니다.</p><div class="ls">'+''.join(row(CS[k]+'.html',k[1],(k[0]+' · ' if k[0]!=k[1] else '')+kinds(BC[k])) for k in sorted(BC,key=lambda k:(-len(BC[k]),k[1],k[0])))+'</div></div>')
+shell('k/index.html','제조사별 피규어 목록',f'피규어 제조사 {len(BK)}곳의 상품을 모았습니다.','제조사별 피규어',f'<div class="w"><p class="f">이 사이트에 상품이 {MINC}개 이상 등록된 제조사를 많은 순서로 보여 줍니다. 제조사가 낸 모든 상품은 아닙니다.</p><div class="ls">'+''.join(row(KS[m]+'.html',m,kinds(BK[m])) for m in sorted(BK,key=lambda m:(-len(BK[m]),m)))+'</div></div>')
 ml=[('발매 예정',[m for m in MS if m>=THIS]),('지난 발매',[m for m in reversed(MS) if m<THIS])]
 shell('m/index.html','월별 피규어 발매 일정',f'{fmk(MS[0])}부터 {fmk(MS[-1])}까지 달마다 발매되는 피규어를 정리했습니다.' if MS else '월별 발매 일정','월별 발매 일정',''.join(f'<section class="w"><h2>{a}</h2><div class="ls">'+''.join(row(m+'.html',fmk(m),kinds(BM[m])) for m in l)+'</div></section>' for a,l in ml if l))
-extra=['w/index.html','m/index.html']+extra
+extra=['w/index.html','c/index.html','k/index.html','m/index.html']+extra
 urls=[cfg['base']+'/',cfg['base']+'/about.html']+[f"{cfg['base']}/{u}" for u in extra]+[f"{cfg['base']}/p/{x['id']}.html" for x in D]
 open(P('sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 nf=open(P('templates','404.html')).read().replace('{BASE}',cfg['base']).replace('{LOGO}',LOGO)
@@ -491,4 +544,4 @@ _ps=sorted({n for x in D for n in x.get('pr',{})})
 for k,v in {'PSHOPS':', '.join(_ps) or '아직 없음','LOGO':LOGO,'BASE':cfg['base'],'MAIL':f"{cfg['contact_user']}@{cfg['contact_host']}",'N':len(D),'S_ALL':sum(map(len,PM['samples'].values())),'CHECKED':f'{_y}년 {int(_m)}월 {int(_d)}일',
             **{f'N_{a.upper()}':_t[a] for a in MUL},**{f'M_{a.upper()}':b for a,b in MUL.items()},**{f'S_{a.upper()}':len(b) for a,b in PM['samples'].items()}}.items(): ab=ab.replace('{'+k+'}',str(v))
 open(P('about.html'),'w').write(ab)
-print(f"built: {len(D)} products ({sum(1 for x in D if x.get('raw'))} raw), {len(W)} works")
+print(f"built: {len(D)} products ({sum(1 for x in D if x.get('raw'))} raw), {len(W)} works, {len(BC)} characters, {len(BK)} makers")

@@ -76,6 +76,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .sb:focus-within{border-color:var(--pri)}
 .sb input{flex:1;border:0;background:none;min-height:42px;outline:0}
 .sb b{flex:none;cursor:pointer;background:var(--pri);color:var(--onp);border-radius:99px;padding:6px 14px;font-size:14px}
+.lnk{color:var(--pri);text-decoration:underline;text-underline-offset:3px}
 .nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
 .nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-weight:700;color:var(--mut)}
 .nav a span{white-space:pre}@media(max-width:600px){.nav{justify-content:space-between;gap:0}.nav a{padding:0 9px}.nav a span{display:none}}
@@ -624,14 +625,14 @@ dd{margin:0}
 .sct{padding-top:16px;padding-bottom:40px}.sct .tse{margin-bottom:14px}
 .tfw{display:grid;gap:6px;align-content:start;min-width:0}.tfw>button{border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:10px;min-height:40px;font-weight:700;font-size:13px;cursor:pointer}.tfw>button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:var(--onp)}
 .wkt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.wkt input{flex:1 1 220px;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--sf);color:var(--ink);padding:0 14px}.wkt button,.wkb{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--sf);color:var(--mut);border-radius:10px;min-height:44px;padding:0 14px;font-weight:700;font-size:14px;cursor:pointer}.wkt button[aria-pressed=true]{border-color:var(--pri);color:var(--pri)}
-@media(max-width:600px){.wkt input{flex-basis:100%}.wkt button{flex:1;justify-content:center}}
+@media(max-width:600px){.wkt input{flex-basis:100%}.wkt button,.wkt a{flex:1 1 40%;justify-content:center}}
 .wkl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}@media(max-width:600px){.wkl{grid-template-columns:minmax(0,1fr)}}
 .wkl a{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:8px 14px 8px 8px}.wkl a:hover{border-color:var(--pri)}.wkl a[hidden]{display:none}
 .wkl .mi{width:56px;height:56px;border-radius:9px}.wkl b{font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.wkl em{font-style:normal;color:var(--mut);font-weight:700;font-size:13px}
 #wkd h3{font-size:16px;margin:20px 0 10px}#wkd h3 small{color:var(--mut);font-size:13px;margin-left:4px}
 </style>
 <div class="calv" id="tsv" role="dialog" aria-modal="true" aria-labelledby="h-taste"><div class="calh"><div class="wrap"><button class="x2" data-scx>× 닫기</button><h2 id="h-taste" tabindex="-1" style="outline:0">취향 추천</h2><small id="tsn" style="color:var(--mut)"></small></div></div><div class="wrap sct"><div id="tsw" class="tsw"></div><div id="taste"></div></div></div>
-<div class="calv" id="wkv" role="dialog" aria-modal="true" aria-labelledby="h-works"><div class="calh"><div class="wrap"><button class="x2" data-scx>× 닫기</button><h2 id="h-works" tabindex="-1" style="outline:0">원작별 보기</h2><small id="wkn" style="color:var(--mut)"></small></div></div><div class="wrap sct"><div id="wka"><div class="wkt"><input id="wkq" type="search" placeholder="원작 이름 찾기" aria-label="원작 이름 찾기"><button data-wks="n" aria-pressed="true">많은 순</button><button data-wks="k" aria-pressed="false">가나다순</button></div><div class="wkl" id="wkl"></div><p class="tse" id="wke" hidden>찾는 원작이 없습니다.</p></div><div id="wkd" hidden></div></div></div>
+<div class="calv" id="wkv" role="dialog" aria-modal="true" aria-labelledby="h-works"><div class="calh"><div class="wrap"><button class="x2" data-scx>× 닫기</button><h2 id="h-works" tabindex="-1" style="outline:0">원작별 보기</h2><small id="wkn" style="color:var(--mut)"></small></div></div><div class="wrap sct"><div id="wka"><div class="wkt"><input id="wkq" type="search" placeholder="원작 이름 찾기" aria-label="원작 이름 찾기"><button data-wks="n" aria-pressed="true">많은 순</button><button data-wks="k" aria-pressed="false">가나다순</button><a class="wkb" href="c/index.html">캐릭터별 ›</a><a class="wkb" href="k/index.html">제조사별 ›</a></div><div class="wkl" id="wkl"></div><p class="tse" id="wke" hidden>찾는 원작이 없습니다.</p></div><div id="wkd" hidden></div></div></div>
 <div class="calv" id="cmv" role="dialog" aria-modal="true" aria-labelledby="cmh"><div class="calh"><div class="wrap"><button class="x2" id="cmc">× 닫기</button><h2 id="cmh" tabindex="-1" style="outline:0">나란히 비교</h2></div></div><div class="wrap" id="cmo" style="padding-bottom:40px"></div></div>
 <button class="upb" id="up" aria-label="맨 위로" title="맨 위로" hidden>↑</button>
 <div class="cmt" id="cmt" role="region" aria-label="비교함"></div>
@@ -651,7 +652,7 @@ footer b{color:var(--ink)}
   <p>상품 정보의 출처는 각 제조사 공식 페이지입니다. 상품 이미지와 캐릭터의 권리는 각 제조사와 권리자에게 있으며, 이 사이트는 공식 페이지의 이미지를 링크로 표시합니다.</p>
   <p>"약"이 붙은 가격은 국내 전문점 판매가와 제조사 정가를 비교한 중간 비율로 계산한 예측가입니다. "약"이 없는 원화 가격은 판매처 검색 화면에서 확인한 가격이며, 확인한 뒤에 바뀌었을 수 있습니다. 발매일과 사양은 제조사 사정으로 바뀔 수 있으니 구매 전 판매처에서 확인하세요.</p>
   <p>판매처 링크는 대가를 받지 않는 일반 링크입니다. 광고나 제휴 링크가 추가되면 해당 위치에 표시합니다.</p>
-  <p>이미지·정보 삭제나 수정 요청: <span id="ct">자바스크립트를 켜면 표시됩니다</span> · <a href="w/index.html">원작별 목록</a> · <a href="m/index.html">월별 발매</a> · <a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보처리방침</a></p>
+  <p>이미지·정보 삭제나 수정 요청: <span id="ct">자바스크립트를 켜면 표시됩니다</span> · <a href="w/index.html">원작별 목록</a> · <a href="c/index.html">캐릭터별</a> · <a href="k/index.html">제조사별</a> · <a href="m/index.html">월별 발매</a> · <a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보처리방침</a></p>
  </div>
 </footer>
 
@@ -659,6 +660,7 @@ footer b{color:var(--ink)}
 {
 const MUL=/*MUL*/{};
 const W=/*W*/{};
+const KS=/*KS*/{};   // 제조사 → 제조사별 페이지 주소
 const D=/*D*/[];
 
 const NEWS=[
@@ -1209,7 +1211,7 @@ function drawD(){
   info:()=>`<div class="two2"><div><div class="bx-i" style="${bgc(w.c)}">${art(x)}${fcx(x,2.6)}${x.fc&&x.t==='scale'&&!x.vf?'<button class="vw" id="vw" aria-pressed="false">전체 모습 보기</button>':''}</div>${g.length>1?`<div class="gal" id="gal">${g.map((u,i)=>`<button data-g="${esc(u)}" aria-label="사진 ${i+1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`:''}</div>
    <div><span class="bdg ${c}">${l}</span><h3 id="d-t">${esc(x.n)}</h3><p class="o">${esc(x.o)}</p>
    <div class="bp">${bpOf(x,'<span>공식 페이지에 표기 없음</span>')}<button class="cmb" id="cmk" aria-pressed="${cmAll().includes(x.id)}">${cmAll().includes(x.id)?'✓ 비교함에 담김':'비교 담기'}</button></div>
-   <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/최초|이전/.test(r[1])?` (${r[1].replace(/ ?발매$/,'')} 발매)`:/재판/.test(r[1])?' (재판)':''))).join('<br>'):'미확인'}</dd>${reTx(x)?`<dt>재판 기록</dt><dd>${esc(reTx(x))}</dd>`:''}${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.sd?`<dt>출하일</dt><dd>${esc(x.sd[x.sd.length-1])} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${esc(x.mk)}</dd>${lookOf(x).length?`<dt>외형</dt><dd><div class="lkt">${lookOf(x).map(([k,v])=>`<button data-lk="${k}" data-v="${esc(v)}" title="이 외형으로 찾기">${esc(LKN(k,v))}</button>`).join('')}</div></dd>`:''}</dl></div></div>`,
+   <dl><dt>원작</dt><dd>${esc(w.n)}</dd><dt>발매</dt><dd>${x.r.length?x.r.map(r=>esc(fmk(r[0])+(/최초|이전/.test(r[1])?` (${r[1].replace(/ ?발매$/,'')} 발매)`:/재판/.test(r[1])?' (재판)':''))).join('<br>'):'미확인'}</dd>${reTx(x)?`<dt>재판 기록</dt><dd>${esc(reTx(x))}</dd>`:''}${isOpen(x)?`<dt>예약 마감</dt><dd>${esc(x.dl)} (제조사 기준)</dd>`:''}${x.sd?`<dt>출하일</dt><dd>${esc(x.sd[x.sd.length-1])} (제조사 기준)</dd>`:''}${x.ar?`<dt>국내 입고</dt><dd>${esc(x.ar)}</dd>`:''}<dt>스케일</dt><dd>${esc(x.sl)}</dd><dt>크기</dt><dd>${esc(x.h||'미확인')}</dd><dt>제조사</dt><dd>${KS[x.mk]?`<a class="lnk" href="k/${KS[x.mk]}.html">${esc(x.mk)}</a>`:esc(x.mk)}</dd>${x.cp?`<dt>캐릭터</dt><dd>${x.cp.map(([k,n])=>`<a class="lnk" href="c/${k}.html">${esc(n)}</a>`).join(', ')}</dd>`:''}${lookOf(x).length?`<dt>외형</dt><dd><div class="lkt">${lookOf(x).map(([k,v])=>`<button data-lk="${k}" data-v="${esc(v)}" title="이 외형으로 찾기">${esc(LKN(k,v))}</button>`).join('')}</div></dd>`:''}</dl></div></div>`,
   buy:()=>`<h3 id="d-t">${esc(x.n)}</h3><div class="bp">${bpOf(x)}</div>${shopsOf(x)}<p class="fine">판매처 링크는 대가를 받지 않는 일반 링크입니다. 재고와 가격은 판매처에서 확인하세요.</p>`,
   ph:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(x.n)}</h3><div class="phs">${g.map((u,i)=>`<img src="${esc(u)}" alt="${esc(x.n)} 사진 ${i+1}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div><p class="fine">사진 출처: 제조사 또는 공식 유통사 페이지</p>`,
   sim:()=>`<h3 id="d-t" style="margin-bottom:10px">${esc(w.n)}</h3><div class="grid">${sim.map(pc).join('')}</div>`,
