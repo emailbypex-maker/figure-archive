@@ -172,9 +172,9 @@ _dup=sorted((c,sorted(v)) for c,v in _by.items() if len(v)>1)
 if _dup: print('이름은 같고 원작이 달라 나눈 캐릭터:',_dup)
 _near=sorted((g_,a,b) for g_,a in _all for h_,b in _all if g_==h_ and a<b and len(a)>3 and (sorted(a.split())==sorted(b.split()) or len(a)==len(b) and sum(p!=q for p,q in zip(a,b))==1))
 if _near: print('같은 캐릭터인지 확인할 이름(같으면 chars.json 의 spell 에 추가):',_near)
-# 예약 마감일 정리: 2100년은 '정해지지 않음' 표시값, 재판 상품에 남은 옛 마감일은 첫 판매 때 것이라 둘 다 뺀다
+# 예약 마감일 정리: 2100년은 '정해지지 않음' 표시값, 재판 상품에 남은 옛 마감일은 첫 판매 때 것이라 뺀다. 2000년대 초의 자리 채움 값과 발매월보다 늦은 마감일도 실제 날짜가 아니다
 for x in D:
-    if x.get('dl') and (x['dl']>='2099' or ('(재판)' in x['n'] and x['dl']<TODAY.isoformat())): x.pop('dl')
+    if x.get('dl') and (x['dl']>='2099' or x['dl']<'2006' or (x.get('r') and x['dl'][:7]>max(r[0] for r in x['r'])) or ('(재판)' in x['n'] and x['dl']<TODAY.isoformat())): x.pop('dl')
 # 같은 이름이 둘 이상이면 제조사를 붙여 구별
 import collections
 _c=collections.Counter(x['n'] for x in D)
