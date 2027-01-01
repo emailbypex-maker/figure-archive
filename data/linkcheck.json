@@ -1,108 +1,129 @@
 {
- "checked": "2026-12-23",
+ "checked": "2027-01-01",
  "dead": [],
  "links": {
   "https://comics-art.co.kr/": {
    "name": "코믹스아트",
-   "result": "unknown:봇 확인 화면"
+   "result": "unknown:봇 확인 화면",
+   "t": "2027-01-01"
   },
   "https://www.maniahouse.co.kr/": {
    "name": "매니아하우스",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://www.herotime.co.kr/": {
    "name": "히어로타임",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://www.figurepresso.com/": {
    "name": "피규어프레소",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://www.hobbylandpuch.com/": {
    "name": "호비랜드푸치",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://oraora.kr/": {
    "name": "오라오라피규어",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://www.ttabbaemall.com/": {
    "name": "따빼몰",
-   "result": "unknown:URLError"
+   "result": "unknown:URLError",
+   "t": "2027-01-01"
   },
   "http://www.hobbyfactory.kr/": {
    "name": "하비팩토리",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://gundamboom.com/": {
    "name": "건담붐",
-   "result": "unknown:403"
+   "result": "unknown:403",
+   "t": "2027-01-01"
   },
   "https://www.joyhobby.co.kr/": {
    "name": "조이하비",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://aslmall.com/": {
    "name": "ASL몰",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://www.gamewoori.com/": {
    "name": "겜우리",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://brand.naver.com/goodsmilekr": {
    "name": "굿스마일컴퍼니 코리아",
-   "result": "unknown:429"
+   "result": "unknown:429",
+   "t": "2027-01-01"
   },
   "https://brand.naver.com/megahousemall": {
    "name": "메가하우스 공식몰",
-   "result": "unknown:429"
+   "result": "unknown:429",
+   "t": "2027-01-01"
   },
   "https://www.bnkrmall.co.kr/": {
    "name": "반다이남코몰 코리아",
-   "result": "ok"
+   "result": "ok",
+   "t": "2027-01-01"
   },
   "https://smartstore.naver.com/playpickstore/": {
    "name": "플레이픽스토어",
-   "result": "unknown:490"
+   "result": "unknown:490",
+   "t": "2027-01-01"
   },
   "https://smartstore.naver.com/pjh_2019": {
    "name": "페간샵",
-   "result": "unknown:490"
+   "result": "unknown:490",
+   "t": "2027-01-01"
   },
   "https://www.maniahouse.co.kr/product/detail.html?product_no=24258": {
+   "t": "2026-12-23",
    "name": "매니아하우스 · yuuka",
    "result": "ok"
   },
   "https://www.maniahouse.co.kr/product/detail.html?product_no=22922": {
+   "t": "2026-12-23",
    "name": "매니아하우스 · seia",
    "result": "ok"
   },
   "https://www.herotime.co.kr/product/detail.html?product_no=71115": {
+   "t": "2026-12-23",
    "name": "히어로타임 · seia",
    "result": "ok"
   },
-  "https://www.hobbylandpuch.com/product/detail.html?product_no=20461": {
-   "name": "호비랜드푸치 · seia",
-   "result": "ok"
-  },
   "https://www.hobbylandpuch.com/product/detail.html?product_no=19698": {
+   "t": "2026-12-23",
    "name": "호비랜드푸치 · miyabi",
    "result": "ok"
   },
   "https://www.maniahouse.co.kr/product/detail.html?product_no=26989": {
+   "t": "2026-12-23",
    "name": "매니아하우스 · g1143272",
    "result": "ok"
   },
   "https://www.maniahouse.co.kr/product/detail.html?product_no=27068": {
+   "t": "2026-12-23",
    "name": "매니아하우스 · g1143907",
    "result": "ok"
   },
   "https://www.herotime.co.kr/product/detail.html?product_no=78624": {
+   "t": "2026-12-23",
    "name": "히어로타임 · g1143907",
    "result": "ok"
   },
   "https://www.hobbylandpuch.com/product/detail.html?product_no=22793": {
+   "t": "2026-12-23",
    "name": "호비랜드푸치 · g1143907",
    "result": "ok"
   }
