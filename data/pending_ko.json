@@ -444,6 +444,16 @@
   "series": "Resident Evil",
   "type": "nendo"
  },
+ "12950": {
+  "name": "Nendoroid Mamehinata",
+  "series": "Mochiyama Kingyo",
+  "type": "nendo"
+ },
+ "23733": {
+  "name": "Rerelease [Ryuko Matoi: Kamui Senketsu Ver.]",
+  "series": "KILL la KILL",
+  "type": "scale"
+ },
  "34621": {
   "name": "Rerelease [Nendoroid Gintoki Sakata]",
   "series": "Gintama",
@@ -457,6 +467,36 @@
  "34623": {
   "name": "Rerelease [Nendoroid Shinpachi Shimura]",
   "series": "Gintama",
+  "type": "nendo"
+ },
+ "34672": {
+  "name": "Rerelease [Nendoroid P5R Hero: School Uniform Ver.]",
+  "series": "Persona5 Royal",
+  "type": "nendo"
+ },
+ "34678": {
+  "name": "Nendoroid Magia Baiser",
+  "series": "Gushing over Magical Girls",
+  "type": "nendo"
+ },
+ "34704": {
+  "name": "Nendoroid Hoshiguma",
+  "series": "Arknights",
+  "type": "nendo"
+ },
+ "35111": {
+  "name": "Nendoroid Marin Kitagawa: Slippery Girls Full Graphic T-Shirt Ver.",
+  "series": "My Dress-Up Darling",
+  "type": "nendo"
+ },
+ "35119": {
+  "name": "Nendoroid Ange Katrina",
+  "series": "NIJISANJI",
+  "type": "nendo"
+ },
+ "35177": {
+  "name": "Nendoroid Light Sakamichi Onoda",
+  "series": "Yowamushi Pedal LIMIT BREAK",
   "type": "nendo"
  },
  "35178": {
